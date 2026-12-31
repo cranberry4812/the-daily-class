@@ -67,7 +67,7 @@ public class SettingsActivity extends Activity {
 
         final EditText input = new EditText(this);
         input.setText(savedUrl);
-        input.setHint("https://the-daily-class.pages.dev");
+        input.setHint("https://the-daily-class.duh5323.workers.dev");
         input.setSingleLine(true);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT);

@@ -24,7 +24,7 @@ public class DailyClassWidget extends AppWidgetProvider {
 
     public static final String PREFS = "daily_class_prefs";
     public static final String KEY_BASE_URL = "base_url";
-    public static final String DEFAULT_URL = "https://the-daily-class.pages.dev";
+    public static final String DEFAULT_URL = "https://the-daily-class.duh5323.workers.dev";
 
     @Override
     public void onUpdate(Context context, AppWidgetManager mgr, int[] ids) {
