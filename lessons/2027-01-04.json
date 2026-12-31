@@ -1,0 +1,217 @@
+{
+  "date": "2027-01-04",
+  "day": 5,
+  "country": {
+    "cca2": "RS",
+    "lede": "At the meeting place of Central Europe and the Balkans, Serbia stretches from the flat golden fields of Vojvodina to misty mountain monasteries along the Danube and Sava rivers.",
+    "facts": [
+      ["Capital", "Belgrade"],
+      ["Population", "6,549,901", "2025 · World Bank"],
+      ["Area", "77,474 km²", "excludes Kosovo (disputed status)"],
+      ["Languages", "Serbian (official; Cyrillic & Latin scripts)"],
+      ["Currency", "Serbian dinar (RSD)"],
+      ["Statehood", "1878 (Congress of Berlin) / 2006 (modern republic)"],
+      ["Geography", "Landlocked", "Danube, Sava & Morava valleys"]
+    ],
+    "note": "Serbia is famous for giving the world scientist Nikola Tesla (born to Serbian parents in the village of Smiljan, modern Croatia) and hosts one of the longest continuous histories of riverfront settlement in Europe—from Neolithic Vinča to Roman Sirmium and Belgrade Fortress.",
+    "photo": {
+      "title": "Belgrade Fortress (Kalemegdan), Serbia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/P037152-661920_-_Belgrade_fortress_stand_at_the_downtown_of_Belgrade.jpg/960px-P037152-661920_-_Belgrade_fortress_stand_at_the_downtown_of_Belgrade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:P037152-661920_-_Belgrade_fortress_stand_at_the_downtown_of_Belgrade.jpg",
+      "caption": "Belgrade Fortress overlooks the dramatic confluence where the Sava River flows into the Danube—a strategic crossroads fought over and rebuilt more than forty times across history.",
+      "author": "Oliver Bunic",
+      "license": "CC BY 4.0",
+      "alt": "Aerial view of medieval stone fortress walls overlooking the meeting of two wide rivers in Belgrade"
+    },
+    "glossary": [
+      ["Confluence", "The place where two rivers flow together, such as the Sava joining the Danube at Belgrade."],
+      ["Vinča culture", "A major Neolithic farming and copper-working culture (c. 5700–4500 BCE) centered along the Danube near modern Belgrade."],
+      ["Cyrillic & Latin", "Serbian uses two official alphabets interchangeably—one of the rare languages with full everyday digraphia."],
+      ["Slava", "A UNESCO-listed Serbian family tradition honoring a household's patron saint with bread, wine, candles, and shared hospitality."]
+    ],
+    "sections": [
+      {
+        "h": "A Crossroads Carved by Rivers",
+        "p": [
+          "Serbia sits like a keystone between Central Europe and the Balkan Peninsula. In the north lies Vojvodina, part of the flat, fertile Pannonian Plain where sunflowers and wheat run to the horizon. South of the broad Danube and Sava rivers, the land rolls upward into the wooded hills of Šumadija—long famed for plum orchards—and then rises into steep Balkan and Dinaric ridges. Belgrade, the capital, crowns the limestone ridge overlooking the exact spot where the Sava pours into the Danube. Because armies, merchants, and migrating peoples traveling between Western Europe and Istanbul had to pass through these river valleys, Belgrade earned a dramatic history: historians count over a hundred wars and forty rebuildings of the city."
+        ]
+      },
+      {
+        "h": "From Neolithic Vinča to Medieval Kingdoms",
+        "p": [
+          "Serbia's story ties straight into today's main lesson on the Agricultural Revolution. Just downstream from Belgrade, archaeologists uncovered the Neolithic settlement of Vinča-Belo Brdo (c. 5700–4500 BCE), a sprawling farming village of orderly mud-and-timber houses producing delicate pottery, figurines, and some of the earliest known copper smelting in Eurasia. Millennia later, the region became a vital Roman frontier producing roughly eighteen Roman emperors—including Constantine the Great, born at Naissus (modern Niš).",
+          "In the Middle Ages, the Nemanjić dynasty unified Serbian lands and built painted Orthodox Christian monasteries such as Studenica and Sopoćani—now UNESCO World Heritage Sites prized for luminous Byzantine-influenced frescoes. After the 1389 Battle of Kosovo, Serbia eventually fell under Ottoman rule for several centuries, leaving enduring imprints on Balkan food, music, coffee culture, and architecture."
+        ]
+      },
+      {
+        "h": "Modern Serbia, Yugoslavia, and Culture",
+        "p": [
+          "Two 19th-century uprisings gradually won autonomy and then full independence at the Congress of Berlin in 1878. After World War I, Serbia formed the core of the Kingdom of Serbs, Croats, and Slovenes, later Yugoslavia. Following World War II, Josip Broz Tito led socialist Yugoslavia as a prominent non-aligned nation until the federation fractured violently during the 1990s. Today, modern Serbia (independent in its current borders since 2006) is an EU candidate country navigating economic recovery and regional diplomacy, including unresolved tensions regarding Kosovo's 2008 declaration of independence.",
+          "Culturally, Serbia feels warm and expressive. It is one of the world's top exporters of raspberries, celebrates an active jazz and brass-band heritage (highlighted each summer at the Guča trumpet festival), and preserves both Cyrillic and Latin scripts in daily life—so street signs, books, and newspapers switch effortlessly between the two."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Serbia Population (2025)", "https://data.worldbank.org/country/RS"],
+      ["Britannica: Serbia", "https://www.britannica.com/place/Serbia"],
+      ["UNESCO: Slava, celebration of family saint patron's day", "https://ich.unesco.org/en/RL/slava-celebration-of-family-saint-patrons-day-01010"]
+    ]
+  },
+  "main": {
+    "title": "The Agricultural Revolution: How Farming Remade Humanity",
+    "lede": "Around 12,000 years ago, people across several continents independently began planting seeds and tending herds. It may be the single most consequential transition in human history—bringing cities and writing, alongside harder backs and new diseases.",
+    "note": "No single inventor 'discovered' farming. Archaeology shows agriculture arose independently in at least seven—and possibly more than ten—separate regions worldwide over several thousand years, from the Fertile Crescent to China, Mesoamerica, the Andes, and New Guinea.",
+    "glossary": [
+      ["Neolithic Revolution", "A term coined by archaeologist V. Gordon Childe for the shift from foraging to farming, herding, and permanent villages."],
+      ["Domestication", "Selective breeding over generations that genetically transforms wild plants or animals into forms dependent on human care."],
+      ["Fertile Crescent", "A crescent-shaped arc spanning the modern Levant, southern Anatolia, Iraq, and western Iran rich in wild cereal ancestors."],
+      ["Holocene", "The warmer, relatively stable geological epoch that began roughly 11,700 years ago as the last Ice Age ended."],
+      ["Surplus", "Producing more food than one household immediately consumes—enabling specialists like potters, builders, scribes, and rulers."],
+      ["Zoonotic disease", "Infectious illnesses (like measles or influenza) that jump from domesticated livestock to humans living in dense settlements."]
+    ],
+    "sections": [
+      {
+        "h": "The Warmer World After the Ice",
+        "p": [
+          "For roughly 95 percent of Homo sapiens' existence, every human on Earth lived as a mobile forager—gathering wild roots, nuts, fruits, and shellfish, and hunting animals across seasonal territories. Then, around 11,700 years ago, the last Ice Age loosened its grip. Global temperatures rose, glaciers retreated, and the climate entered the Holocene: a remarkably warm, predictable geological chapter compared with the wild swings of the Pleistocene.",
+          "In favored valleys, wild stands of wheat, barley, rice, and legumes thickened across hillsides. Foragers did not suddenly wake up and invent farms overnight. First came semi-sedentary villages like those of the Natufians in the Levant, who harvested wild grain with curved flint sickles and stored it in stone-lined pits for lean months. Over centuries, replanting the plumpest kernels that stayed attached to the stalk (instead of shattering onto the dirt) quietly reshaped the genetics of wild grass—launching domestication."
+        ]
+      },
+      {
+        "h": "Seven Cradles of Cultivation",
+        "p": [
+          "Older histories treated farming as a bright spark ignited once in Mesopotamia that spread everywhere else. Modern archaeobotany proves humanity invented agriculture repeatedly on nearly every inhabited continent. In the Fertile Crescent (c. 11,000–10,000 years ago), communities domesticated emmer and einkorn wheat, barley, lentils, chickpeas, goats, sheep, and later cattle and pigs. Along China's Yangtze and Yellow rivers (c. 9,000–8,000 years ago), early farmers cultivated wet rice and millet.",
+          "Across the Pacific, highlanders in New Guinea independently drained swamps to grow taro, yams, and bananas at least 7,000 years ago. In the Americas—cut off completely from Eurasian crops—peoples in Mesoamerica painstakingly bred wild teosinte grass into towering maize, pairing it with climbing beans and squash (the 'Three Sisters'), while Andean societies domesticated potatoes, quinoa, llamas, and alpacas. Later independent centers bloomed in Africa's Sahel (sorghum, pearl millet) and eastern North America (sunflower, squash, sumpweed)."
+        ]
+      },
+      {
+        "h": "How Farming Spread to Europe and Serbia",
+        "p": [
+          "Ancient DNA has solved a century-old puzzle: did farming spread because neighboring foragers copied the idea, or because farmers physically migrated? In Europe, the answer was overwhelmingly migration—with gradual mixing. Starting from central Anatolia around 6500 BCE, Neolithic farming families carried wheat, barley, sheep, and painted pottery northwest into Greece and up the fertile Danube corridor directly through modern Serbia and the Balkans.",
+          "By roughly 5700 BCE, that wave blossomed into the Vinča culture right beside today's Belgrade, building large villages of hundreds of households, spinning woven textiles, crafting distinctive geometric figurines, and experimenting with early copper smelting. Their descendants moved onward across central Europe, transforming forests into quilted farmland."
+        ]
+      },
+      {
+        "h": "The Hidden Bargain: Gains and Costs",
+        "p": [
+          "Earlier textbooks painted farming as an unqualified triumph rescuing humanity from hunger. Osteoarchaeologists—who read human life stories straight from ancient skeletons—uncovered a far more complicated bargain. Compared with neighboring foragers, early farmers actually worked longer hours bent over hoes and grinding stones, leaving telltale arthritis in their knees, toes, and lower spines. Their diets narrowed heavily to one or two starchy grains, driving up cavities, iron deficiency, and a measurable drop in average adult height.",
+          "Worse still, crowding humans beside pigs, cattle, and sheep—combined with grain storage that lured rats—spawned devastating zoonotic diseases and periodic crop-failure famines. When a drought hits foragers, they can walk to a new watershed; farmers are tied to their planted fields and stored harvests."
+        ]
+      },
+      {
+        "h": "Why Nobody Went Back",
+        "p": [
+          "If individual farmers often worked harder and ate less varied meals than foragers, why did agriculture sweep the globe? One powerful answer is demography. Even a modest farming acre feeds ten to one hundred times more calories than the same acre of wild forest. Settled mothers could also space births closer together without carrying infants across long migrations. Populations surged upward, creating a ratchet effect: once a valley grew dense with thousands of mouths, returning to foraging was impossible without mass starvation.",
+          "And agriculture opened a door to everything that follows in this course. Reliable grain surpluses freed some people from daily food production—allowing full-time potters, weavers, metallurgists, astronomers, priests, soldiers, and scribes. Property boundaries gave rise to courts, taxes, and states. Almost every painting, empire, symphony, and philosophical treatise we will study over the next 360 days rests directly on the quiet, stubborn miracle of people saving seeds for next spring."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "bp",
+      "log": false,
+      "caption": "Fig. 2 — Independent origins of agriculture across the ancient world (years before today).",
+      "items": [
+        ["Eastern North America (squash, sunflower)", 4500, "≈4,500 yrs ago"],
+        ["West African Sahel (sorghum, pearl millet)", 5000, "≈5,000 yrs ago"],
+        ["Vinča farming villages in Serbia", 7500, "≈7,700–6,500 yrs ago"],
+        ["New Guinea highlands (taro, banana)", 7000, "≈7,000+ yrs ago"],
+        ["China (rice & millet) & Mesoamerica (maize)", 9000, "≈9,000 yrs ago"],
+        ["Fertile Crescent (wheat, barley, goats)", 11000, "≈11,000 yrs ago"]
+      ]
+    },
+    "sources": [
+      ["Britannica: Neolithic Revolution & Origins of Agriculture", "https://www.britannica.com/topic/agriculture"],
+      ["Smithsonian National Museum of Natural History: Farming and the Holocene", "https://humanorigins.si.edu/"],
+      ["World History Encyclopedia: Neolithic Revolution", "https://www.worldhistory.org/Neolithic/"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Map of the Fertile Crescent",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Fertile_Crescent.png/960px-Fertile_Crescent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Fertile_Crescent.png",
+      "caption": "The arc of fertile valleys stretching from Egypt and the Levant through southern Anatolia and Mesopotamia, where wild wheat, barley, sheep, and goats were first domesticated around 11,000 years ago.",
+      "author": "Sémhur / Rafy",
+      "license": "CC BY-SA 3.0"
+    },
+    {
+      "title": "Aşıklı Höyük Neolithic Mound, Anatolia",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Asikli_Hoyuk_sarah_c_murray_6176.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Asikli_Hoyuk_sarah_c_murray_6176.jpg",
+      "caption": "Excavated mud-brick architecture at Aşıklı Höyük in central Turkey—one of the earliest known sedentary farming communities documenting the transition from wild sheep hunting to herding.",
+      "author": "Sarah Murray",
+      "license": "CC BY-SA 2.0"
+    }
+  ],
+  "onthisday": {
+    "year": 1958,
+    "title": "Sputnik 1 re-enters Earth's atmosphere",
+    "text": "On 4 January 1958, after completing 1,440 orbits and traveling roughly 70 million kilometers around Earth, Sputnik 1—the beach-ball-sized polished aluminum sphere launched by the Soviet Union on 4 October 1957—spiraled down through the upper atmosphere and burned up like a shooting star. Its radio batteries had died after 21 days, yet its simple rhythmic beep had transformed global science, education, and Cold War geopolitics, launching the Space Age and inspiring the creation of NASA later that same year.",
+    "sources": [
+      ["NASA History: Sputnik and the Dawn of the Space Age", "https://www.nasa.gov/history/sputnik/index.html"],
+      ["Britannica: Sputnik", "https://www.britannica.com/technology/Sputnik"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "The Agricultural Revolution: Crash Course World History #1",
+      "creator": "CrashCourse",
+      "youtubeId": "Yocja_N5s1I",
+      "url": "https://www.youtube.com/watch?v=Yocja_N5s1I",
+      "watchFor": "Weigh John Green's famous question: why do historians still debate whether farming was a triumph or a trap—and notice the difference between crops and herding."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Concept", "front": "Domestication", "back": "Long-term selective breeding that genetically transforms wild species into crops or livestock adapted to human care."},
+    {"tag": "Climate Era", "front": "Holocene", "back": "The warmer, stable geological epoch beginning ~11,700 years ago that enabled agriculture worldwide."},
+    {"tag": "Crop Pair", "front": "Three Sisters (Mesoamerica)", "back": "Maize, beans, and squash grown together—complementary both in soil nutrients and in balanced human nutrition."},
+    {"tag": "Evidence", "front": "Skeleton clue of early farming", "back": "Compared to foragers, early farmers show shorter average height, more tooth cavities, and joint arthritis from repetitive grinding and hoeing."},
+    {"tag": "Health Effect", "front": "Zoonotic diseases", "back": "Infectious diseases jumping from domesticated animals (pigs, cattle, sheep) into dense human farming villages."},
+    {"tag": "Ratchet", "front": "Why agriculture rarely reversed", "back": "Farming supports 10–100× more calories per acre, causing rapid population growth that made returning to foraging impossible."},
+    {"tag": "Country Fact", "front": "Vinča culture (Serbia)", "back": "Major Neolithic farming & early copper-smelting culture (c. 5700–4500 BCE) located along the Danube near modern Belgrade."},
+    {"tag": "Country Fact", "front": "Serbia's two alphabets", "back": "Serbian uses both Cyrillic and Latin scripts natively in everyday life."},
+    {"tag": "On This Day", "front": "4 January 1958", "back": "Sputnik 1 re-entered Earth's atmosphere and burned up after 1,440 orbits, closing the first satellite flight of the Space Age."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these turning points from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Last Ice Age ends; warmer Holocene epoch begins", "date": "≈11,700 yrs ago", "note": "Stabilized climates across multiple continents."},
+      {"label": "Wheat, barley, and goats domesticated in the Fertile Crescent", "date": "≈11,000 yrs ago", "note": "One of at least seven independent centers."},
+      {"label": "Rice and millet cultivated in China; maize origins begin in Mesoamerica", "date": "≈9,000 yrs ago", "note": "Independent farming revolutions on opposite sides of the globe."},
+      {"label": "Neolithic Vinča farming villages thrive along Serbia's Danube", "date": "≈5700–4500 BCE", "note": "Early pottery, figurines, and copper smelting."},
+      {"label": "Serbia wins full international independence at the Congress of Berlin", "date": "1878 CE", "note": "Ended centuries of Ottoman rule."},
+      {"label": "Sputnik 1 burns up upon re-entry after 1,440 orbits", "date": "4 January 1958", "note": "Launched four months earlier on 4 Oct 1957."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "RS", "prompt": "Find today's country: Serbia (in the central Balkans along the Danube).", "note": "Landlocked nation crowned by Belgrade at the Sava–Danube confluence."},
+    {"code": "TR", "prompt": "Find Turkey (Anatolia), from which Neolithic farmers carried wheat and herding into Europe.", "note": "Home to Aşıklı Höyük and Çatalhöyük."},
+    {"code": "IQ", "prompt": "Find Iraq, forming the eastern heart of the ancient Fertile Crescent.", "note": "Includes the Tigris and Euphrates valleys."},
+    {"code": "MX", "prompt": "Find Mexico (Mesoamerica), where wild teosinte was bred into maize.", "note": "Paired with beans and squash in the 'Three Sisters' system."}
+  ],
+  "quiz": [
+    {"q": "How many separate regions independently developed agriculture?", "options": ["Exactly one (Mesopotamia)", "Two (Egypt and China)", "At least seven distinct centers worldwide", "None—it spread from a single inventor"], "answer": 2, "explanation": "Archaeobotany confirms independent origins in the Fertile Crescent, China, Mesoamerica, the Andes, New Guinea, the Sahel, and eastern North America."},
+    {"q": "Which global climate shift helped trigger farming around 11,700 years ago?", "options": ["Start of a harsh new Ice Age", "Beginning of the warmer, stabler Holocene epoch", "Massive asteroid strike", "Total disappearance of oceans"], "answer": 1, "explanation": "The Holocene brought milder, steadier growing seasons suited to dense wild cereals and permanent cultivation."},
+    {"q": "What wild grass did Mesoamerican farmers painstakingly breed into maize (corn)?", "options": ["Barley", "Teosinte", "Oats", "Millet"], "answer": 1, "explanation": "Over thousands of years, selection transformed tiny teosinte stalks into large, kernel-rich maize cobs."},
+    {"q": "What surprising health trade-off do archaeologists find on early farmers' skeletons?", "options": ["Stronger backs and zero cavities", "Shorter stature, more cavities, and joint arthritis compared with foragers", "Double average lifespan immediately", "Thicker skulls"], "answer": 1, "explanation": "Starchy grain diets caused tooth decay and deficiencies, while repetitive hoeing and grinding wore down spines and knees."},
+    {"q": "Why did farming cause infectious diseases to spike?", "options": ["Sunburn from open fields", "Crowded villages living beside domesticated animals fostered zoonotic illnesses", "Drinking rainwater only", "Too much swimming"], "answer": 1, "explanation": "Close contact with pigs, sheep, cattle, and grain-eating rodents allowed pathogens to jump into human populations."},
+    {"q": "If farming demanded harder labor, why did human societies keep expanding it?", "options": ["Foragers forgot how to walk", "Farming produces 10–100× more calories per acre, fueling rapid population growth that prevented going back", "Wheat tastes sweeter than fruit", "Governments forced everyone globally in 8000 BCE"], "answer": 1, "explanation": "Once populations surged far above wild carrying capacity, abandoning farms would have caused famine."},
+    {"q": "Which Neolithic farming and early copper-working culture thrived near modern Belgrade, Serbia?", "options": ["Minoan", "Vinča culture", "Inca", "Olmec"], "answer": 1, "explanation": "Vinča settlements flourished c. 5700–4500 BCE along the Danube corridor."},
+    {"q": "Which two rivers meet at the foot of Belgrade Fortress?", "options": ["Rhine and Seine", "Danube and Sava", "Nile and Zambezi", "Po and Tiber"], "answer": 1, "explanation": "The Sava joins the Danube beneath Kalemegdan ridge, making Belgrade a historic strategic gateway."},
+    {"q": "What is the population of Serbia (World Bank, 2025)?", "options": ["650,000", "6,549,901", "26 million", "65 million"], "answer": 1, "explanation": "World Bank 2025 data lists 6,549,901 inhabitants (excluding Kosovo)."},
+    {"q": "What happened to Sputnik 1 on 4 January 1958?", "options": ["It landed on the Moon", "It burned up re-entering Earth's atmosphere after 1,440 orbits", "It launched a dog into orbit", "It sent the first color TV broadcast"], "answer": 1, "explanation": "Launched on 4 October 1957, Sputnik 1 orbited for three months before re-entering on 4 January 1958."}
+  ],
+  "tryIt": {
+    "title": "Audit Your Kitchen for Neolithic Centers",
+    "time": "10 minutes",
+    "materials": "Notebook & pen, a peek into your kitchen pantry or fridge",
+    "prompt": "Every meal connects back to ancient farmers who domesticated plants thousands of miles apart.",
+    "steps": [
+      "Pick 8–10 whole foods or staples in your kitchen (rice, wheat bread, oats, corn, potatoes, beans, tomatoes, onions, coffee, milk, apples, bananas).",
+      "Sort each food by its original ancient center of domestication (Fertile Crescent, East Asia, Mesoamerica, Andes, Africa, New Guinea, or uncertain).",
+      "Notice how a single everyday bowl—like wheat pasta with tomato sauce or rice with beans—blends crops first bred on opposite sides of the planet."
+    ]
+  },
+  "reflect": "Farming gave us cities, writing, and medicine—at the cost of longer work hours, inequality, and new illnesses. If you could trade places for a single month with a Neolithic forager or a Neolithic farmer, which would you choose, and what would you miss most?"
+}

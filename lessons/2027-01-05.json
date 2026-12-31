@@ -1,0 +1,221 @@
+{
+  "date": "2027-01-05",
+  "day": 6,
+  "country": {
+    "cca2": "CO",
+    "lede": "The only South American country with both Pacific and Caribbean coastlines, Colombia spans snow-capped Andean peaks, emerald cloud forests, coffee valleys, and the vast Amazon basin.",
+    "facts": [
+      ["Capital", "Bogotá", "2,640 m elevation"],
+      ["Population", "53,425,635", "2025 · World Bank"],
+      ["Area", "1,141,748 km²", "4th largest in South America"],
+      ["Languages", "Spanish (official); 65+ Indigenous languages & creoles"],
+      ["Currency", "Colombian peso (COP)"],
+      ["Independence", "20 July 1810 / 7 August 1819", "from Spain"],
+      ["Biodiversity", "#1 in bird species", "nearly 2,000 documented species"]
+    ],
+    "note": "Colombia hosts more documented bird species than any other country on Earth—nearly 20% of all bird species worldwide—because its three parallel Andean ranges create stacked microclimates from glacier ice to equatorial jungle.",
+    "photo": {
+      "title": "Cartagena de Indias, Colombia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Museo_Naval_del_Caribe.JPG/960px-Museo_Naval_del_Caribe.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Museo_Naval_del_Caribe.JPG",
+      "caption": "Historic walled architecture in Cartagena on Colombia's Caribbean coast. Founded in 1533, its fortresses and colorful balconies reflect a layered Indigenous, Spanish, and Afro-Colombian past.",
+      "author": "Sgonzalezb",
+      "license": "CC BY-SA 3.0",
+      "alt": "Colonial terracotta-roofed building and courtyard in Cartagena, Colombia"
+    },
+    "glossary": [
+      ["Cordillera Occidental / Central / Oriental", "The three parallel chains of the Andes splitting across Colombia, shaping cities, coffee farms, and biodiversity."],
+      ["Muisca", "An Indigenous highland civilization famed for intricate goldwork and the ceremony that inspired the legend of El Dorado."],
+      ["Palenque", "Historic communities founded by self-freed formerly enslaved Africans, such as San Basilio de Palenque near Cartagena."],
+      ["Magical realism", "A literary style weaving extraordinary events seamlessly into ordinary daily life, perfected globally by Colombian Nobel laureate Gabriel García Márquez."]
+    ],
+    "sections": [
+      {
+        "h": "Three Andes, Two Oceans, One Amazon",
+        "p": [
+          "No simple postcard can capture Colombia's geography. Enter from the south and the towering Andes split into three distinct mountain ranges—the Occidental, Central, and Oriental cordilleras—separating lush river valleys where most Colombians live in cities like Bogotá, Medellín, and Cali. Drop west and you reach the Pacific, one of the rainiest coasts on Earth, alive with migrating humpback whales. Head north to the sunlit Caribbean ports of Cartagena and Santa Marta, bordered by the Sierra Nevada de Santa Marta—snow-capped peaks rising almost straight out of the tropical sea. East of the mountains stretch the vast grassy Llanos plains and the dense canopy of the Colombian Amazon."
+        ]
+      },
+      {
+        "h": "Goldsmiths, Colonial Ports, and Independence",
+        "p": [
+          "Centuries before Spanish conquest, remarkable Indigenous societies sculpted fine stone statues at San Agustín and mastered lost-wax gold metallurgy. High in the cool eastern plateau around modern Bogotá, the Muisca civilization celebrated a new ruler's accession by dusting him in gold powder and rowing him onto Lake Guatavita to offer gold and emeralds to the waters—sparking European dreams of 'El Dorado' (the gilded one). After Spanish colonization began in the 16th century, Cartagena grew into a fortified Caribbean hub—and a painful port of entry for the transatlantic slave trade. Enslaved Africans who escaped into the coastal hills built fortified free towns called palenques; San Basilio de Palenque still preserves its own Afro-Colombian creole language today. Led by Simón Bolívar, Colombia won decisive independence from Spain at the Battle of Boyacá on 7 August 1819."
+        ]
+      },
+      {
+        "h": "Conflict, Peace, Music, and Literature",
+        "p": [
+          "Across much of the late 20th century, Colombia endured a tragic internal conflict involving guerrilla groups, paramilitaries, and drug trafficking networks, displacing millions of families. Yet citizens showed extraordinary resilience. The historic 2016 peace accord with the FARC guerrilla group ended the hemisphere's longest-running armed conflict, though rural peacebuilding continues today. Meanwhile, Colombia's cultural gift to the world shines brightly: coastal cumbia, accordion-driven vallenato, salsa in Cali, the unmistakable sculptures of Fernando Botero, and Nobel Prize–winning novelist Gabriel García Márquez, whose 'One Hundred Years of Solitude' transformed world literature."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Colombia Population (2025)", "https://data.worldbank.org/country/CO"],
+      ["Britannica: Colombia", "https://www.britannica.com/place/Colombia"],
+      ["UNESCO: Port, Fortresses and Group of Monuments, Cartagena", "https://whc.unesco.org/en/list/285/"]
+    ]
+  },
+  "main": {
+    "title": "The Epic of Gilgamesh: Humanity's Oldest Great Story",
+    "lede": "Carved in wedge-shaped cuneiform onto twelve clay tablets four thousand years ago, the world's oldest surviving epic asks questions we still cannot escape: why do friendships change us, and how do we live well knowing we must die?",
+    "note": "In 1872, self-taught British Museum assistant George Smith translated Tablet XI and recognized a dramatic flood story written centuries before the biblical Book of Genesis. He was reportedly so thrilled he jumped up and began stripping off his coat in excitement.",
+    "glossary": [
+      ["Cuneiform", "The earliest known writing system, pressed into damp clay tablets with a wedge-shaped reed stylus in ancient Mesopotamia."],
+      ["Epic", "A long narrative poem recounting the journeys, trials, and moral transformation of a heroic figure."],
+      ["Uruk", "One of the earliest great walled cities in history (in modern southern Iraq), home to the legendary King Gilgamesh."],
+      ["Akkadian", "The Semitic language of Babylon and Assyria in which the standard twelve-tablet version of Gilgamesh was preserved."],
+      ["Hubris", "Excessive pride or arrogance that leads a hero to overstep limits—provoking tragedy and hard-won wisdom."],
+      ["Sîn-lēqi-unninni", "The Babylonian scribe-scholar traditionally credited with compiling the standard twelve-tablet epic around 1200 BCE."]
+    ],
+    "sections": [
+      {
+        "h": "A Tyrant Behind Mighty Walls",
+        "p": [
+          "Forget the dusty stereotype of ancient literature as stiff, moralizing myths. Opening the Epic of Gilgamesh feels astonishingly modern. Its hero is a brilliant, reckless, grief-stricken king of Uruk—likely based on a real ruler around 2700 BCE whose deeds swelled into Sumerian poems before Babylonian scholar Sîn-lēqi-unninni wove them into the celebrated Akkadian standard edition roughly around 1200 BCE.",
+          "At the start of Tablet I, Gilgamesh is two-thirds divine and one-third human—and a miserable tyrant. He exhausts Uruk's young men with endless contests and takes new brides before their husbands. Hearing the people's desperate prayers, the gods craft a counterweight from wild clay: Enkidu, a shaggy, powerful wild man who runs naked with gazelles and frees animals from hunters' traps. Enkidu represents nature untamed; Gilgamesh represents the restless ambition of the city."
+        ]
+      },
+      {
+        "h": "Friendship That Civilizes",
+        "p": [
+          "When Enkidu is brought into Uruk—awakened to human society by a priestess named Shamhat, who teaches him bread, beer, clothing, and speech—he blocks Gilgamesh at a doorway. The two titans wrestle furiously, shaking the city walls. At last Gilgamesh throws Enkidu—yet instead of nursing resentment, the rivals embrace as fierce, inseparable friends. Notice the epic's first profound psychological insight: power isolated Gilgamesh until he met an equal brave enough to oppose him. True friendship softens arrogance and gives courage a gentler purpose."
+        ]
+      },
+      {
+        "h": "Monsters, Pride, and Grief",
+        "p": [
+          "Restless for undying fame, Gilgamesh convinces a reluctant Enkidu to march west to the forbidden Cedar Forest and slay its guardian, the monstrous Humbaba. They succeed—violating a sacred boundary and chopping down the towering cedars to float home to Uruk. Soon afterward, Gilgamesh scorns the goddess Ishtar and the pair slaughter the Bull of Heaven sent to punish him. The gods convene and decree a terrible price: one of the two heroes must die. Enkidu falls ill and wastes away for twelve days.",
+          "Tablet VIII contains one of the most devastating cries of grief in all world literature. Gilgamesh paces beside his friend's corpse, refusing to bury him for seven days and nights—until a single maggot drops from Enkidu's nose. For the first time, the mighty king confronts a truth he had never truly believed: 'Shall I not die too? Are not my days numbered?' Stripping off his royal robes, Gilgamesh flees into the wilderness dressed in lion skins, terrified by mortality."
+        ]
+      },
+      {
+        "h": "The Quest for Immortality and the Flood Tablet",
+        "p": [
+          "At the edge of the world, across the dark Waters of Death, lives Utnapishtim—the only mortal granted eternal life after surviving a catastrophic Great Flood sent by the gods. In Tablet XI, Utnapishtim recounts building a huge cube-shaped boat, loading it with his family, craftspeople, and animals, weathering six days and seven nights of furious storms, and releasing a dove, a swallow, and a raven to search for dry land—a tale astonishingly parallel to Noah's Ark, preserved on clay centuries before Genesis was compiled.",
+          "Then comes the gentle humiliation that makes the epic timeless. Utnapishtim challenges Gilgamesh: 'If you cannot even stay awake for six days and seven nights, how can you conquer Death?' Exhausted, Gilgamesh collapses asleep instantly. To prove he slept, Utnapishtim's wife bakes a loaf of bread each morning and sets it beside his head; by the time Gilgamesh wakes, the first loaves have turned rock-hard and moldy. As a parting gift of mercy, Utnapishtim reveals a thorny plant growing deep beneath the sea that restores youth. Gilgamesh dives down with heavy stones tied to his feet, plucks it, and heads joyfully home—only to have a snake slither out and steal the plant while he bathes in a cool spring, shedding its skin as proof."
+        ]
+      },
+      {
+        "h": "Coming Home to the Walls of Uruk",
+        "p": [
+          "Most Hollywood quests reward the hero with the magic trophy. Gilgamesh comes back completely empty-handed—and transformed. As he and the boatman Urshanabi step outside the gates of Uruk, the broken king turns back to admire the shimmering baked-brick walls he once neglected in his hunger for monsters and eternity. Look at what the poem quietly teaches in its closing ring-composition, echoing its very first lines: no mortal escapes death, yet we live on through the cities we care for, the craft we leave behind, the stories inscribed on clay, and the people we love deeply while we can."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "ce",
+      "log": false,
+      "caption": "Fig. 2 — From a Sumerian king to rediscovery in the British Museum.",
+      "items": [
+        ["Historical King Gilgamesh of Uruk (approx.)", -2700, "≈2700 BCE"],
+        ["Earliest Sumerian Gilgamesh poems inscribed", -2100, "≈2100 BCE"],
+        ["Standard Akkadian 12-tablet epic compiled", -1200, "≈1200 BCE"],
+        ["Library of Ashurbanipal buried at Nineveh", -612, "612 BCE"],
+        ["George Smith translates Flood Tablet (XI)", 1872, "1872 CE"]
+      ]
+    },
+    "sources": [
+      ["The British Museum: The Flood Tablet (K.3375)", "https://www.britishmuseum.org/collection/object/W_K-3375"],
+      ["Britannica: Epic of Gilgamesh", "https://www.britannica.com/topic/Epic-of-Gilgamesh"],
+      ["World History Encyclopedia: Gilgamesh", "https://www.worldhistory.org/gilgamesh/"],
+      ["Project Gutenberg: The Babylonian Story of the Deluge and the Epic of Gilgamesh", "https://www.gutenberg.org/ebooks/18874"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "The Flood Tablet (Tablet XI, British Museum)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/British_Museum_Flood_Tablet.jpg/960px-British_Museum_Flood_Tablet.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg",
+      "caption": "Neo-Assyrian cuneiform clay tablet from the Library of Ashurbanipal in Nineveh (7th century BCE), carrying Tablet XI of the Epic of Gilgamesh and Utnapishtim's account of the Great Flood.",
+      "author": "Wikimedia Commons",
+      "license": "CC0"
+    },
+    {
+      "title": "The Warka Vase, Uruk (c. 3200–3000 BCE)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Warka_vase_%28background_retouched%29.jpg/960px-Warka_vase_%28background_retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Warka_vase_(background_retouched).jpg",
+      "caption": "Carved alabaster vessel from Gilgamesh's own city of Uruk, Iraq—one of the oldest surviving works of narrative relief sculpture, showing offerings rising toward the goddess Inanna.",
+      "author": "Osama Shukir Muhammed Amin",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "onthisday": {
+    "year": 1933,
+    "title": "Construction begins on the Golden Gate Bridge",
+    "text": "On 5 January 1933, amid the depths of the Great Depression, construction officially began on San Francisco's Golden Gate Bridge. Chief engineer Joseph Strauss oversaw the audacious project, with structural design calculations largely shaped by Charles Alton Ellis and architectural Art Deco styling—including its famous 'International Orange' paint—by Irving Morrow. Spanning the mile-wide, fog-swept strait linking San Francisco and Marin County, the suspension bridge opened in May 1937 and held the title of the world's longest main suspension span for twenty-seven years.",
+    "sources": [
+      ["Golden Gate Bridge Highway & Transportation District: Construction History", "https://www.goldengate.org/bridge/history-research/"],
+      ["Britannica: Golden Gate Bridge", "https://www.britannica.com/topic/Golden-Gate-Bridge"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "The Epic of Gilgamesh: Crash Course World Mythology #26",
+      "creator": "CrashCourse",
+      "youtubeId": "sWppk7-Mti4",
+      "url": "https://www.youtube.com/watch?v=sWppk7-Mti4",
+      "watchFor": "Watch how the epic balances raw heroic pride against grief, friendship, and the quiet ending back at Uruk's city walls."
+    },
+    {
+      "kind": "Video",
+      "title": "The Epic of Gilgamesh in 5 Minutes",
+      "creator": "Bible & Archaeology",
+      "youtubeId": "XWo7d_vH8K0",
+      "url": "https://www.youtube.com/watch?v=XWo7d_vH8K0",
+      "watchFor": "Pay special attention to how the clay tablets traveled from early Sumerian poems to the standard Akkadian edition—and why the flood story resembles Genesis."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Hero", "front": "Gilgamesh of Uruk", "back": "Two-thirds divine, one-third human king who begins as an arrogant tyrant and ends as a wiser mortal ruler."},
+    {"tag": "Character", "front": "Enkidu", "back": "Wild man fashioned from clay to balance Gilgamesh; becomes his closest friend, whose death sparks the quest for immortality."},
+    {"tag": "Writing", "front": "Cuneiform", "back": "Wedge-shaped script pressed into soft clay tablets with a reed stylus in Mesopotamia."},
+    {"tag": "Tablet XI", "front": "Utnapishtim", "back": "Survivor of the Great Flood who challenges Gilgamesh to stay awake seven nights—exposing human frailty."},
+    {"tag": "Symbol", "front": "The stolen plant of youth", "back": "Gilgamesh recovers it from the seafloor, only for a snake to steal it and shed its skin—leaving him empty-handed yet wiser."},
+    {"tag": "Discovery", "front": "George Smith (1872)", "back": "British Museum scholar who decoded the Nineveh Flood Tablet (K.3375), revealing its striking parallels to Noah's Ark."},
+    {"tag": "Country Fact", "front": "Colombia's three cordilleras", "back": "The Andes split into three parallel ranges (Occidental, Central, Oriental), giving Colombia the #1 bird diversity on Earth."},
+    {"tag": "Country Fact", "front": "San Basilio de Palenque", "back": "Free town founded near Cartagena by formerly enslaved Africans who preserve their own distinct creole language."},
+    {"tag": "On This Day", "front": "5 January 1933", "back": "Construction officially began on San Francisco's Golden Gate Bridge, painted International Orange and opened in 1937."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these literary and historical milestones from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Historical King Gilgamesh rules the walled city of Uruk", "date": "≈2700 BCE", "note": "Inspired early Sumerian songs and tales."},
+      {"label": "Sîn-lēqi-unninni compiles the standard 12-tablet Akkadian epic", "date": "≈1200 BCE", "note": "Most complete surviving ancient edition."},
+      {"label": "Ashurbanipal's royal library in Nineveh buried in fire", "date": "612 BCE", "note": "Paradoxically baked clay tablets rock-hard, preserving them."},
+      {"label": "Muisca gold rituals inspire European legends of El Dorado", "date": "pre-1500s CE", "note": "Highlands around modern Bogotá, Colombia."},
+      {"label": "George Smith translates Tablet XI at the British Museum", "date": "1872 CE", "note": "Astonished the world with the ancient Mesopotamian flood account."},
+      {"label": "Construction begins on the Golden Gate Bridge", "date": "5 January 1933", "note": "Completed in 1937 during the Great Depression."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "CO", "prompt": "Find today's country: Colombia (the only South American nation bordering both the Pacific and Caribbean).", "note": "Bogotá sits high in the eastern Andean cordillera."},
+    {"code": "IQ", "prompt": "Find Iraq, where ancient Uruk and Ashurbanipal's Nineveh once stood.", "note": "Tablet XI came from Nineveh near modern Mosul."},
+    {"code": "GB", "prompt": "Find the United Kingdom, where George Smith translated the Flood Tablet at the British Museum in 1872.", "note": "Tablet K.3375 remains on display in London."},
+    {"code": "US", "prompt": "Find the United States, where Golden Gate Bridge construction began on 5 January 1933.", "note": "San Francisco, California."}
+  ],
+  "quiz": [
+    {"q": "Why do the gods create Enkidu in Tablet I of the Epic of Gilgamesh?", "options": ["To steal Gilgamesh's crown", "To act as a wild counterweight and curb Gilgamesh's tyranny", "To teach writing in Uruk", "To build the city's outer walls"], "answer": 1, "explanation": "Enkidu is fashioned from clay to equal Gilgamesh's strength, transforming his rival into a devoted friend."},
+    {"q": "What event sends Gilgamesh fleeing into the wilderness in search of eternal life?", "options": ["He loses a battle to Babylon", "The death of his beloved friend Enkidu forces him to confront his own mortality", "His city floods", "He is exiled by Utnapishtim"], "answer": 1, "explanation": "Watching Enkidu die shatters Gilgamesh's illusion of invincibility."},
+    {"q": "On which clay tablet does Utnapishtim recount the ancient Great Flood?", "options": ["Tablet I", "Tablet V", "Tablet XI", "Tablet XII"], "answer": 2, "explanation": "Tablet XI contains the famous flood narrative discovered and translated by George Smith in 1872."},
+    {"q": "What proof does Utnapishtim's wife set beside Gilgamesh to show he failed the test to stay awake?", "options": ["Seven silver coins", "A loaf of bread baked each day he slept", "Seven woven cloaks", "A jar of river water"], "answer": 1, "explanation": "The progression from moldy, stale bread to a fresh warm loaf proves he slept through all seven days."},
+    {"q": "What happens to the seafloor plant that restores youth?", "options": ["Gilgamesh plants it in Uruk", "A snake steals it and sheds its skin while Gilgamesh bathes", "It turns into stone", "Utnapishtim takes it back"], "answer": 1, "explanation": "The snake explains ancient lore about shedding skin—and forces Gilgamesh to return empty-handed."},
+    {"q": "How does the Epic of Gilgamesh end its main narrative (Tablet XI)?", "options": ["Gilgamesh becomes a god", "Gilgamesh returns to Uruk and appreciates the enduring beauty of its city walls", "He conquers Nineveh", "He sails away forever"], "answer": 1, "explanation": "Echoing its opening lines, the epic finds meaning not in escaping death, but in human craft, community, and memory."},
+    {"q": "Why does Colombia hold the world's highest number of documented bird species?", "options": ["It imports birds for zoos", "Three parallel Andean ranges and twin ocean coasts create stacked microclimates", "It sits in the Arctic", "It has no forests"], "answer": 1, "explanation": "From snow-capped peaks to Amazon rainforest and two oceans, Colombia hosts nearly 20% of global bird species."},
+    {"q": "What Indigenous highland ceremony inspired the European legend of 'El Dorado'?", "options": ["Carving stone spheres in Costa Rica", "Muisca leaders dusted in gold offering treasures into Lake Guatavita", "Building pyramids of silver", "Trading spices in Cartagena"], "answer": 1, "explanation": "Muisca mastery of lost-wax goldwork and sacred lake offerings sparked Spanish treasure myths."},
+    {"q": "What is the population of Colombia (World Bank, 2025)?", "options": ["5.3 million", "23 million", "53,425,635", "153 million"], "answer": 2, "explanation": "World Bank 2025 data places Colombia at 53,425,635 inhabitants."},
+    {"q": "What color was chosen to paint the Golden Gate Bridge when construction began in January 1933?", "options": ["Battleship gray", "Cobalt blue", "International Orange", "Emerald green"], "answer": 2, "explanation": "Architect Irving Morrow chose International Orange so the span stood out warmly against San Francisco's coastal fog."}
+  ],
+  "tryIt": {
+    "title": "Practice 'Ring Composition' in Six Lines",
+    "time": "10 minutes",
+    "materials": "Paper & pen",
+    "prompt": "The Epic of Gilgamesh opens and closes with the exact same invitation to admire Uruk's walls—yet the reader hears those words completely differently after the journey.",
+    "steps": [
+      "Write one short sentence describing an ordinary place you pass every day (a street, desk, porch, or kitchen window).",
+      "Write 4–6 sentences describing a challenge, loss, or turning point someone goes through far from home.",
+      "End by repeating your opening sentence almost word for word. Read the whole piece aloud and notice how the same words carry new weight the second time."
+    ]
+  },
+  "reflect": "Gilgamesh starts obsessed with doing something 'loud enough to defeat death,' and ends quietly proud of a well-built wall that shelters ordinary people. What lasting things in your own life feel more like a wall than a monster-hunt?"
+}

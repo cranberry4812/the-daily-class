@@ -1,0 +1,3287 @@
+[
+  {
+    "d": "2026-12-31",
+    "n": 1,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Prehistoric cave art",
+    "c": "CR",
+    "v": 1
+  },
+  {
+    "d": "2027-01-01",
+    "n": 2,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "The oldest musical instruments",
+    "c": "FM",
+    "v": 1
+  },
+  {
+    "d": "2027-01-02",
+    "n": 3,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Confucius",
+    "c": "LA",
+    "v": 1
+  },
+  {
+    "d": "2027-01-03",
+    "n": 4,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Human origins in Africa",
+    "c": "KM",
+    "v": 1
+  },
+  {
+    "d": "2027-01-04",
+    "n": 5,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Agricultural Revolution",
+    "c": "RS",
+    "v": 1
+  },
+  {
+    "d": "2027-01-05",
+    "n": 6,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "The Epic of Gilgamesh",
+    "c": "CO",
+    "v": 1
+  },
+  {
+    "d": "2027-01-06",
+    "n": 7,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The Big Bang and the age of the universe",
+    "c": "NR",
+    "v": 1
+  },
+  {
+    "d": "2027-01-07",
+    "n": 8,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Ancient Egyptian art",
+    "c": "HN",
+    "v": 1
+  },
+  {
+    "d": "2027-01-08",
+    "n": 9,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Music in ancient Mesopotamia and Egypt",
+    "c": "CI",
+    "v": 1
+  },
+  {
+    "d": "2027-01-09",
+    "n": 10,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "What is philosophy?",
+    "c": "FR",
+    "v": 1
+  },
+  {
+    "d": "2027-01-10",
+    "n": 11,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Çatalhöyük and the first towns",
+    "c": "AM",
+    "v": 1
+  },
+  {
+    "d": "2027-01-11",
+    "n": 12,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Sumer and the first cities",
+    "c": "VU",
+    "v": 1
+  },
+  {
+    "d": "2027-01-12",
+    "n": 13,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Ancient Egyptian literature: The Tale of Sinuhe",
+    "c": "NP",
+    "v": 1
+  },
+  {
+    "d": "2027-01-13",
+    "n": 14,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "How stars are born and die",
+    "c": "CN",
+    "v": 1
+  },
+  {
+    "d": "2027-01-14",
+    "n": 15,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Mesopotamian art and the ziggurat",
+    "c": "GA",
+    "v": 1
+  },
+  {
+    "d": "2027-01-15",
+    "n": 16,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Ancient Greek music and the theory of harmony",
+    "c": "GY",
+    "v": 1
+  },
+  {
+    "d": "2027-01-16",
+    "n": 17,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Laozi and Daoism",
+    "c": "MD",
+    "v": 1
+  },
+  {
+    "d": "2027-01-17",
+    "n": 18,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The invention of writing (cuneiform)",
+    "c": "LI",
+    "v": 1
+  },
+  {
+    "d": "2027-01-18",
+    "n": 19,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Ancient Egypt: the Old Kingdom and the pyramids",
+    "c": "PL",
+    "v": 1
+  },
+  {
+    "d": "2027-01-19",
+    "n": 20,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "The Rigveda",
+    "c": "MM",
+    "v": 1
+  },
+  {
+    "d": "2027-01-20",
+    "n": 21,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The formation of the Solar System",
+    "c": "TH",
+    "v": 1
+  },
+  {
+    "d": "2027-01-21",
+    "n": 22,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Minoan art and Knossos",
+    "c": "RU",
+    "v": 1
+  },
+  {
+    "d": "2027-01-22",
+    "n": 23,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Indian classical music: raga and tala",
+    "c": "MK",
+    "v": 1
+  },
+  {
+    "d": "2027-01-23",
+    "n": 24,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "The Buddha",
+    "c": "IE",
+    "v": 1
+  },
+  {
+    "d": "2027-01-24",
+    "n": 25,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Indus Valley civilization",
+    "c": "AT",
+    "v": 1
+  },
+  {
+    "d": "2027-01-25",
+    "n": 26,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Hammurabi and Babylon",
+    "c": "BO",
+    "v": 1
+  },
+  {
+    "d": "2027-01-26",
+    "n": 27,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Homer's Iliad",
+    "c": "CG",
+    "v": 1
+  },
+  {
+    "d": "2027-01-27",
+    "n": 28,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The Earth's structure and plate tectonics",
+    "c": "OM",
+    "v": 1
+  },
+  {
+    "d": "2027-01-28",
+    "n": 29,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Greek sculpture",
+    "c": "TT",
+    "v": 1
+  },
+  {
+    "d": "2027-01-29",
+    "n": 30,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Chinese traditional music and the guqin",
+    "c": "IN",
+    "v": 1
+  },
+  {
+    "d": "2027-01-30",
+    "n": 31,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Socrates",
+    "c": "MN",
+    "v": 1
+  },
+  {
+    "d": "2027-01-31",
+    "n": 32,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Ancient Egypt: the New Kingdom",
+    "c": "PS",
+    "v": 1
+  },
+  {
+    "d": "2027-02-01",
+    "n": 33,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Shang dynasty and Chinese bronze",
+    "c": "DE",
+    "v": 1
+  },
+  {
+    "d": "2027-02-02",
+    "n": 34,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Homer's Odyssey",
+    "c": "BT",
+    "v": 1
+  },
+  {
+    "d": "2027-02-03",
+    "n": 35,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The origin of life on Earth",
+    "c": "MX",
+    "v": 1
+  },
+  {
+    "d": "2027-02-04",
+    "n": 36,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "The Parthenon",
+    "c": "ST",
+    "v": 1
+  },
+  {
+    "d": "2027-02-05",
+    "n": 37,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Gregorian chant",
+    "c": "LR",
+    "v": 1
+  },
+  {
+    "d": "2027-02-06",
+    "n": 38,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Plato",
+    "c": "TD",
+    "v": 1
+  },
+  {
+    "d": "2027-02-07",
+    "n": 39,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Hittites and the Bronze Age collapse",
+    "c": "MU",
+    "v": 1
+  },
+  {
+    "d": "2027-02-08",
+    "n": 40,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Ancient Israel and the Hebrew Bible",
+    "c": "MY",
+    "v": 1
+  },
+  {
+    "d": "2027-02-09",
+    "n": 41,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Sappho and Greek lyric poetry",
+    "c": "TV",
+    "v": 1
+  },
+  {
+    "d": "2027-02-10",
+    "n": 42,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Photosynthesis",
+    "c": "TG",
+    "v": 1
+  },
+  {
+    "d": "2027-02-11",
+    "n": 43,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Roman architecture and the Pantheon",
+    "c": "NE",
+    "v": 1
+  },
+  {
+    "d": "2027-02-12",
+    "n": 44,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Hildegard of Bingen",
+    "c": "ZA",
+    "v": 1
+  },
+  {
+    "d": "2027-02-13",
+    "n": 45,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Aristotle",
+    "c": "LK",
+    "v": 1
+  },
+  {
+    "d": "2027-02-14",
+    "n": 46,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Phoenicians and the alphabet",
+    "c": "BI",
+    "v": 1
+  },
+  {
+    "d": "2027-02-15",
+    "n": 47,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Olmec civilization",
+    "c": "AF",
+    "v": 1
+  },
+  {
+    "d": "2027-02-16",
+    "n": 48,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "The Book of Job",
+    "c": "ET",
+    "v": 1
+  },
+  {
+    "d": "2027-02-17",
+    "n": 49,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The cell",
+    "c": "RW",
+    "v": 1
+  },
+  {
+    "d": "2027-02-18",
+    "n": 50,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "The Terracotta Army",
+    "c": "SV",
+    "v": 1
+  },
+  {
+    "d": "2027-02-19",
+    "n": 51,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "The troubadours",
+    "c": "NL",
+    "v": 1
+  },
+  {
+    "d": "2027-02-20",
+    "n": 52,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Stoicism",
+    "c": "CF",
+    "v": 1
+  },
+  {
+    "d": "2027-02-21",
+    "n": 53,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Assyrian Empire",
+    "c": "KP",
+    "v": 1
+  },
+  {
+    "d": "2027-02-22",
+    "n": 54,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Kingdom of Kush",
+    "c": "AE",
+    "v": 1
+  },
+  {
+    "d": "2027-02-23",
+    "n": 55,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Greek tragedy: Sophocles' Oedipus the King",
+    "c": "TL",
+    "v": 1
+  },
+  {
+    "d": "2027-02-24",
+    "n": 56,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "DNA and genes",
+    "c": "ME",
+    "v": 1
+  },
+  {
+    "d": "2027-02-25",
+    "n": 57,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Buddhist art and the stupa",
+    "c": "KG",
+    "v": 1
+  },
+  {
+    "d": "2027-02-26",
+    "n": 58,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Polyphony and Renaissance music",
+    "c": "ES",
+    "v": 1
+  },
+  {
+    "d": "2027-02-27",
+    "n": 59,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Epicurus",
+    "c": "PY",
+    "v": 1
+  },
+  {
+    "d": "2027-02-28",
+    "n": 60,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Ancient Greece: the polis and Athenian democracy",
+    "c": "AZ",
+    "v": 1
+  },
+  {
+    "d": "2027-03-01",
+    "n": 61,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Achaemenid Persian Empire",
+    "c": "LB",
+    "v": 1
+  },
+  {
+    "d": "2027-03-02",
+    "n": 62,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Aesop's Fables",
+    "c": "SZ",
+    "v": 1
+  },
+  {
+    "d": "2027-03-03",
+    "n": 63,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Evolution by natural selection",
+    "c": "AU",
+    "v": 1
+  },
+  {
+    "d": "2027-03-04",
+    "n": 64,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Ajanta Caves",
+    "c": "MG",
+    "v": 1
+  },
+  {
+    "d": "2027-03-05",
+    "n": 65,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Arab and Persian classical music",
+    "c": "JP",
+    "v": 1
+  },
+  {
+    "d": "2027-03-06",
+    "n": 66,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Mencius and Xunzi: is human nature good?",
+    "c": "CM",
+    "v": 1
+  },
+  {
+    "d": "2027-03-07",
+    "n": 67,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Persian Wars",
+    "c": "IS",
+    "v": 1
+  },
+  {
+    "d": "2027-03-08",
+    "n": 68,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Zhou dynasty and the Warring States period",
+    "c": "MR",
+    "v": 1
+  },
+  {
+    "d": "2027-03-09",
+    "n": 69,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "The Classic of Poetry (Shijing)",
+    "c": "QA",
+    "v": 1
+  },
+  {
+    "d": "2027-03-10",
+    "n": 70,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The Cambrian explosion",
+    "c": "TM",
+    "v": 1
+  },
+  {
+    "d": "2027-03-11",
+    "n": 71,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Maya art and architecture",
+    "c": "AG",
+    "v": 1
+  },
+  {
+    "d": "2027-03-12",
+    "n": 72,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "West African griots",
+    "c": "VC",
+    "v": 1
+  },
+  {
+    "d": "2027-03-13",
+    "n": 73,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Hinduism: core ideas",
+    "c": "EC",
+    "v": 1
+  },
+  {
+    "d": "2027-03-14",
+    "n": 74,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Alexander the Great and the Hellenistic world",
+    "c": "SM",
+    "v": 1
+  },
+  {
+    "d": "2027-03-15",
+    "n": 75,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Maurya Empire and Ashoka",
+    "c": "US",
+    "v": 1
+  },
+  {
+    "d": "2027-03-16",
+    "n": 76,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "The Mahabharata and the Bhagavad Gita",
+    "c": "BS",
+    "v": 1
+  },
+  {
+    "d": "2027-03-17",
+    "n": 77,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The age of dinosaurs and their extinction",
+    "c": "GR",
+    "v": 1
+  },
+  {
+    "d": "2027-03-18",
+    "n": 78,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Hagia Sophia",
+    "c": "FJ",
+    "v": 1
+  },
+  {
+    "d": "2027-03-19",
+    "n": 79,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Claudio Monteverdi and the birth of opera",
+    "c": "GB",
+    "v": 1
+  },
+  {
+    "d": "2027-03-20",
+    "n": 80,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Judaism: core ideas",
+    "c": "CA",
+    "v": 1
+  },
+  {
+    "d": "2027-03-21",
+    "n": 81,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Qin Shi Huang and the unification of China",
+    "c": "KH",
+    "v": 1
+  },
+  {
+    "d": "2027-03-22",
+    "n": 82,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Han dynasty and the Silk Road",
+    "c": "WS",
+    "v": 1
+  },
+  {
+    "d": "2027-03-23",
+    "n": 83,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "The Ramayana",
+    "c": "DK",
+    "v": 1
+  },
+  {
+    "d": "2027-03-24",
+    "n": 84,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The human brain",
+    "c": "SR",
+    "v": 1
+  },
+  {
+    "d": "2027-03-25",
+    "n": 85,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Islamic geometric art and calligraphy",
+    "c": "CU",
+    "v": 1
+  },
+  {
+    "d": "2027-03-26",
+    "n": 86,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Antonio Vivaldi",
+    "c": "PT",
+    "v": 1
+  },
+  {
+    "d": "2027-03-27",
+    "n": 87,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Christianity: core ideas",
+    "c": "SK",
+    "v": 1
+  },
+  {
+    "d": "2027-03-28",
+    "n": 88,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Roman Republic",
+    "c": "ER",
+    "v": 1
+  },
+  {
+    "d": "2027-03-29",
+    "n": 89,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Carthage and the Punic Wars",
+    "c": "CL",
+    "v": 1
+  },
+  {
+    "d": "2027-03-30",
+    "n": 90,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Virgil's Aeneid",
+    "c": "LY",
+    "v": 1
+  },
+  {
+    "d": "2027-03-31",
+    "n": 91,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The immune system",
+    "c": "SC",
+    "v": 1
+  },
+  {
+    "d": "2027-04-01",
+    "n": 92,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "The Book of Kells",
+    "c": "CD",
+    "v": 1
+  },
+  {
+    "d": "2027-04-02",
+    "n": 93,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Johann Sebastian Bach",
+    "c": "UZ",
+    "v": 1
+  },
+  {
+    "d": "2027-04-03",
+    "n": 94,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Islam: core ideas",
+    "c": "VN",
+    "v": 1
+  },
+  {
+    "d": "2027-04-04",
+    "n": 95,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Julius Caesar and the end of the Republic",
+    "c": "PE",
+    "v": 1
+  },
+  {
+    "d": "2027-04-05",
+    "n": 96,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Roman Empire under Augustus",
+    "c": "GE",
+    "v": 1
+  },
+  {
+    "d": "2027-04-06",
+    "n": 97,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Ovid's Metamorphoses",
+    "c": "UY",
+    "v": 1
+  },
+  {
+    "d": "2027-04-07",
+    "n": 98,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Germ theory of disease",
+    "c": "DM",
+    "v": 1
+  },
+  {
+    "d": "2027-04-08",
+    "n": 99,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Gothic cathedrals",
+    "c": "GM",
+    "v": 1
+  },
+  {
+    "d": "2027-04-09",
+    "n": 100,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "George Frideric Handel",
+    "c": "DZ",
+    "v": 1
+  },
+  {
+    "d": "2027-04-10",
+    "n": 101,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Augustine of Hippo",
+    "c": "IR",
+    "v": 1
+  },
+  {
+    "d": "2027-04-11",
+    "n": 102,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Kingdom of Aksum",
+    "c": "MH",
+    "v": 1
+  },
+  {
+    "d": "2027-04-12",
+    "n": 103,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Maya civilization",
+    "c": "ZM",
+    "v": 1
+  },
+  {
+    "d": "2027-04-13",
+    "n": 104,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Kalidasa's Shakuntala",
+    "c": "VA",
+    "v": 1
+  },
+  {
+    "d": "2027-04-14",
+    "n": 105,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Vaccines",
+    "c": "KW",
+    "v": 1
+  },
+  {
+    "d": "2027-04-15",
+    "n": 106,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Chinese landscape painting",
+    "c": "NO",
+    "v": 1
+  },
+  {
+    "d": "2027-04-16",
+    "n": 107,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Joseph Haydn",
+    "c": "BB",
+    "v": 1
+  },
+  {
+    "d": "2027-04-17",
+    "n": 108,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Avicenna (Ibn Sina)",
+    "c": "LC",
+    "v": 1
+  },
+  {
+    "d": "2027-04-18",
+    "n": 109,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Gupta Empire",
+    "c": "SA",
+    "v": 1
+  },
+  {
+    "d": "2027-04-19",
+    "n": 110,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The rise of Christianity in the Roman world",
+    "c": "BY",
+    "v": 1
+  },
+  {
+    "d": "2027-04-20",
+    "n": 111,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "One Thousand and One Nights",
+    "c": "BD",
+    "v": 1
+  },
+  {
+    "d": "2027-04-21",
+    "n": 112,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Antibiotics and penicillin",
+    "c": "IL",
+    "v": 1
+  },
+  {
+    "d": "2027-04-22",
+    "n": 113,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Benin Bronzes",
+    "c": "RO",
+    "v": 1
+  },
+  {
+    "d": "2027-04-23",
+    "n": 114,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Wolfgang Amadeus Mozart",
+    "c": "IT",
+    "v": 1
+  },
+  {
+    "d": "2027-04-24",
+    "n": 115,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Averroes (Ibn Rushd)",
+    "c": "GH",
+    "v": 1
+  },
+  {
+    "d": "2027-04-25",
+    "n": 116,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The fall of the Western Roman Empire",
+    "c": "SI",
+    "v": 1
+  },
+  {
+    "d": "2027-04-26",
+    "n": 117,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Byzantine Empire and Justinian",
+    "c": "DJ",
+    "v": 1
+  },
+  {
+    "d": "2027-04-27",
+    "n": 118,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Beowulf",
+    "c": "BW",
+    "v": 1
+  },
+  {
+    "d": "2027-04-28",
+    "n": 119,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Atoms and the periodic table",
+    "c": "BG",
+    "v": 1
+  },
+  {
+    "d": "2027-04-29",
+    "n": 120,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Giotto",
+    "c": "GW",
+    "v": 1
+  },
+  {
+    "d": "2027-04-30",
+    "n": 121,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Ludwig van Beethoven",
+    "c": "SE",
+    "v": 1
+  },
+  {
+    "d": "2027-05-01",
+    "n": 122,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Maimonides",
+    "c": "PW",
+    "v": 1
+  },
+  {
+    "d": "2027-05-02",
+    "n": 123,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The rise of Islam",
+    "c": "PK",
+    "v": 1
+  },
+  {
+    "d": "2027-05-03",
+    "n": 124,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Umayyad and Abbasid caliphates",
+    "c": "BZ",
+    "v": 1
+  },
+  {
+    "d": "2027-05-04",
+    "n": 125,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "The Tale of Genji",
+    "c": "NI",
+    "v": 1
+  },
+  {
+    "d": "2027-05-05",
+    "n": 126,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Chemical reactions",
+    "c": "SL",
+    "v": 1
+  },
+  {
+    "d": "2027-05-06",
+    "n": 127,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Jan van Eyck",
+    "c": "EE",
+    "v": 1
+  },
+  {
+    "d": "2027-05-07",
+    "n": 128,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Franz Schubert",
+    "c": "TN",
+    "v": 1
+  },
+  {
+    "d": "2027-05-08",
+    "n": 129,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Thomas Aquinas",
+    "c": "PG",
+    "v": 1
+  },
+  {
+    "d": "2027-05-09",
+    "n": 130,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Tang dynasty",
+    "c": "HR",
+    "v": 1
+  },
+  {
+    "d": "2027-05-10",
+    "n": 131,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Charlemagne and the Carolingian Empire",
+    "c": "YE",
+    "v": 1
+  },
+  {
+    "d": "2027-05-11",
+    "n": 132,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "The Shahnameh of Ferdowsi",
+    "c": "BA",
+    "v": 1
+  },
+  {
+    "d": "2027-05-12",
+    "n": 133,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Newton's laws of motion",
+    "c": "DO",
+    "v": 1
+  },
+  {
+    "d": "2027-05-13",
+    "n": 134,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Leonardo da Vinci",
+    "c": "GN",
+    "v": 1
+  },
+  {
+    "d": "2027-05-14",
+    "n": 135,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Frédéric Chopin",
+    "c": "GQ",
+    "v": 1
+  },
+  {
+    "d": "2027-05-15",
+    "n": 136,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Ibn Khaldun",
+    "c": "CV",
+    "v": 1
+  },
+  {
+    "d": "2027-05-16",
+    "n": 137,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Vikings",
+    "c": "NZ",
+    "v": 1
+  },
+  {
+    "d": "2027-05-17",
+    "n": 138,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Ghana Empire and trans-Saharan trade",
+    "c": "BN",
+    "v": 1
+  },
+  {
+    "d": "2027-05-18",
+    "n": 139,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Rumi",
+    "c": "SN",
+    "v": 1
+  },
+  {
+    "d": "2027-05-19",
+    "n": 140,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Gravity",
+    "c": "TJ",
+    "v": 1
+  },
+  {
+    "d": "2027-05-20",
+    "n": 141,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Michelangelo and the Sistine Chapel",
+    "c": "CZ",
+    "v": 1
+  },
+  {
+    "d": "2027-05-21",
+    "n": 142,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Giuseppe Verdi",
+    "c": "TO",
+    "v": 1
+  },
+  {
+    "d": "2027-05-22",
+    "n": 143,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Machiavelli",
+    "c": "BE",
+    "v": 1
+  },
+  {
+    "d": "2027-05-23",
+    "n": 144,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Kievan Rus'",
+    "c": "MW",
+    "v": 1
+  },
+  {
+    "d": "2027-05-24",
+    "n": 145,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Song dynasty",
+    "c": "MT",
+    "v": 1
+  },
+  {
+    "d": "2027-05-25",
+    "n": 146,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Dante's Divine Comedy",
+    "c": "GT",
+    "v": 1
+  },
+  {
+    "d": "2027-05-26",
+    "n": 147,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Energy and thermodynamics",
+    "c": "TR",
+    "v": 1
+  },
+  {
+    "d": "2027-05-27",
+    "n": 148,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Raphael",
+    "c": "LU",
+    "v": 1
+  },
+  {
+    "d": "2027-05-28",
+    "n": 149,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Richard Wagner",
+    "c": "LT",
+    "v": 1
+  },
+  {
+    "d": "2027-05-29",
+    "n": 150,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Descartes",
+    "c": "SS",
+    "v": 1
+  },
+  {
+    "d": "2027-05-30",
+    "n": 151,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Norman Conquest of England",
+    "c": "BF",
+    "v": 1
+  },
+  {
+    "d": "2027-05-31",
+    "n": 152,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Crusades",
+    "c": "JO",
+    "v": 1
+  },
+  {
+    "d": "2027-06-01",
+    "n": 153,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Boccaccio's Decameron",
+    "c": "MZ",
+    "v": 1
+  },
+  {
+    "d": "2027-06-02",
+    "n": 154,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Electricity and magnetism",
+    "c": "FI",
+    "v": 1
+  },
+  {
+    "d": "2027-06-03",
+    "n": 155,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Albrecht Dürer",
+    "c": "KN",
+    "v": 1
+  },
+  {
+    "d": "2027-06-04",
+    "n": 156,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Pyotr Ilyich Tchaikovsky",
+    "c": "NG",
+    "v": 1
+  },
+  {
+    "d": "2027-06-05",
+    "n": 157,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Thomas Hobbes",
+    "c": "UG",
+    "v": 1
+  },
+  {
+    "d": "2027-06-06",
+    "n": 158,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Khmer Empire and Angkor",
+    "c": "ID",
+    "v": 1
+  },
+  {
+    "d": "2027-06-07",
+    "n": 159,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Feudal Japan and the samurai",
+    "c": "SB",
+    "v": 1
+  },
+  {
+    "d": "2027-06-08",
+    "n": 160,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Chaucer's Canterbury Tales",
+    "c": "KR",
+    "v": 1
+  },
+  {
+    "d": "2027-06-09",
+    "n": 161,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Light and the electromagnetic spectrum",
+    "c": "CY",
+    "v": 1
+  },
+  {
+    "d": "2027-06-10",
+    "n": 162,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "The Taj Mahal",
+    "c": "EG",
+    "v": 1
+  },
+  {
+    "d": "2027-06-11",
+    "n": 163,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Johannes Brahms",
+    "c": "BJ",
+    "v": 1
+  },
+  {
+    "d": "2027-06-12",
+    "n": 164,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "John Locke",
+    "c": "SG",
+    "v": 1
+  },
+  {
+    "d": "2027-06-13",
+    "n": 165,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Magna Carta",
+    "c": "BH",
+    "v": 1
+  },
+  {
+    "d": "2027-06-14",
+    "n": 166,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Mongol Empire",
+    "c": "SO",
+    "v": 1
+  },
+  {
+    "d": "2027-06-15",
+    "n": 167,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Sundiata: the Epic of Old Mali",
+    "c": "GD",
+    "v": 1
+  },
+  {
+    "d": "2027-06-16",
+    "n": 168,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Sound and waves",
+    "c": "CH",
+    "v": 1
+  },
+  {
+    "d": "2027-06-17",
+    "n": 169,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Mughal miniature painting",
+    "c": "IQ",
+    "v": 1
+  },
+  {
+    "d": "2027-06-18",
+    "n": 170,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Antonín Dvořák",
+    "c": "LS",
+    "v": 1
+  },
+  {
+    "d": "2027-06-19",
+    "n": 171,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Baruch Spinoza",
+    "c": "HU",
+    "v": 1
+  },
+  {
+    "d": "2027-06-20",
+    "n": 172,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Mali Empire and Mansa Musa",
+    "c": "ZW",
+    "v": 1
+  },
+  {
+    "d": "2027-06-21",
+    "n": 173,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Black Death",
+    "c": "AR",
+    "v": 1
+  },
+  {
+    "d": "2027-06-22",
+    "n": 174,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Journey to the West",
+    "c": "NA",
+    "v": 1
+  },
+  {
+    "d": "2027-06-23",
+    "n": 175,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Relativity",
+    "c": "MC",
+    "v": 1
+  },
+  {
+    "d": "2027-06-24",
+    "n": 176,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Caravaggio",
+    "c": "VE",
+    "v": 1
+  },
+  {
+    "d": "2027-06-25",
+    "n": 177,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Gamelan of Indonesia",
+    "c": "UA",
+    "v": 1
+  },
+  {
+    "d": "2027-06-26",
+    "n": 178,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "David Hume",
+    "c": "TZ",
+    "v": 1
+  },
+  {
+    "d": "2027-06-27",
+    "n": 179,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Great Zimbabwe",
+    "c": "KZ",
+    "v": 1
+  },
+  {
+    "d": "2027-06-28",
+    "n": 180,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Ottoman Empire and the fall of Constantinople",
+    "c": "AL",
+    "v": 1
+  },
+  {
+    "d": "2027-06-29",
+    "n": 181,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Cervantes' Don Quixote",
+    "c": "JM",
+    "v": 1
+  },
+  {
+    "d": "2027-06-30",
+    "n": 182,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Quantum mechanics",
+    "c": "MA",
+    "v": 1
+  },
+  {
+    "d": "2027-07-01",
+    "n": 183,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Rembrandt",
+    "c": "SY",
+    "v": 1
+  },
+  {
+    "d": "2027-07-02",
+    "n": 184,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Claude Debussy",
+    "c": "KE",
+    "v": 1
+  },
+  {
+    "d": "2027-07-03",
+    "n": 185,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Rousseau",
+    "c": "HT",
+    "v": 1
+  },
+  {
+    "d": "2027-07-04",
+    "n": 186,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Ming dynasty and Zheng He's voyages",
+    "c": "LV",
+    "v": 1
+  },
+  {
+    "d": "2027-07-05",
+    "n": 187,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Aztec Empire",
+    "c": "PH",
+    "v": 1
+  },
+  {
+    "d": "2027-07-06",
+    "n": 188,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Shakespeare's Hamlet",
+    "c": "BR",
+    "v": 1
+  },
+  {
+    "d": "2027-07-07",
+    "n": 189,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Nuclear fission and fusion",
+    "c": "ML",
+    "v": 1
+  },
+  {
+    "d": "2027-07-08",
+    "n": 190,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Diego Velázquez",
+    "c": "KI",
+    "v": 1
+  },
+  {
+    "d": "2027-07-09",
+    "n": 191,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Igor Stravinsky",
+    "c": "AO",
+    "v": 1
+  },
+  {
+    "d": "2027-07-10",
+    "n": 192,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Immanuel Kant",
+    "c": "MV",
+    "v": 1
+  },
+  {
+    "d": "2027-07-11",
+    "n": 193,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Inca Empire",
+    "c": "SD",
+    "v": 1
+  },
+  {
+    "d": "2027-07-12",
+    "n": 194,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Renaissance in Italy",
+    "c": "PA",
+    "v": 1
+  },
+  {
+    "d": "2027-07-13",
+    "n": 195,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Molière",
+    "c": "AD",
+    "v": 1
+  },
+  {
+    "d": "2027-07-14",
+    "n": 196,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The Moon",
+    "c": "NG",
+    "v": 2
+  },
+  {
+    "d": "2027-07-15",
+    "n": 197,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Johannes Vermeer",
+    "c": "BI",
+    "v": 2
+  },
+  {
+    "d": "2027-07-16",
+    "n": 198,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "The blues",
+    "c": "NL",
+    "v": 2
+  },
+  {
+    "d": "2027-07-17",
+    "n": 199,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Adam Smith",
+    "c": "AT",
+    "v": 2
+  },
+  {
+    "d": "2027-07-18",
+    "n": 200,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The printing press",
+    "c": "SS",
+    "v": 2
+  },
+  {
+    "d": "2027-07-19",
+    "n": 201,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Columbus and the Columbian Exchange",
+    "c": "JM",
+    "v": 2
+  },
+  {
+    "d": "2027-07-20",
+    "n": 202,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Sor Juana Inés de la Cruz",
+    "c": "SK",
+    "v": 2
+  },
+  {
+    "d": "2027-07-21",
+    "n": 203,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Mars",
+    "c": "LC",
+    "v": 2
+  },
+  {
+    "d": "2027-07-22",
+    "n": 204,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Hokusai and ukiyo-e",
+    "c": "EG",
+    "v": 2
+  },
+  {
+    "d": "2027-07-23",
+    "n": 205,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Jazz: Louis Armstrong",
+    "c": "GY",
+    "v": 2
+  },
+  {
+    "d": "2027-07-24",
+    "n": 206,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Mary Wollstonecraft",
+    "c": "HR",
+    "v": 2
+  },
+  {
+    "d": "2027-07-25",
+    "n": 207,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Protestant Reformation",
+    "c": "IR",
+    "v": 2
+  },
+  {
+    "d": "2027-07-26",
+    "n": 208,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Spanish conquest of the Americas",
+    "c": "SN",
+    "v": 2
+  },
+  {
+    "d": "2027-07-27",
+    "n": 209,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Matsuo Bashō",
+    "c": "JP",
+    "v": 2
+  },
+  {
+    "d": "2027-07-28",
+    "n": 210,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Jupiter and its moons",
+    "c": "SV",
+    "v": 2
+  },
+  {
+    "d": "2027-07-29",
+    "n": 211,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Francisco Goya",
+    "c": "LV",
+    "v": 2
+  },
+  {
+    "d": "2027-07-30",
+    "n": 212,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Duke Ellington",
+    "c": "MY",
+    "v": 2
+  },
+  {
+    "d": "2027-07-31",
+    "n": 213,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Utilitarianism: Bentham and Mill",
+    "c": "YE",
+    "v": 2
+  },
+  {
+    "d": "2027-08-01",
+    "n": 214,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Mughal Empire",
+    "c": "SM",
+    "v": 2
+  },
+  {
+    "d": "2027-08-02",
+    "n": 215,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Atlantic slave trade",
+    "c": "GT",
+    "v": 2
+  },
+  {
+    "d": "2027-08-03",
+    "n": 216,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Voltaire's Candide",
+    "c": "OM",
+    "v": 2
+  },
+  {
+    "d": "2027-08-04",
+    "n": 217,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Black holes",
+    "c": "NI",
+    "v": 2
+  },
+  {
+    "d": "2027-08-05",
+    "n": 218,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "J. M. W. Turner",
+    "c": "LT",
+    "v": 2
+  },
+  {
+    "d": "2027-08-06",
+    "n": 219,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Tango",
+    "c": "QA",
+    "v": 2
+  },
+  {
+    "d": "2027-08-07",
+    "n": 220,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Hegel",
+    "c": "JO",
+    "v": 2
+  },
+  {
+    "d": "2027-08-08",
+    "n": 221,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Safavid Empire",
+    "c": "BZ",
+    "v": 2
+  },
+  {
+    "d": "2027-08-09",
+    "n": 222,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Tokugawa shogunate",
+    "c": "NP",
+    "v": 2
+  },
+  {
+    "d": "2027-08-10",
+    "n": 223,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Jane Austen's Pride and Prejudice",
+    "c": "VC",
+    "v": 2
+  },
+  {
+    "d": "2027-08-11",
+    "n": 224,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Galaxies and the Milky Way",
+    "c": "CV",
+    "v": 2
+  },
+  {
+    "d": "2027-08-12",
+    "n": 225,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Impressionism and Claude Monet",
+    "c": "AG",
+    "v": 2
+  },
+  {
+    "d": "2027-08-13",
+    "n": 226,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Samba and bossa nova",
+    "c": "ZW",
+    "v": 2
+  },
+  {
+    "d": "2027-08-14",
+    "n": 227,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Karl Marx",
+    "c": "TZ",
+    "v": 2
+  },
+  {
+    "d": "2027-08-15",
+    "n": 228,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Thirty Years' War",
+    "c": "US",
+    "v": 2
+  },
+  {
+    "d": "2027-08-16",
+    "n": 229,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Scientific Revolution",
+    "c": "NR",
+    "v": 2
+  },
+  {
+    "d": "2027-08-17",
+    "n": 230,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Mary Shelley's Frankenstein",
+    "c": "CD",
+    "v": 2
+  },
+  {
+    "d": "2027-08-18",
+    "n": 231,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Exoplanets",
+    "c": "AO",
+    "v": 2
+  },
+  {
+    "d": "2027-08-19",
+    "n": 232,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Vincent van Gogh",
+    "c": "TH",
+    "v": 2
+  },
+  {
+    "d": "2027-08-20",
+    "n": 233,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Flamenco",
+    "c": "FM",
+    "v": 2
+  },
+  {
+    "d": "2027-08-21",
+    "n": 234,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Charles Darwin's ideas and society",
+    "c": "HN",
+    "v": 2
+  },
+  {
+    "d": "2027-08-22",
+    "n": 235,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The English Civil War and the Glorious Revolution",
+    "c": "AE",
+    "v": 2
+  },
+  {
+    "d": "2027-08-23",
+    "n": 236,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Qing dynasty",
+    "c": "MH",
+    "v": 2
+  },
+  {
+    "d": "2027-08-24",
+    "n": 237,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Pushkin's Eugene Onegin",
+    "c": "CM",
+    "v": 2
+  },
+  {
+    "d": "2027-08-25",
+    "n": 238,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The water cycle",
+    "c": "TN",
+    "v": 2
+  },
+  {
+    "d": "2027-08-26",
+    "n": 239,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Paul Cézanne",
+    "c": "SO",
+    "v": 2
+  },
+  {
+    "d": "2027-08-27",
+    "n": 240,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Fado",
+    "c": "ES",
+    "v": 2
+  },
+  {
+    "d": "2027-08-28",
+    "n": 241,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Friedrich Nietzsche",
+    "c": "ST",
+    "v": 2
+  },
+  {
+    "d": "2027-08-29",
+    "n": 242,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Enlightenment",
+    "c": "MK",
+    "v": 2
+  },
+  {
+    "d": "2027-08-30",
+    "n": 243,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The American Revolution",
+    "c": "CL",
+    "v": 2
+  },
+  {
+    "d": "2027-08-31",
+    "n": 244,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Frederick Douglass's Narrative",
+    "c": "KM",
+    "v": 2
+  },
+  {
+    "d": "2027-09-01",
+    "n": 245,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Weather and climate",
+    "c": "DZ",
+    "v": 2
+  },
+  {
+    "d": "2027-09-02",
+    "n": 246,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Auguste Rodin",
+    "c": "SZ",
+    "v": 2
+  },
+  {
+    "d": "2027-09-03",
+    "n": 247,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Andean music",
+    "c": "MC",
+    "v": 2
+  },
+  {
+    "d": "2027-09-04",
+    "n": 248,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Sigmund Freud",
+    "c": "MR",
+    "v": 2
+  },
+  {
+    "d": "2027-09-05",
+    "n": 249,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The French Revolution",
+    "c": "PE",
+    "v": 2
+  },
+  {
+    "d": "2027-09-06",
+    "n": 250,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Haitian Revolution",
+    "c": "PG",
+    "v": 2
+  },
+  {
+    "d": "2027-09-07",
+    "n": 251,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Charles Dickens",
+    "c": "IN",
+    "v": 2
+  },
+  {
+    "d": "2027-09-08",
+    "n": 252,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The ocean",
+    "c": "PA",
+    "v": 2
+  },
+  {
+    "d": "2027-09-09",
+    "n": 253,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Art Nouveau",
+    "c": "IE",
+    "v": 2
+  },
+  {
+    "d": "2027-09-10",
+    "n": 254,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Son cubano and salsa",
+    "c": "GA",
+    "v": 2
+  },
+  {
+    "d": "2027-09-11",
+    "n": 255,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "W. E. B. Du Bois",
+    "c": "MN",
+    "v": 2
+  },
+  {
+    "d": "2027-09-12",
+    "n": 256,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Napoleon",
+    "c": "VN",
+    "v": 2
+  },
+  {
+    "d": "2027-09-13",
+    "n": 257,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Latin American wars of independence",
+    "c": "ZM",
+    "v": 2
+  },
+  {
+    "d": "2027-09-14",
+    "n": 258,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Herman Melville's Moby-Dick",
+    "c": "VE",
+    "v": 2
+  },
+  {
+    "d": "2027-09-15",
+    "n": 259,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Ice ages",
+    "c": "FI",
+    "v": 2
+  },
+  {
+    "d": "2027-09-16",
+    "n": 260,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Gustav Klimt",
+    "c": "MT",
+    "v": 2
+  },
+  {
+    "d": "2027-09-17",
+    "n": 261,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Gospel music",
+    "c": "RS",
+    "v": 2
+  },
+  {
+    "d": "2027-09-18",
+    "n": 262,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Mahatma Gandhi and nonviolence",
+    "c": "MD",
+    "v": 2
+  },
+  {
+    "d": "2027-09-19",
+    "n": 263,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Industrial Revolution",
+    "c": "AD",
+    "v": 2
+  },
+  {
+    "d": "2027-09-20",
+    "n": 264,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The abolition of slavery",
+    "c": "GD",
+    "v": 2
+  },
+  {
+    "d": "2027-09-21",
+    "n": 265,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Walt Whitman's Leaves of Grass",
+    "c": "TJ",
+    "v": 2
+  },
+  {
+    "d": "2027-09-22",
+    "n": 266,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Volcanoes",
+    "c": "UA",
+    "v": 2
+  },
+  {
+    "d": "2027-09-23",
+    "n": 267,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Pablo Picasso and Cubism",
+    "c": "GW",
+    "v": 2
+  },
+  {
+    "d": "2027-09-24",
+    "n": 268,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Country music",
+    "c": "TR",
+    "v": 2
+  },
+  {
+    "d": "2027-09-25",
+    "n": 269,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Existentialism: Sartre",
+    "c": "LS",
+    "v": 2
+  },
+  {
+    "d": "2027-09-26",
+    "n": 270,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Opium Wars",
+    "c": "SC",
+    "v": 2
+  },
+  {
+    "d": "2027-09-27",
+    "n": 271,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Revolutions of 1848",
+    "c": "ER",
+    "v": 2
+  },
+  {
+    "d": "2027-09-28",
+    "n": 272,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Emily Dickinson",
+    "c": "CZ",
+    "v": 2
+  },
+  {
+    "d": "2027-09-29",
+    "n": 273,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Earthquakes",
+    "c": "LU",
+    "v": 2
+  },
+  {
+    "d": "2027-09-30",
+    "n": 274,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Henri Matisse",
+    "c": "LB",
+    "v": 2
+  },
+  {
+    "d": "2027-10-01",
+    "n": 275,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Rock and roll",
+    "c": "EE",
+    "v": 2
+  },
+  {
+    "d": "2027-10-02",
+    "n": 276,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Simone de Beauvoir",
+    "c": "SL",
+    "v": 2
+  },
+  {
+    "d": "2027-10-03",
+    "n": 277,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The American Civil War",
+    "c": "KN",
+    "v": 2
+  },
+  {
+    "d": "2027-10-04",
+    "n": 278,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Meiji Restoration",
+    "c": "CU",
+    "v": 2
+  },
+  {
+    "d": "2027-10-05",
+    "n": 279,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Leo Tolstoy's War and Peace",
+    "c": "AF",
+    "v": 2
+  },
+  {
+    "d": "2027-10-06",
+    "n": 280,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Ecosystems and food webs",
+    "c": "ZA",
+    "v": 2
+  },
+  {
+    "d": "2027-10-07",
+    "n": 281,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Wassily Kandinsky and abstraction",
+    "c": "ME",
+    "v": 2
+  },
+  {
+    "d": "2027-10-08",
+    "n": 282,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "The Beatles",
+    "c": "KW",
+    "v": 2
+  },
+  {
+    "d": "2027-10-09",
+    "n": 283,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Hannah Arendt",
+    "c": "KG",
+    "v": 2
+  },
+  {
+    "d": "2027-10-10",
+    "n": 284,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The unification of Italy and Germany",
+    "c": "LK",
+    "v": 2
+  },
+  {
+    "d": "2027-10-11",
+    "n": 285,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Scramble for Africa",
+    "c": "AU",
+    "v": 2
+  },
+  {
+    "d": "2027-10-12",
+    "n": 286,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Fyodor Dostoevsky's Crime and Punishment",
+    "c": "BF",
+    "v": 2
+  },
+  {
+    "d": "2027-10-13",
+    "n": 287,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Biodiversity",
+    "c": "TV",
+    "v": 2
+  },
+  {
+    "d": "2027-10-14",
+    "n": 288,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "The Bauhaus",
+    "c": "TG",
+    "v": 2
+  },
+  {
+    "d": "2027-10-15",
+    "n": 289,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Reggae and Bob Marley",
+    "c": "BD",
+    "v": 2
+  },
+  {
+    "d": "2027-10-16",
+    "n": 290,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "John Maynard Keynes",
+    "c": "DK",
+    "v": 2
+  },
+  {
+    "d": "2027-10-17",
+    "n": 291,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Russian Revolution",
+    "c": "IS",
+    "v": 2
+  },
+  {
+    "d": "2027-10-18",
+    "n": 292,
+    "w": "Mon",
+    "t": "History",
+    "topic": "World War I",
+    "c": "PY",
+    "v": 2
+  },
+  {
+    "d": "2027-10-19",
+    "n": 293,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Rabindranath Tagore",
+    "c": "SB",
+    "v": 2
+  },
+  {
+    "d": "2027-10-20",
+    "n": 294,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Climate change: the evidence",
+    "c": "VU",
+    "v": 2
+  },
+  {
+    "d": "2027-10-21",
+    "n": 295,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Mexican muralism: Diego Rivera",
+    "c": "IL",
+    "v": 2
+  },
+  {
+    "d": "2027-10-22",
+    "n": 296,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Afrobeat and Fela Kuti",
+    "c": "DE",
+    "v": 2
+  },
+  {
+    "d": "2027-10-23",
+    "n": 297,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Frantz Fanon",
+    "c": "CH",
+    "v": 2
+  },
+  {
+    "d": "2027-10-24",
+    "n": 298,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Treaty of Versailles and the League of Nations",
+    "c": "BO",
+    "v": 2
+  },
+  {
+    "d": "2027-10-25",
+    "n": 299,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Great Depression",
+    "c": "PH",
+    "v": 2
+  },
+  {
+    "d": "2027-10-26",
+    "n": 300,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Anton Chekhov",
+    "c": "AR",
+    "v": 2
+  },
+  {
+    "d": "2027-10-27",
+    "n": 301,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The number zero and place value",
+    "c": "NO",
+    "v": 2
+  },
+  {
+    "d": "2027-10-28",
+    "n": 302,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Frida Kahlo",
+    "c": "BB",
+    "v": 2
+  },
+  {
+    "d": "2027-10-29",
+    "n": 303,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Soul and Motown",
+    "c": "ML",
+    "v": 2
+  },
+  {
+    "d": "2027-10-30",
+    "n": 304,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Martin Luther King Jr.'s philosophy",
+    "c": "UZ",
+    "v": 2
+  },
+  {
+    "d": "2027-10-31",
+    "n": 305,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The rise of fascism",
+    "c": "TT",
+    "v": 2
+  },
+  {
+    "d": "2027-11-01",
+    "n": 306,
+    "w": "Mon",
+    "t": "History",
+    "topic": "World War II",
+    "c": "IT",
+    "v": 2
+  },
+  {
+    "d": "2027-11-02",
+    "n": 307,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Franz Kafka's The Metamorphosis",
+    "c": "BR",
+    "v": 2
+  },
+  {
+    "d": "2027-11-03",
+    "n": 308,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Pythagoras' theorem",
+    "c": "PW",
+    "v": 2
+  },
+  {
+    "d": "2027-11-04",
+    "n": 309,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Surrealism",
+    "c": "GQ",
+    "v": 2
+  },
+  {
+    "d": "2027-11-05",
+    "n": 310,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Hip hop",
+    "c": "BY",
+    "v": 2
+  },
+  {
+    "d": "2027-11-06",
+    "n": 311,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Human rights and the Universal Declaration",
+    "c": "SR",
+    "v": 2
+  },
+  {
+    "d": "2027-11-07",
+    "n": 312,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Holocaust",
+    "c": "PT",
+    "v": 2
+  },
+  {
+    "d": "2027-11-08",
+    "n": 313,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The United Nations and the post-war order",
+    "c": "BW",
+    "v": 2
+  },
+  {
+    "d": "2027-11-09",
+    "n": 314,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Lu Xun",
+    "c": "LA",
+    "v": 2
+  },
+  {
+    "d": "2027-11-10",
+    "n": 315,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Pi",
+    "c": "MU",
+    "v": 2
+  },
+  {
+    "d": "2027-11-11",
+    "n": 316,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Georgia O'Keeffe",
+    "c": "HT",
+    "v": 2
+  },
+  {
+    "d": "2027-11-12",
+    "n": 317,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Electronic music",
+    "c": "BA",
+    "v": 2
+  },
+  {
+    "d": "2027-11-13",
+    "n": 318,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Democracy: ideas and forms",
+    "c": "PL",
+    "v": 2
+  },
+  {
+    "d": "2027-11-14",
+    "n": 319,
+    "w": "Sun",
+    "t": "History",
+    "topic": "Indian independence and partition",
+    "c": "RU",
+    "v": 2
+  },
+  {
+    "d": "2027-11-15",
+    "n": 320,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Chinese Revolution of 1949",
+    "c": "BS",
+    "v": 2
+  },
+  {
+    "d": "2027-11-16",
+    "n": 321,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "James Joyce's Ulysses",
+    "c": "TD",
+    "v": 2
+  },
+  {
+    "d": "2027-11-17",
+    "n": 322,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Probability",
+    "c": "GE",
+    "v": 2
+  },
+  {
+    "d": "2027-11-18",
+    "n": 323,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Abstract Expressionism",
+    "c": "BJ",
+    "v": 2
+  },
+  {
+    "d": "2027-11-19",
+    "n": 324,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "K-pop",
+    "c": "SY",
+    "v": 2
+  },
+  {
+    "d": "2027-11-20",
+    "n": 325,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Economics: supply and demand",
+    "c": "KP",
+    "v": 2
+  },
+  {
+    "d": "2027-11-21",
+    "n": 326,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Cold War",
+    "c": "FR",
+    "v": 2
+  },
+  {
+    "d": "2027-11-22",
+    "n": 327,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Decolonization in Africa",
+    "c": "LI",
+    "v": 2
+  },
+  {
+    "d": "2027-11-23",
+    "n": 328,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Virginia Woolf",
+    "c": "PK",
+    "v": 2
+  },
+  {
+    "d": "2027-11-24",
+    "n": 329,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Computers and Alan Turing",
+    "c": "FJ",
+    "v": 2
+  },
+  {
+    "d": "2027-11-25",
+    "n": 330,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Pop Art",
+    "c": "MG",
+    "v": 2
+  },
+  {
+    "d": "2027-11-26",
+    "n": 331,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Film music",
+    "c": "MM",
+    "v": 2
+  },
+  {
+    "d": "2027-11-27",
+    "n": 332,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Logic and fallacies",
+    "c": "SD",
+    "v": 2
+  },
+  {
+    "d": "2027-11-28",
+    "n": 333,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Korean War",
+    "c": "CI",
+    "v": 2
+  },
+  {
+    "d": "2027-11-29",
+    "n": 334,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The civil rights movement in the United States",
+    "c": "CY",
+    "v": 2
+  },
+  {
+    "d": "2027-11-30",
+    "n": 335,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "The Harlem Renaissance",
+    "c": "MW",
+    "v": 2
+  },
+  {
+    "d": "2027-12-01",
+    "n": 336,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The internet: how it works",
+    "c": "ID",
+    "v": 2
+  },
+  {
+    "d": "2027-12-02",
+    "n": 337,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Photography as art",
+    "c": "GM",
+    "v": 2
+  },
+  {
+    "d": "2027-12-03",
+    "n": 338,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Minimalism: Philip Glass and Steve Reich",
+    "c": "CO",
+    "v": 2
+  },
+  {
+    "d": "2027-12-04",
+    "n": 339,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Ethics: the trolley problem",
+    "c": "TM",
+    "v": 2
+  },
+  {
+    "d": "2027-12-05",
+    "n": 340,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Cuban Revolution and the Cuban Missile Crisis",
+    "c": "KI",
+    "v": 2
+  },
+  {
+    "d": "2027-12-06",
+    "n": 341,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The Vietnam War",
+    "c": "BN",
+    "v": 2
+  },
+  {
+    "d": "2027-12-07",
+    "n": 342,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Jorge Luis Borges",
+    "c": "KR",
+    "v": 2
+  },
+  {
+    "d": "2027-12-08",
+    "n": 343,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "Artificial intelligence: how it works",
+    "c": "NA",
+    "v": 2
+  },
+  {
+    "d": "2027-12-09",
+    "n": 344,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Modern architecture",
+    "c": "AL",
+    "v": 2
+  },
+  {
+    "d": "2027-12-10",
+    "n": 345,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "How an orchestra works",
+    "c": "KZ",
+    "v": 2
+  },
+  {
+    "d": "2027-12-11",
+    "n": 346,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Philosophy of mind",
+    "c": "TO",
+    "v": 2
+  },
+  {
+    "d": "2027-12-12",
+    "n": 347,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The Space Race",
+    "c": "GB",
+    "v": 2
+  },
+  {
+    "d": "2027-12-13",
+    "n": 348,
+    "w": "Mon",
+    "t": "History",
+    "topic": "Apartheid in South Africa and its end",
+    "c": "MA",
+    "v": 2
+  },
+  {
+    "d": "2027-12-14",
+    "n": 349,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Gabriel García Márquez's One Hundred Years of Solitude",
+    "c": "MX",
+    "v": 2
+  },
+  {
+    "d": "2027-12-15",
+    "n": 350,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The Human Genome Project",
+    "c": "GN",
+    "v": 2
+  },
+  {
+    "d": "2027-12-16",
+    "n": 351,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Contemporary African art",
+    "c": "VA",
+    "v": 2
+  },
+  {
+    "d": "2027-12-17",
+    "n": 352,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "How the ear hears music",
+    "c": "TL",
+    "v": 2
+  },
+  {
+    "d": "2027-12-18",
+    "n": 353,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "What is knowledge?",
+    "c": "MZ",
+    "v": 2
+  },
+  {
+    "d": "2027-12-19",
+    "n": 354,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The fall of the Berlin Wall",
+    "c": "AZ",
+    "v": 2
+  },
+  {
+    "d": "2027-12-20",
+    "n": 355,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The dissolution of the Soviet Union",
+    "c": "BE",
+    "v": 2
+  },
+  {
+    "d": "2027-12-21",
+    "n": 356,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Chinua Achebe's Things Fall Apart",
+    "c": "NE",
+    "v": 2
+  },
+  {
+    "d": "2027-12-22",
+    "n": 357,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "CRISPR gene editing",
+    "c": "CN",
+    "v": 2
+  },
+  {
+    "d": "2027-12-23",
+    "n": 358,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Street art",
+    "c": "PS",
+    "v": 2
+  },
+  {
+    "d": "2027-12-24",
+    "n": 359,
+    "w": "Fri",
+    "t": "Music",
+    "topic": "Music and the brain",
+    "c": "CG",
+    "v": 2
+  },
+  {
+    "d": "2027-12-25",
+    "n": 360,
+    "w": "Sat",
+    "t": "Philosophy & Ideas",
+    "topic": "Ubuntu philosophy",
+    "c": "UG",
+    "v": 2
+  },
+  {
+    "d": "2027-12-26",
+    "n": 361,
+    "w": "Sun",
+    "t": "History",
+    "topic": "The European Union",
+    "c": "ET",
+    "v": 2
+  },
+  {
+    "d": "2027-12-27",
+    "n": 362,
+    "w": "Mon",
+    "t": "History",
+    "topic": "The digital revolution and the internet",
+    "c": "GH",
+    "v": 2
+  },
+  {
+    "d": "2027-12-28",
+    "n": 363,
+    "w": "Tue",
+    "t": "Literature",
+    "topic": "Toni Morrison",
+    "c": "NZ",
+    "v": 2
+  },
+  {
+    "d": "2027-12-29",
+    "n": 364,
+    "w": "Wed",
+    "t": "Science",
+    "topic": "The scientific method",
+    "c": "AM",
+    "v": 2
+  },
+  {
+    "d": "2027-12-30",
+    "n": 365,
+    "w": "Thu",
+    "t": "Art",
+    "topic": "Architecture for the 21st Century: Climate, Craft, and Cities",
+    "c": "BG",
+    "v": 2
+  }
+]

@@ -1,0 +1,4 @@
+android-widget/build/
+android-widget/*.jks
+.DS_Store
+*.log

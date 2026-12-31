@@ -1,0 +1,222 @@
+{
+  "date": "2027-01-06",
+  "day": 7,
+  "country": {
+    "cca2": "NR",
+    "lede": "At just 21 square kilometers, Nauru is the world's smallest island nation—a poignant Pacific story of phosphate riches, ecological damage, and small-island resilience against rising seas.",
+    "facts": [
+      ["Government center", "Yaren (de facto)", "no official capital"],
+      ["Population", "12,025", "2025 · World Bank"],
+      ["Area", "21 km²", "3rd smallest country by area"],
+      ["Languages", "Nauruan, English"],
+      ["Currency", "Australian dollar (AUD)"],
+      ["Independence", "31 January 1968", "from UN Trusteeship"],
+      ["Highest point", "Command Ridge (71 m)", "central limestone plateau"]
+    ],
+    "note": "In the 1970s and early 1980s, phosphate exports briefly gave Nauru one of the highest per-capita incomes in the entire world. Today, roughly 80% of the island's interior plateau remains a stark lunar landscape of jagged coral pinnacles left behind by strip mining.",
+    "photo": {
+      "title": "Nauru Aerial Shoreline",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Living_on_a_Blue_Planet_-_Nauru.jpg/960px-Living_on_a_Blue_Planet_-_Nauru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Living_on_a_Blue_Planet_-_Nauru.jpg",
+      "caption": "Coastal reef and turquoise Pacific waters off Nauru. You can walk or drive the entire ring road around the island—just 19 kilometers long—in under an hour.",
+      "author": "Hadi Zaher",
+      "license": "CC BY 2.0",
+      "alt": "Coastal coral reef and bright blue ocean along the green shore of Nauru"
+    },
+    "glossary": [
+      ["Phosphate rock", "Mineral-rich deposits formed over millennia from seabird guano interacting with coral limestone—used worldwide as agricultural fertilizer."],
+      ["Resource curse", "When heavy dependence on a single exported natural resource leaves a nation vulnerable to environmental harm and economic collapse once depleted."],
+      ["Raised coral atoll", "An ancient coral island lifted upward by tectonic forces above sea level, forming a flat central plateau ringed by narrow coastal sands."],
+      ["Frigatebird", "A sleek seabird central to traditional Nauruan culture, once tamed and trained on coastal perches."]
+    ],
+    "sections": [
+      {
+        "h": "A Single Oval Reef in the Equatorial Pacific",
+        "p": [
+          "Drop a pin almost directly on the equator in the central Pacific, roughly halfway between Hawaii and Australia, and you land on Nauru. Only Vatican City and Monaco are smaller in land area. A single paved ring road hugs the coast for just 19 kilometers, linking twelve traditional clans' districts around a narrow fertile strip of coconut palms and breadfruit trees. Inside that green coastal collar rises a limestone plateau known locally as 'Topside,' ringed by coral cliffs and surrounded by deep ocean drop-offs with no natural deep-water harbor."
+        ]
+      },
+      {
+        "h": "Phosphate Boom and Hard Lessons",
+        "p": [
+          "For thousands of years, migrating seabirds nested on Nauru's limestone plateau, leaving deep layers of guano that slowly hardened into exceptionally pure phosphate rock—a vital fertilizer powering modern industrial farming across Australia, New Zealand, and beyond. After Germany annexed the island in 1888 and phosphate mining began in 1906, control passed to a joint Australian–British–New Zealand administration until Nauru gained independence on 31 January 1968.",
+          "Suddenly, a tiny republic of a few thousand citizens owned billions of dollars' worth of fertilizer. For roughly two decades, Nauru built free schools and hospitals, bought an airline, and invested in skyscrapers abroad. Yet the boom proved painfully fragile. Mining stripped away topsoil and forest across nearly four-fifths of the island, leaving jagged limestone spires too barren to farm. Worse, declining reserves and unwise overseas investments erased much of the national trust fund by the 1990s. Economists now study Nauru as a sobering textbook example of how short-term resource wealth can outrun long-term ecological and financial stewardship."
+        ]
+      },
+      {
+        "h": "Climate Resilience and Everyday Life",
+        "p": [
+          "Today, Nauru's roughly 12,000 citizens focus on diversifying livelihoods—including fishing licenses, small-scale aquaculture, solar power expansion, and gradual coastal adaptation. Like its Pacific neighbors, Nauru contributes a vanishingly tiny fraction of global greenhouse emissions yet faces urgent threats from sea-level rise, saltwater intrusion into freshwater wells, and stronger storm surges. On a lighter cultural note, Nauruans remain fiercely proud of their unique Micronesian language, traditional frigatebird festivals, and national passion for Australian rules football and Olympic weightlifting."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Nauru Population (2025)", "https://data.worldbank.org/country/NR"],
+      ["Britannica: Nauru", "https://www.britannica.com/place/Nauru"],
+      ["CIA World Factbook: Nauru", "https://www.cia.gov/the-world-factbook/countries/nauru/"]
+    ]
+  },
+  "main": {
+    "title": "The Big Bang and the Age of the Universe",
+    "lede": "Everything you study this entire year—every continent, cave painting, flute, poem, and empire—exists inside a universe that began expanding about 13.8 billion years ago. Here is how astronomers know.",
+    "note": "The phrase 'Big Bang' was actually coined in 1949 by astronomer Fred Hoyle during a BBC radio broadcast—not as praise, but to poke fun at a theory he personally doubted! The evidence eventually won him over.",
+    "glossary": [
+      ["Big Bang", "The rapid expansion of space itself from an extremely hot, dense early state about 13.8 billion years ago—not an explosion inside pre-existing empty space."],
+      ["Redshift", "The stretching of light toward longer, redder wavelengths as distant galaxies move away from us because the space between us expands."],
+      ["Cosmic Microwave Background (CMB)", "The oldest light we can observe, released ~380,000 years after the Big Bang when atoms first formed and the universe turned transparent."],
+      ["Hubble's Law", "The discovery (1929) that farther galaxies recede faster from us, pointing directly to an expanding universe."],
+      ["Dark energy", "An unknown property driving the accelerating expansion of the universe discovered in 1998 via distant supernovae."],
+      ["Hubble tension", "An active modern puzzle: two precision methods for measuring today's cosmic expansion rate give slightly different numbers."]
+    ],
+    "sections": [
+      {
+        "h": "Not an Explosion—An Expansion of Space",
+        "p": [
+          "The most common misconception about cosmology starts with the name. 'Big Bang' invites us to picture a colossal firecracker erupting into a vast, dark room that was already waiting there. That picture is wrong. In Albert Einstein's general relativity, space and time themselves are dynamic. The Big Bang happened everywhere at once: there was no outer edge and no empty stage outside it. Picture baking raisin bread. As the dough swells in the oven, every raisin moves farther from every other raisin—not because the raisins are sprinting through the dough, but because the dough itself is stretching between them."
+        ]
+      },
+      {
+        "h": "Hubble, Lemaître, and Rewinding the Film",
+        "p": [
+          "In the 1920s, astronomer Edwin Hubble (building crucially on Henrietta Swan Leavitt's discovery of how to measure cosmic distances using Cepheid variable stars) observed that nearly all distant galaxies are redshifted—their light is stretched toward longer wavelengths, indicating they are rushing away from us. Better yet, the farther away a galaxy lies, the faster it recedes. The Belgian priest and physicist Georges Lemaître had independently solved Einstein's equations to predict exactly that: an expanding cosmos that began from what he called a 'primeval atom.' Rewind that film backward and every galaxy converges on an extraordinarily hot, dense state roughly 13.8 billion years ago."
+        ]
+      },
+      {
+        "h": "The First Three Minutes and the Oldest Light",
+        "p": [
+          "Astrophysics lets us trace the universe's baby steps with startling precision. One second after the beginning, temperatures plunged to roughly 10 billion °C, cool enough for protons and neutrons to survive. Within about three to five minutes, nuclear fusion knitted roughly a quarter of the universe's ordinary matter into helium, leaving nearly three-quarters hydrogen—a predicted ratio confirmed by telescopes today.",
+          "For the next 380,000 years, the cosmos was a glowing, opaque fog of free electrons scattering every photon instantly. Then it cooled below roughly 3,000 K (about 2,700 °C). Electrons locked onto nuclei to form the first neutral atoms, and suddenly light broke free to stream unimpeded across the universe. That ancient flash—stretched by 13.8 billion years of cosmic expansion from bright orange-white glow into faint microwaves—still bathes every cubic centimeter of space today. Penzias and Wilson stumbled across it by accident in 1964 while clearing pigeon droppings from a New Jersey radio antenna. Later satellites—COBE, WMAP, and ESA's Planck—mapped tiny temperature ripples (just parts per hundred thousand) in that Cosmic Microwave Background (CMB). Those microscopic ripples were the gravitational seeds that grew into every galaxy, star, and planet."
+        ]
+      },
+      {
+        "h": "Dark Ages, First Stars, and Dark Energy",
+        "p": [
+          "After releasing the CMB, the cosmos slid into the cosmic 'Dark Ages'—roughly 200 million years without a single star shining. Slowly, gravity pulled denser knots of hydrogen and helium together until the very first massive stars ignited, flooding space with ultraviolet light and forging the first heavier elements like carbon and oxygen in their dying explosions. By roughly 1 billion years after the Big Bang, galaxies filled the sky broadly as they do now; our own Solar System did not even form until 9.2 billion years in (4.6 billion years ago).",
+          "In 1998, two independent teams measuring distant Type Ia supernovae delivered a jaw-dropping surprise: gravity is not slowing the universe's expansion down. Over the last several billion years, the expansion has been speeding up. Scientists call the mysterious driver dark energy, making up roughly 68% of the cosmos's total energy budget (alongside ~27% invisible dark matter and only ~5% ordinary atoms like you, Nauru, and the stars!)."
+        ]
+      },
+      {
+        "h": "Honest Questions Still Open",
+        "p": [
+          "Good science always highlights what it does not yet know. Right now, astronomers wrestle with the 'Hubble tension': measuring the expansion rate from the early CMB gives about 67 km/s per megaparsec, while measuring nearby exploding stars gives closer to 73 km/s per megaparsec. Is there an overlooked measurement flaw—or exciting new physics waiting to be discovered? Meanwhile, the James Webb Space Telescope keeps peering back toward the first few hundred million years to watch the earliest galaxies ignite. We know enough to marvel—and enough remains mysterious to keep asking."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "after",
+      "log": true,
+      "caption": "Fig. 2 — Milestones of cosmic history, measured as time AFTER the Big Bang (NASA, logarithmic scale).",
+      "items": [
+        ["Most primordial helium forms", 0.00001, "≈3–5 minutes"],
+        ["Cosmic Microwave Background released", 380000, "≈380,000 yrs"],
+        ["First stars end the Dark Ages", 200000000, "≈200 million yrs"],
+        ["Universe transparent to starlight", 1000000000, "≈1 billion yrs"],
+        ["Solar System & Earth form", 9200000000, "≈9.2 billion yrs"],
+        ["Today (13.8 billion yrs total)", 13800000000, "≈13.8 billion yrs"]
+      ]
+    },
+    "sources": [
+      ["NASA Science: Overview of the Universe", "https://science.nasa.gov/universe/overview/"],
+      ["ESA: Planck and the Cosmic Microwave Background", "https://www.esa.int/Science_Exploration/Space_Science/Planck"],
+      ["Britannica: Big-Bang Model", "https://www.britannica.com/science/big-bang-model"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Planck All-Sky Map of the Cosmic Microwave Background",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Cosmic_Microwave_Background_%28CMB%29.jpeg/960px-Cosmic_Microwave_Background_%28CMB%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg",
+      "caption": "Tiny temperature fluctuations—just millionths of a degree—in light released 380,000 years after the Big Bang. Cooler blue patches became the gravitational seeds of future galaxy clusters.",
+      "author": "ESA and the Planck Collaboration",
+      "license": "CC BY 4.0"
+    },
+    {
+      "title": "Edwin Hubble (1889–1953)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Studio_portrait_photograph_of_Edwin_Powell_Hubble_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG",
+      "caption": "Portrait of astronomer Edwin Hubble, whose 1929 comparison of galaxy distances and redshifts confirmed the universe is expanding.",
+      "author": "Johan Hagemeyer",
+      "license": "Public domain"
+    }
+  ],
+  "onthisday": {
+    "year": 1838,
+    "title": "Samuel Morse publicly demonstrates the electric telegraph",
+    "text": "On 6 January 1838, inside the Speedwell Iron Works in Morristown, New Jersey, painter-turned-inventor Samuel Morse and his skilled partner Alfred Vail publicly demonstrated their electric telegraph across two miles of wire coiled around the factory. Pressing a key transmitted pulses of electricity representing letters in dots and dashes—the system remembered as Morse code—permanently separating the speed of human information from the speed of a galloping horse or sailing ship for the very first time.",
+    "sources": [
+      ["Britannica: Samuel F. B. Morse", "https://www.britannica.com/biography/Samuel-F-B-Morse"],
+      ["Library of Congress: Samuel Morse Papers", "https://www.loc.gov/collections/samuel-f-b-morse-papers/"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "The Big Bang, Cosmology part 1: Crash Course Astronomy #42",
+      "creator": "CrashCourse",
+      "youtubeId": "9B7Ix2VQEGo",
+      "url": "https://www.youtube.com/watch?v=9B7Ix2VQEGo",
+      "watchFor": "Pay close attention to why astronomers say there is no single 'center' of the Big Bang—just like dots painted on an inflating balloon."
+    },
+    {
+      "kind": "Video",
+      "title": "A Brief History of the Universe: Crash Course Astronomy #44",
+      "creator": "CrashCourse",
+      "youtubeId": "IGCVTSQw7WU",
+      "url": "https://www.youtube.com/watch?v=IGCVTSQw7WU",
+      "watchFor": "Note how ordinary atoms like carbon, oxygen, and iron make up only about 5% of the total universe."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Age", "front": "Age of the universe (NASA / Planck)", "back": "Approximately 13.8 billion years (our Solar System is ~4.6 billion years old)."},
+    {"tag": "Light", "front": "Cosmic Microwave Background (CMB)", "back": "The oldest observable light, released ~380,000 years after the Big Bang when atoms formed and space turned transparent."},
+    {"tag": "Physics", "front": "Redshift", "back": "Stretching of distant galaxy light toward redder wavelengths caused by expanding space."},
+    {"tag": "Pioneer", "front": "Henrietta Swan Leavitt & Georges Lemaître", "back": "Leavitt discovered how to measure cosmic distances with variable stars; Lemaître mathematically predicted the expanding universe."},
+    {"tag": "Composition", "front": "Cosmic energy budget", "back": "~68% dark energy, ~27% dark matter, and only ~5% ordinary atomic matter."},
+    {"tag": "Mystery", "front": "Hubble tension", "back": "Mismatch between cosmic expansion rates measured from the early CMB (~67) versus nearby supernovae (~73)."},
+    {"tag": "Country Fact", "front": "Nauru's area & status", "back": "Just 21 km²—the world's smallest island nation and 3rd smallest country overall, with no official capital (Yaren is de facto center)."},
+    {"tag": "Country Fact", "front": "Nauru's phosphate boom", "back": "20th-century seabird-guano phosphate mining briefly brought huge wealth before leaving ~80% of the island's interior barren."},
+    {"tag": "On This Day", "front": "6 January 1838", "back": "Samuel Morse and Alfred Vail publicly demonstrated the electric telegraph in Morristown, New Jersey."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these cosmic and terrestrial milestones from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Cosmic Microwave Background released as atoms form", "date": "≈380,000 yrs after Big Bang", "note": "Light travels freely for the first time."},
+      {"label": "First stars ignite, ending the cosmic Dark Ages", "date": "≈200 million yrs after Big Bang", "note": "Forged early heavy elements."},
+      {"label": "Our Solar System and Earth form", "date": "≈4.6 billion yrs ago", "note": "About 9.2 billion years after the Big Bang."},
+      {"label": "Samuel Morse demonstrates the electric telegraph", "date": "6 January 1838", "note": "Sent coded pulses over 2 miles of wire."},
+      {"label": "Penzias & Wilson detect the Cosmic Microwave Background", "date": "1964 CE", "note": "Accidental Nobel-winning discovery."},
+      {"label": "Nauru gains independence from UN Trusteeship", "date": "31 January 1968", "note": "World's smallest island republic."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "NR", "prompt": "Click the glowing marker for Nauru near the equator in the central Pacific.", "pins": ["NR", "KI", "TV", "FM", "SB"], "note": "Just 21 km²—ringed by a single 19-km coastal road."},
+    {"code": "BE", "prompt": "Find Belgium, home of physicist and priest Georges Lemaître, who first proposed the expanding universe.", "note": "Lemaître taught at the Catholic University of Leuven."},
+    {"code": "AU", "prompt": "Find Australia, Nauru's closest major economic partner and currency issuer (AUD).", "note": "Lies southwest of Nauru across the Coral Sea."},
+    {"code": "US", "prompt": "Find the United States, where both Edwin Hubble's telescope work and Penzias & Wilson's CMB detection took place.", "note": "Mount Wilson (California) and Holmdel (New Jersey)."}
+  ],
+  "quiz": [
+    {"q": "Approximately how old is the universe according to NASA and Planck measurements?", "options": ["4.6 billion years", "13.8 billion years", "42 billion years", "100 million years"], "answer": 1, "explanation": "4.6 billion years is the age of our Solar System; the universe began ~13.8 billion years ago."},
+    {"q": "Why is the raisin-bread analogy better than a firecracker for explaining the Big Bang?", "options": ["Because space itself expands everywhere rather than exploding into empty space", "Because galaxies are made of flour", "Because the universe has a sharp metal rim", "Because light cannot travel inside dough"], "answer": 0, "explanation": "The Big Bang was the expansion of space itself, not an explosion from one point inside pre-existing space."},
+    {"q": "Whose discovery of how to measure cosmic distances made Edwin Hubble's distance-redshift law possible?", "options": ["Isaac Newton", "Henrietta Swan Leavitt", "Marie Curie", "Johannes Kepler"], "answer": 1, "explanation": "Leavitt's discovery of the period-luminosity relation in Cepheid variable stars unlocked intergalactic distance measurement."},
+    {"q": "What happened roughly 380,000 years after the Big Bang?", "options": ["Earth formed", "The universe cooled enough for atoms to form, releasing the Cosmic Microwave Background", "The first black hole vanished", "Dinosaurs appeared"], "answer": 1, "explanation": "Neutral atoms stopped trapping photons, freeing the oldest light we can still detect today."},
+    {"q": "How did Penzias and Wilson first detect the Cosmic Microwave Background in 1964?", "options": ["With a submarine", "By accident as persistent microwave hiss in a New Jersey horn antenna", "Inside Lascaux cave", "With the Hubble Space Telescope"], "answer": 1, "explanation": "They initially checked every wire and even cleaned pigeon droppings before realizing the noise came uniformly from space."},
+    {"q": "Roughly what percentage of the universe's energy budget is ordinary atomic matter?", "options": ["95%", "50%", "27%", "5%"], "answer": 3, "explanation": "About 68% is dark energy, 27% is dark matter, and only ~5% is ordinary matter."},
+    {"q": "What is the 'Hubble tension'?", "options": ["Stress cracking the Hubble mirror", "A disagreement between early-universe and nearby-universe measurements of cosmic expansion", "A race to launch telescopes", "Static interference in radio"], "answer": 1, "explanation": "Measurements from the CMB (~67) and nearby supernovae (~73) disagree slightly—an active frontier in physics."},
+    {"q": "What resource drove Nauru's brief 1970s wealth—and stripped ~80% of its interior plateau?", "options": ["Diamonds", "Phosphate rock formed from seabird guano", "Oil under the reef", "Gold veins"], "answer": 1, "explanation": "Decades of phosphate mining left jagged coral limestone pinnacles across most of the island's interior."},
+    {"q": "What is the population of Nauru (World Bank, 2025)?", "options": ["1,200", "12,025", "120,000", "1.2 million"], "answer": 1, "explanation": "World Bank 2025 data lists 12,025 inhabitants across 21 km²."},
+    {"q": "What did Samuel Morse and Alfred Vail demonstrate on 6 January 1838?", "options": ["The telephone", "The electric telegraph using coded pulses", "Wireless radio", "The printing press"], "answer": 1, "explanation": "Demonstrated across two miles of wire at Speedwell Iron Works in Morristown, New Jersey."}
+  ],
+  "tryIt": {
+    "title": "Balloon Expansion Lab (Zero-Center Model)",
+    "time": "5–10 minutes",
+    "materials": "1 uninflated balloon, a marker pen, and a piece of string or ruler",
+    "prompt": "See with your own eyes how every galaxy sees all other galaxies moving away—with no special center on the surface.",
+    "steps": [
+      "Draw 5 small dots spaced around an uninflated balloon (label one 'Milky Way' and the others A, B, C, D).",
+      "Measure the distance along the surface from 'Milky Way' to a nearby dot (A) and a distant dot (D).",
+      "Inflate the balloon halfway and re-measure both distances. Notice that dot D—twice as far away—increased its distance twice as fast, recreating Hubble's Law!",
+      "Now pretend you live on dot B instead: every dot moved away from B too. That's why the universe has no central dot."
+    ]
+  },
+  "reflect": "Ordinary atoms—every mountain, painting, whale, and human being—make up only about 5% of the universe. Does knowing how rare and late-arriving our corner of cosmic history is make daily life feel smaller, or more precious?"
+}

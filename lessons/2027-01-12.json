@@ -1,0 +1,212 @@
+{
+  "date": "2027-01-12",
+  "day": 13,
+  "country": {
+    "cca2": "NP",
+    "lede": "Ascending from humid subtropical plains through terraced green hills to the frozen summit of Mount Everest, Nepal shelters extraordinary cultural pluralism between India and China.",
+    "facts": [
+      ["Capital", "Kathmandu"],
+      ["Population", "29,618,118", "2025 · World Bank"],
+      ["Area", "147,181 km²", "8 of the world's 10 highest peaks"],
+      ["Languages", "Nepali (official); Maithili, Bhojpuri, Tharu, Tamang, Newari, 120+ others"],
+      ["Currency", "Nepalese rupee (NPR)"],
+      ["Status", "Federal democratic republic (2008)", "never colonized"],
+      ["Flag", "Only non-rectangular national flag", "double-pennant shape"]
+    ],
+    "note": "Nepal is the only country on Earth with a non-rectangular national flag—its twin crimson triangles evoke the soaring Himalayan peaks and symbolize peace and resolve.",
+    "photo": {
+      "title": "Boudhanath Stupa, Kathmandu, Nepal",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Boudhanath_Stupa_%E2%80%93_A_Sacred_Buddhist_Monument_of_Kathmandu%2C_Nepal.jpg/960px-Boudhanath_Stupa_%E2%80%93_A_Sacred_Buddhist_Monument_of_Kathmandu%2C_Nepal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Boudhanath_Stupa_%E2%80%93_A_Sacred_Buddhist_Monument_of_Kathmandu,_Nepal.jpg",
+      "caption": "The giant white dome and painted 'all-seeing' eyes of Boudhanath Stupa in Kathmandu—one of the largest spherical Buddhist stupas in the world and a UNESCO World Heritage Site.",
+      "author": "Sunuwargr",
+      "license": "CC BY-SA 4.0",
+      "alt": "White dome stupa with golden spire, painted eyes, and colorful prayer flags under a bright sky in Kathmandu"
+    },
+    "glossary": [
+      ["Sagarmatha (Everest)", "Nepali name for the world's highest mountain (8,848.86 m), known in Tibetan as Chomolungma ('Goddess Mother of the World')."],
+      ["Lumbini", "Birthplace of Siddhartha Gautama (the Buddha) around 563 BCE in southern Nepal's Terai plains—a UNESCO World Heritage Site."],
+      ["Newar architecture", "Intricate carved wood-and-brick pagoda temples and courtyards crafted by the Indigenous Newar artisans of the Kathmandu Valley."],
+      ["Sherpa", "A Himalayan ethnic community famous for high-altitude mountaineering expertise, hospitality, and Buddhist heritage."]
+    ],
+    "sections": [
+      {
+        "h": "From Subtropical Plains to the Roof of the World",
+        "p": [
+          "No country climbs steeper in shorter horizontal distance than Nepal. In less than 200 kilometers south to north, the land leaps from the warm, flat agricultural Terai plains (less than 100 m above sea level, sheltering Bengal tigers and one-horned rhinoceroses in Chitwan) up through terraced middle hills where Kathmandu sits, all the way to the towering Great Himalaya—holding eight of the ten highest mountains on Earth, crowned by Mount Everest / Sagarmatha / Chomolungma at 8,848.86 meters."
+        ]
+      },
+      {
+        "h": "Birthplace of the Buddha and Living Valleys",
+        "p": [
+          "In southern Nepal lies Lumbini, revered as the birthplace of Siddhartha Gautama, who became the Buddha. Across the fertile Kathmandu Valley, Indigenous Newar craftspeople raised multi-tiered brick-and-wood pagoda temples and intricately carved courtyards—a style that later traveled north across China and Japan. Unified into a single kingdom in the 18th century under Prithvi Narayan Shah, Nepal deftly navigated between British India and Qing China and was never formally colonized."
+        ]
+      },
+      {
+        "h": "Democracy, Earthquakes, and Multicultural Vitality",
+        "p": [
+          "Following a decade-long civil conflict, Nepal abolished its 240-year monarchy in 2008 and became a federal democratic republic. In 2015, a devastating 7.8-magnitude earthquake damaged historic temples and displaced millions—yet Nepalis rebuilt with remarkable solidarity. Today, Nepal balances rich Hindu, Buddhist, Kirat, and Islamic traditions across more than 120 languages, fueled by agriculture, tourism, trekking, and remittances from Nepalis working globally."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Nepal Population (2025)", "https://data.worldbank.org/country/NP"],
+      ["UNESCO: Kathmandu Valley", "https://whc.unesco.org/en/list/121/"],
+      ["Britannica: Nepal", "https://www.britannica.com/place/Nepal"]
+    ]
+  },
+  "main": {
+    "title": "Ancient Egyptian Literature: The Tale of Sinuhe",
+    "lede": "Written almost four thousand years ago, this gripping story of panic, exile, love of home, and forgiveness reads like a modern psychological novel—and ancient Egyptians loved it so much they copied it onto schoolboys' pottery shards for centuries.",
+    "note": "No single author's name survives for 'The Tale of Sinuhe,' yet it was Egypt's undisputed classic—often compared to Shakespeare's plays for the beauty, precision, and emotional honesty of its Middle Egyptian verse.",
+    "glossary": [
+      ["Middle Kingdom", "Egypt's 'classical age' of literature (c. 2055–1650 BCE), when written storytelling blossomed alongside realistic sculpture."],
+      ["Ostracon", "A broken limestone flake or pottery shard used like cheap scratch paper by ancient scribes and students."],
+      ["Papyrus", "Lightweight writing material crafted from layered strips of Nile river reed—far easier to carry than heavy clay tablets."],
+      ["Ma'at", "Cosmic order, harmony, and rightful belonging—symbolized in Sinuhe by sleeping safely in a proper Egyptian bed and receiving an Egyptian burial."],
+      ["Exile narrative", "A timeless literary archetype following a character driven far from home who tests identity, success, and belonging abroad."]
+    ],
+    "sections": [
+      {
+        "h": "A Secret Overheard—and Sudden Panic",
+        "p": [
+          "The story opens right at a tense moment around 1962 BCE. King Amenemhat I has just been assassinated back in the capital. While marching home from a military campaign, a loyal court official named Sinuhe accidentally overhears a whispered report to the royal sons. Panic swallows him whole! Though the text never accuses Sinuhe of plotting anything, his heart races, his limbs tremble, and he flees east across the Nile delta into the Sinai desert—almost collapsing from thirst until wandering herders rescue him with water and boiled milk."
+        ]
+      },
+      {
+        "h": "Building a Good Life Far From Home",
+        "p": [
+          "Sinuhe wanders north into Upper Retjenu (ancient Syria–Palestine), where a generous local ruler named Ammunenshi welcomes him, marries him to his eldest daughter, and grants him fertile orchards rich in figs, honey, wine, and livestock. Sinuhe rises to become a respected tribal leader, raises strong sons, and even defeats a boasting local champion in dramatic single combat—echoing the timeless underdog duel long before David and Goliath!"
+        ]
+      },
+      {
+        "h": "Homesickness That Wealth Cannot Cure",
+        "p": [
+          "Here is why 'The Tale of Sinuhe' still pierces readers nearly 4,000 years later. By every outward score—family, wealth, respect, victory—Sinuhe has won. Yet as his hair turns white, a quiet ache overwhelms him. More than anything on Earth, he longs to die back in Egypt and lie in a tomb built along the Nile, surrounded by the language, linen, and rituals of his youth. In ancient Egypt, burial abroad felt like disappearing from memory itself."
+        ]
+      },
+      {
+        "h": "A Letter of Mercy and Sleeping in a Bed Again",
+        "p": [
+          "Then comes one of literature's gentlest twists. Having heard of Sinuhe's loyalty and longing, Pharaoh Senusret I writes him a warm royal decree: forgive your fear, come home! When Sinuhe returns to the palace in Memphis, trembling face-down on the floor, the king and royal daughters laugh kindly, scrub off the desert dust, shave his wild beard, dress him in fine white linen, anoint him with perfumed oil—and give him a house and a proper stone tomb by the Nile. The final line beams with relief: he was in the king's favor 'until the day of mooring came' (the poetic Egyptian phrase for peaceful death). Having returned from chaos to ma'at, Sinuhe finally sleeps soundly in a bed again."
+        ]
+      },
+      {
+        "h": "Why Students Copied It for Centuries",
+        "p": [
+          "Scholars know Sinuhe was beloved because dozens of copies survive—from elegant museum scrolls like the Berlin Papyrus 3022 down to scribbled practice flakes (ostraca) covered in student typos! Even today, its honesty feels startling: Sinuhe isn't a flawless demi-god like early heroes. He panics, runs away, gets lucky, grows homesick, and cries with gratitude when forgiven. That deeply human fragility makes him feel like someone you might meet sitting beside you in a cafe."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "ce",
+      "log": false,
+      "caption": "Fig. 2 — 'The Tale of Sinuhe' from Middle Kingdom Egypt to modern rediscovery.",
+      "items": [
+        ["Assassination of Amenemhat I (story's setting)", -1962, "≈1962 BCE"],
+        ["Berlin Papyrus 3022 inscribed", -1800, "≈1800 BCE"],
+        ["Schoolboys copy Sinuhe on ostraca (Deir el-Medina)", -1250, "≈13th century BCE"],
+        ["Émile Zola publishes 'J'Accuse…!'", 1898, "13 Jan 1898 CE"],
+        ["Nepal becomes federal democratic republic", 2008, "2008 CE"]
+      ]
+    },
+    "sources": [
+      ["The British Museum: Sinuhe & Ancient Egyptian Poetry", "https://www.britishmuseum.org/"],
+      ["World History Encyclopedia: The Tale of Sinuhe", "https://www.worldhistory.org/The_Tale_of_Sinuhe/"],
+      ["Britannica: Egyptian Literature", "https://www.britannica.com/art/Egyptian-literature"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Facsimile of the Sinuhe Papyrus (Georg Möller)",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Moeller-Sinuhe-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Moeller-Sinuhe-01.jpg",
+      "caption": "Hieratic transcription of the Middle Kingdom 'Tale of Sinuhe' manuscript—written in Egypt's flowing cursive ink script on reed papyrus.",
+      "author": "Ancient Egyptian scribe; facsimile by Georg Möller",
+      "license": "Public domain"
+    },
+    {
+      "title": "Luxor Temple Reliefs, Egypt",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/LuxorTemple03.jpg/960px-LuxorTemple03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:LuxorTemple03.jpg",
+      "caption": "Carved sandstone columns and inscriptions along the Nile Valley—the sacred landscape of memory and belonging Sinuhe longed to return to.",
+      "author": "Asta",
+      "license": "Public domain"
+    }
+  ],
+  "onthisday": {
+    "year": 1898,
+    "title": "Émile Zola publishes 'J'Accuse…!'",
+    "text": "On 13 January 1898, the front page of the Parisian newspaper L'Aurore blazed with a dramatic open letter to French President Félix Faure written by celebrated novelist Émile Zola. Headlined 'J'Accuse…!' ('I Accuse…!'), Zola fearlessly named high-ranking army officials who had falsified evidence and covered up a miscarriage of justice against Captain Alfred Dreyfus, a Jewish artillery officer wrongly convicted of treason in 1894. Though Zola was briefly convicted of libel and fled to England, his fierce defense of truth ignited public reform; Dreyfus was fully exonerated in 1906, and 'J'Accuse…!' remains the iconic model of speaking moral truth to power.",
+    "sources": [
+      ["Britannica: J'accuse", "https://www.britannica.com/topic/Jaccuse"],
+      ["Library of Congress: The Dreyfus Affair", "https://www.loc.gov/exhibits/"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "Ancient Egyptian poetry: The Tale of Sinuhe",
+      "creator": "The British Museum",
+      "youtubeId": "SpxVxa0ex-Y",
+      "url": "https://www.youtube.com/watch?v=SpxVxa0ex-Y",
+      "watchFor": "Listen to how translators bring the poetic rhythm of Middle Egyptian exile and homesickness alive for modern listeners."
+    },
+    {
+      "kind": "Video",
+      "title": "The Tale of Sinuhe: One of the Oldest Masterpieces of Literature",
+      "creator": "World History Explained",
+      "youtubeId": "_RjO9jj-NVU",
+      "url": "https://www.youtube.com/watch?v=_RjO9jj-NVU",
+      "watchFor": "Follow Sinuhe's symbolic shift from chaos in the desert back to harmony (ma'at) inside the Nile palace."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Protagonist", "front": "Sinuhe", "back": "Middle Kingdom Egyptian courtier who flees in panic, prospers abroad, and longs to return home to die and be buried by the Nile."},
+    {"tag": "Material", "front": "Ostracon", "back": "Broken pottery shard or limestone flake used like cheap scratch paper by ancient Egyptian student scribes."},
+    {"tag": "Theme", "front": "Return to Ma'at", "back": "Sinuhe's royal welcome—shaved, dressed in linen, sleeping in a proper bed—symbolizes order and mercy overcoming fear."},
+    {"tag": "Era", "front": "Middle Kingdom (c. 2055–1650 BCE)", "back": "Often called ancient Egypt's golden age of classical literature and refined poetic prose."},
+    {"tag": "Country Fact", "front": "Why Nepal's flag is unique", "back": "It is the only non-rectangular national flag in the world—composed of two stacked crimson triangles."},
+    {"tag": "Country Fact", "front": "Lumbini, Nepal", "back": "UNESCO World Heritage Site in Nepal's southern Terai plains revered as the birthplace of the Buddha."},
+    {"tag": "On This Day", "front": "13 January 1898", "back": "Novelist Émile Zola published 'J'Accuse…!' defending wrongly convicted Jewish captain Alfred Dreyfus."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these literary and historical events from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Assassination of Pharaoh Amenemhat I (sets Sinuhe's flight in motion)", "date": "≈1962 BCE", "note": "Opening moment of the Tale of Sinuhe."},
+      {"label": "Berlin Papyrus 3022 copied in hieratic script", "date": "≈1800 BCE", "note": "Major surviving manuscript of Sinuhe."},
+      {"label": "Birth of Siddhartha Gautama (the Buddha) at Lumbini, Nepal", "date": "≈563 BCE", "note": "Southern Terai plains of Nepal."},
+      {"label": "Émile Zola publishes 'J'Accuse…!' in Paris", "date": "13 January 1898", "note": "Sparked exoneration of Alfred Dreyfus in 1906."},
+      {"label": "Nepal becomes a federal democratic republic", "date": "2008 CE", "note": "Abolished 240-year monarchy."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "NP", "prompt": "Find today's country: Nepal (sandwiched between India and China across the Himalaya).", "note": "Home to Everest (Sagarmatha) and Lumbini."},
+    {"code": "EG", "prompt": "Find Egypt, the home Sinuhe fled in panic—and longed to return to.", "note": "Middle Kingdom literature flourished along the Nile."},
+    {"code": "FR", "prompt": "Find France, where Émile Zola published 'J'Accuse…!' on 13 January 1898.", "note": "Appeared on the front page of L'Aurore in Paris."}
+  ],
+  "quiz": [
+    {"q": "Why does Sinuhe flee Egypt at the start of the story?", "options": ["He stole gold crowns", "He overhears news of King Amenemhat I's assassination and panics", "He wanted to sail to Rome", "He was ordered to conquer Babylon"], "answer": 1, "explanation": "Although never proven guilty, Sinuhe is overcome by sudden fear and runs into the desert."},
+    {"q": "What makes Sinuhe's exile emotionally striking even though he succeeds abroad?", "options": ["He gets robbed immediately", "Despite wealth, family, and victory, he aches deeply to return home to Egypt and be buried properly", "He forgets how to speak", "He never marries"], "answer": 1, "explanation": "Outward success cannot replace belonging, language, and homeland rituals."},
+    {"q": "How do historians know 'The Tale of Sinuhe' was wildly popular in ancient Egypt?", "options": ["It topped newspaper bestseller lists", "Dozens of copies survive—including student practice shards (ostraca)", "It was painted on the Great Pyramid", "Every mummy held one"], "answer": 1, "explanation": "Schools copied Sinuhe for centuries as a model of elegant Middle Egyptian style."},
+    {"q": "How does Pharaoh Senusret I treat Sinuhe when he finally returns?", "options": ["Executes him at dawn", "Forgives him warmly, dresses him in fine linen, and grants him a house and tomb", "Sends him back to the desert", "Makes him dig canals"], "answer": 1, "explanation": "Forgiveness and restoration to ma'at give the story its deeply moving ending."},
+    {"q": "What is an 'ostracon'?", "options": ["An Egyptian sword", "A broken pottery shard or limestone flake used for writing practice", "A Nile boat", "A cedar box"], "answer": 1, "explanation": "Because papyrus was expensive, everyday students and scribes wrote drafts on scrap clay or limestone."},
+    {"q": "What makes Nepal's national flag unique among every sovereign country in the world?", "options": ["It is round", "It is the only non-rectangular national flag (two stacked triangles)", "It uses neon green", "It changes colors monthly"], "answer": 1, "explanation": "Its crimson double-pennant design evokes the peaks of the Himalaya."},
+    {"q": "Which revered historical birthplace lies in southern Nepal's Terai plains?", "options": ["Confucius's birthplace", "Lumbini, birthplace of the Buddha", "Babylon", "Troy"], "answer": 1, "explanation": "Lumbini is a UNESCO World Heritage Site and global pilgrimage destination."},
+    {"q": "What is the population of Nepal (World Bank, 2025)?", "options": ["2.9 million", "12.9 million", "29,618,118", "129 million"], "answer": 2, "explanation": "World Bank 2025 data lists 29,618,118 inhabitants."},
+    {"q": "What unjust conviction prompted Émile Zola's famous 'J'Accuse…!' letter on 13 January 1898?", "options": ["Galileo's trial", "Captain Alfred Dreyfus, wrongly convicted of treason in France", "Socrates' trial", "Joan of Arc's trial"], "answer": 1, "explanation": "Zola's front-page letter exposed military cover-ups and helped win Dreyfus's exoneration in 1906."},
+    {"q": "What does 'Sagarmatha' refer to?", "options": ["A lake in Egypt", "The Nepali name for Mount Everest", "A style of clay script", "A river in France"], "answer": 1, "explanation": "Everest (8,848.86 m) is called Sagarmatha in Nepali and Chomolungma in Tibetan."}
+  ],
+  "tryIt": {
+    "title": "Write a 'Letter Home' From an Imagined Exile",
+    "time": "10 minutes",
+    "materials": "Paper & pen",
+    "prompt": "Channel Sinuhe's quiet homesickness in 100 honest words.",
+    "steps": [
+      "Imagine you have spent ten happy, successful years in a distant country where everyone treats you kindly.",
+      "List three ordinary, tiny sensory details from home (a smell, a sound, a weather shift, or a bread crust) that money in the new land cannot replace.",
+      "Write one short paragraph explaining what 'home' really means to you—is it geography, language, memory, or people?"
+    ]
+  },
+  "reflect": "Sinuhe flees from fear when nothing forced him to run—and is welcomed back by unexpected mercy. What makes returning home (or admitting fear) so hard, even when we long for it?"
+}

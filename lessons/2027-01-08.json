@@ -1,0 +1,213 @@
+{
+  "date": "2027-01-08",
+  "day": 9,
+  "country": {
+    "cca2": "CI",
+    "lede": "West Africa's powerhouse of cocoa, coastal lagoons, and vibrant musical heritage, Côte d'Ivoire blends over sixty ethnic traditions with bustling Atlantic commerce in Abidjan.",
+    "facts": [
+      ["Capitals", "Yamoussoukro (official); Abidjan (economic)", "largest city: Abidjan"],
+      ["Population", "32,711,547", "2025 · World Bank"],
+      ["Area", "322,463 km²", "CIA World Factbook"],
+      ["Languages", "French (official); Baoulé, Dioula, Bété, Sénoufo, 60+ others"],
+      ["Currency", "West African CFA franc (XOF)"],
+      ["Independence", "7 August 1960", "from France"],
+      ["Top crop", "Cocoa (~40% of global supply)", "world's #1 producer"]
+    ],
+    "note": "Nearly four out of every ten cocoa beans turning into chocolate bars around the world grow on small family farms in Côte d'Ivoire—a vivid reminder of how deeply West African agriculture touches global daily life.",
+    "photo": {
+      "title": "Musée des Civilisations de Côte d'Ivoire, Abidjan",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Visite_du_mus%C3%A9e_de_civilisation_de_C%C3%B4te_d%27Ivoire_08.jpg/960px-Visite_du_mus%C3%A9e_de_civilisation_de_C%C3%B4te_d%27Ivoire_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Visite_du_mus%C3%A9e_de_civilisation_de_C%C3%B4te_d%27Ivoire_08.jpg",
+      "caption": "Exhibition inside the Museum of Civilizations in Abidjan preserving carved masks, textiles, and musical heritage representing Côte d'Ivoire's over sixty ethnic communities.",
+      "author": "Abiba Pauline",
+      "license": "CC BY-SA 4.0",
+      "alt": "Traditional Ivorian carved cultural artifacts displayed inside the Museum of Civilizations in Abidjan"
+    },
+    "glossary": [
+      ["Zaouli", "A dazzling, high-speed dance and carved mask tradition of the Guro people of central Côte d'Ivoire, inscribed by UNESCO."],
+      ["Yamoussoukro", "Designated official capital in 1983, home to the vast Basilica of Our Lady of Peace."],
+      ["Taï National Park", "One of West Africa's last major primary tropical rainforests, famous for tool-using chimpanzees and pygmy hippos."],
+      ["CFA franc", "A regional currency shared across eight West African nations, originally tied to the French franc and now pegged to the euro."]
+    ],
+    "sections": [
+      {
+        "h": "From Atlantic Lagoons to Northern Savannas",
+        "p": [
+          "Facing the Gulf of Guinea on West Africa's southern coast, Côte d'Ivoire (Ivory Coast) shifts steadily as you travel north from humid coastal lagoons and mangrove forests into dense rainforests—including UNESCO-listed Taï National Park—and finally out into sun-drenched Sudanian savannas. Its economic heart, Abidjan, wraps glittering high-rises and lively arts districts around the Ébrié Lagoon, while Yamoussoukro serves as the quiet official political capital inland."
+        ]
+      },
+      {
+        "h": "Kingdoms, Trade, and Independence",
+        "p": [
+          "Before European traders gave the coast the name 'Ivory Coast' for the tragic trade in elephant tusks (alongside later colonial forced labor), thriving kingdoms and trading towns linked the forest zone with the great trans-Saharan empires of Mali and Songhai. Northern Dioula merchants traded kola nuts and gold southward for salt and cloth, while Baoulé, Anyi, Bété, and Sénoufo societies developed sophisticated brass-casting, weaving, and wood-carving traditions. France claimed the territory as a colony in 1893; led by Félix Houphouët-Boigny, Côte d'Ivoire won independence on 7 August 1960 and experienced decades of rapid agricultural growth built around cocoa and coffee."
+        ]
+      },
+      {
+        "h": "Resilience, Cocoa, and Rhythm",
+        "p": [
+          "After severe political crises and brief civil wars in the early 2000s and 2010–2011, Côte d'Ivoire rebuilt into one of West Africa's fastest-growing economies—though small cocoa farmers still confront fluctuating world prices, deforestation pressures, and climate shifts. Musically, the country is electric: home to reggae star Alpha Blondy, infectious urban dance styles like Coupé-Décalé and Zouglou, and the breathtaking footwork of UNESCO-listed Zaouli masked dance."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Côte d'Ivoire Population (2025)", "https://data.worldbank.org/country/CI"],
+      ["UNESCO: Zaouli, popular music and dances of the Guro communities", "https://ich.unesco.org/en/RL/zaouli-popular-music-and-dances-of-the-guro-communities-in-cote-divoire-01255"],
+      ["Britannica: Côte d'Ivoire", "https://www.britannica.com/place/Cote-dIvoire"]
+    ]
+  },
+  "main": {
+    "title": "Music in Ancient Mesopotamia and Egypt",
+    "lede": "How do you study songs that stopped ringing four thousand years ago? With golden bull-headed lyres, tomb frescoes of dancing harpists, and the oldest known written melody on a clay tablet from Syria.",
+    "note": "Hurrian Hymn No. 6 (c. 1400 BCE, unearthed at Ugarit in modern Syria) is the world's oldest substantially complete piece of notated music—a devotional hymn to the goddess Nikkal carved in cuneiform.",
+    "glossary": [
+      ["Lyre", "A stringed instrument with a hollow soundbox, two upright arms, and a crossbar holding tuned strings plucked by hand or plectrum."],
+      ["Harp", "A string instrument whose strings run diagonally directly between the soundbox and an angled neck."],
+      ["Sistrum", "A sacred bronze or wood rattle with sliding metal discs shaken in Egyptian temple ceremonies honoring Hathor."],
+      ["Hurrian Hymn No. 6", "Clay tablet from Ugarit (c. 1400 BCE) preserving instructions for tuning a nine-string lyre and singing a hymn to Nikkal."],
+      ["Timbre", "The distinctive tone color of an instrument—why a buzzing gut-string lyre sounds unlike a bright modern steel guitar."]
+    ],
+    "sections": [
+      {
+        "h": "Opening the Royal Cemetery at Ur",
+        "p": [
+          "In the 1920s, British archaeologist Leonard Woolley excavated the Royal Cemetery of Ur in southern Iraq (c. 2600–2450 BCE) and uncovered something extraordinary buried beside Queen Puabi: four lavishly decorated lyres, their wooden frames turned to dust, yet their shimmering gold, silver, and lapis lazuli bull heads preserved in the silt. By pouring liquid plaster carefully into the hollow cavities left by the rotted wood, Woolley captured the exact silhouette of humanity's oldest surviving concert-grade string instruments.",
+          "Look closely at the front panel of the Great Lyre of Ur (held at the Penn Museum): carved shell inlays depict a playful mythical banquet—a donkey playing a giant bull-headed lyre while a bear dances and a jackal shakes a rattle. Even 4,500 years ago, people connected music with humor, storytelling, and joyful feasts."
+        ]
+      },
+      {
+        "h": "Tuning Tables and the Oldest Written Song",
+        "p": [
+          "Mesopotamian scribes did not stop at crafting instruments; they wrote down music theory. Babylonian clay tablets from roughly 1800–1500 BCE list the names of nine lyre strings and describe exact step-by-step tuning cycles using alternating fifths and fourths—closely resembling the seven-note diatonic scales familiar to Western listeners millennia later. That shatters the myth that Ancient Greece invented musical scales from scratch; Greek travelers absorbed centuries of Near Eastern knowledge.",
+          "Around 1400 BCE, in the bustling port city of Ugarit (modern coastal Syria), a scribe pressed into clay what scholars call Hurrian Hymn No. 6—a devotional song to the moon-related goddess Nikkal. Though musicologists still debate exact rhythm and melody realizations, the tablet unmistakably pairs sung lyrics with numbered string intervals, giving humanity its oldest surviving piece of notated music."
+        ]
+      },
+      {
+        "h": "Music Along the Nile",
+        "p": [
+          "Cross the Sinai desert into ancient Egypt and tomb walls practically hum with sound. Paintings inside New Kingdom tombs—such as the famous Tomb of Nakht in Thebes—show ensembles of three women performing together: one plucking an arched harp, another playing a long-necked lute, and a third blowing a double-reed oboe-like pipe while guests clap rhythms. Music accompanied temple processions, harvest work, royal banquets, funerals, and military marches.",
+          "Egypt's most iconic ritual instrument was the sistrum: a loop-shaped rattle strung with jingling metal bars associated with Hathor, goddess of joy, love, and music. Alongside it thrived angular and bow-shaped harps, trumpets (two—one bronze, one silver—survived intact in Tutankhamun's tomb and were blown live on BBC radio in 1939!), frame drums, and clappers carved like ivory hands. Blind harpists held deeply respected roles singing poignant poems urging listeners to cherish life while alive."
+        ]
+      },
+      {
+        "h": "What Did It Really Sound Like?",
+        "p": [
+          "Modern ears expecting clean, glossy symphony tones might be surprised. Ancient Mesopotamian and Egyptian lyres used animal-gut strings stretched across flat wooden bridges without deep notches—creating a lively, slightly buzzing, resonant timbre remarkably close to traditional lyres still played across East Africa today, such as Ethiopia's ten-string begena or krar! Trade routes carried string instruments, rhythms, and tuning sensibilities up and down the Nile and across the Red Sea, linking ancient Near Eastern palaces directly to living African musical traditions."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "ce",
+      "log": false,
+      "caption": "Fig. 2 — Early instruments, tuning tablets, and written music in the ancient Near East & Egypt.",
+      "items": [
+        ["Lyres buried in Royal Cemetery of Ur", -2550, "≈2600–2450 BCE"],
+        ["Babylonian cuneiform lyre-tuning tablets", -1700, "≈1800–1500 BCE"],
+        ["Hurrian Hymn No. 6 inscribed at Ugarit", -1400, "≈1400 BCE"],
+        ["Tutankhamun's silver & bronze trumpets buried", -1323, "≈1323 BCE"],
+        ["Leonard Woolley excavates Ur's lyres", 1927, "1920s CE"]
+      ]
+    },
+    "sources": [
+      ["Penn Museum: The Lyres of Ur", "https://www.penn.museum/collections/highlights/neareast/ur-lyres.php"],
+      ["The British Museum: Queen's Lyre from Ur", "https://www.britishmuseum.org/collection/object/W_1928-1010-1-a"],
+      ["The Metropolitan Museum of Art: Music in Ancient Egypt", "https://www.metmuseum.org/essays/music-in-ancient-egypt"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Bull's Head of the Queen's Lyre, Ur",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/The_Queen%27s_gold_lyre_from_the_Royal_Cemetery_at_Ur._C._2500_BCE._Iraq_Museum.jpg/960px-The_Queen%27s_gold_lyre_from_the_Royal_Cemetery_at_Ur._C._2500_BCE._Iraq_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Queen%27s_gold_lyre_from_the_Royal_Cemetery_at_Ur._C._2500_BCE._Iraq_Museum.jpg",
+      "caption": "Gold and lapis lazuli bull's head crowning the Queen's Lyre excavated from Queen Puabi's tomb in Ur, Iraq (c. 2500 BCE, Iraq Museum).",
+      "author": "Osama Shukir Muhammed Amin",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "British Museum Bull's Head Lyre Detail",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bull%27s_head_of_the_Queen%27s_lyre_from_Pu-abi%27s_grave_PG_800%2C_the_Royal_Cemetery_at_Ur%2C_Southern_Mesopotamia%2C_Iraq._The_British_Museum%2C_London..JPG/1280px-Bull%27s_head_of_the_Queen%27s_lyre_from_Pu-abi%27s_grave_PG_800%2C_the_Royal_Cemetery_at_Ur%2C_Southern_Mesopotamia%2C_Iraq._The_British_Museum%2C_London..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bull%27s_head_of_the_Queen%27s_lyre_from_Pu-abi%27s_grave_PG_800,_the_Royal_Cemetery_at_Ur,_Southern_Mesopotamia,_Iraq._The_British_Museum,_London..JPG",
+      "caption": "Close-up of the royal funerary lyre craftsmanship combining hammered gold sheet, shell inlay, and carved Afghan lapis lazuli.",
+      "author": "Osama Shukir Muhammed Amin",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "onthisday": {
+    "year": 1642,
+    "title": "Death of Galileo Galilei",
+    "text": "On 8 January 1642, at his villa outside Florence where he had spent the final nine years of his life under house arrest imposed by the Roman Inquisition, Galileo Galilei died at age 77. Blinded in old age yet still thinking fiercely, he had completed his masterwork 'Two New Sciences'—laying foundations for modern kinematics and materials science—by dictating to assistants. Remembered as a founder of modern observational astronomy and experimental physics, Galileo insisted that mathematics is the language in which the book of nature is written.",
+    "sources": [
+      ["Britannica: Galileo Galilei", "https://www.britannica.com/biography/Galileo-Galilei"],
+      ["NASA: Galileo Biography", "https://science.nasa.gov/jupiter/galileo-probe/"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "Ancient Mesopotamian lyre fragments | Treasures",
+      "creator": "Musical Instrument Museum (MIMphx)",
+      "youtubeId": "8rsSG_gy95U",
+      "url": "https://www.youtube.com/watch?v=8rsSG_gy95U",
+      "watchFor": "Watch how museum curators help visitors hear ancient decorative fragments as living instruments built to be played and seen."
+    },
+    {
+      "kind": "Video",
+      "title": "Echoes of Ancient Mesopotamia & Canaan",
+      "creator": "Michael Levy",
+      "youtubeId": "koFPxafFaAg",
+      "url": "https://www.youtube.com/watch?v=koFPxafFaAg",
+      "watchFor": "Listen specifically for the warm, buzzing timbre of the gut strings over a flat bridge—resembling traditional East African lyres still played today."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Instrument", "front": "Lyres of Ur", "back": "Four gold-and-lapis bull-headed lyres excavated by Leonard Woolley (1920s) from the Royal Cemetery of Ur (c. 2500 BCE)."},
+    {"tag": "Score", "front": "Hurrian Hymn No. 6", "back": "Oldest substantially complete piece of notated music (c. 1400 BCE, Ugarit, Syria), honoring the goddess Nikkal."},
+    {"tag": "Instrument", "front": "Sistrum", "back": "Sacred ancient Egyptian rattle with sliding metal discs shaken in rituals for Hathor, goddess of joy and music."},
+    {"tag": "Concept", "front": "Timbre", "back": "The distinctive tone quality of an instrument—flat-bridged ancient lyres likely had a warm, buzzing resonance."},
+    {"tag": "Legacy", "front": "Ethiopian begena & krar", "back": "Living East African lyres sharing construction and buzzing-bridge kinship with ancient Near Eastern lyres."},
+    {"tag": "Artifact", "front": "Tutankhamun's trumpets", "back": "Two intact metal trumpets (silver and bronze) buried c. 1323 BCE and famously played live on BBC radio in 1939."},
+    {"tag": "Country Fact", "front": "Côte d'Ivoire's top export", "back": "Cocoa—nearly 40% of global cocoa beans grow on small family farms in Côte d'Ivoire."},
+    {"tag": "Country Fact", "front": "Zaouli dance", "back": "UNESCO-listed energetic masked dance of the Guro communities of central Côte d'Ivoire."},
+    {"tag": "On This Day", "front": "8 January 1642", "back": "Galileo Galilei died near Florence under house arrest after completing 'Two New Sciences.'"}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these musical and scientific milestones from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Golden bull-headed lyres buried in Queen Puabi's tomb at Ur", "date": "≈2600–2450 BCE", "note": "Preserved via plaster casts in Iraq."},
+      {"label": "Babylonian scribes write lyre-tuning tablets", "date": "≈1800–1500 BCE", "note": "Earliest known seven-note scale theory."},
+      {"label": "Hurrian Hymn No. 6 carved on clay at Ugarit", "date": "≈1400 BCE", "note": "Oldest substantially complete notated song."},
+      {"label": "Galileo dies near Florence after finishing 'Two New Sciences'", "date": "8 January 1642", "note": "Spent final 9 years under house arrest."},
+      {"label": "Tutankhamun's bronze and silver trumpets played on BBC radio", "date": "1939 CE", "note": "Heard by millions worldwide."},
+      {"label": "Côte d'Ivoire gains independence from France", "date": "7 August 1960", "note": "Led by Félix Houphouët-Boigny."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "CI", "prompt": "Find today's country: Côte d'Ivoire (West Africa, bordering Ghana to the east and Liberia/Guinea to the west).", "note": "Produces nearly 40% of the world's cocoa."},
+    {"code": "IQ", "prompt": "Find Iraq, home to ancient Ur where Queen Puabi's golden lyres were buried.", "note": "Southern Mesopotamia near the Euphrates."},
+    {"code": "SY", "prompt": "Find Syria, home to ancient coastal Ugarit where Hurrian Hymn No. 6 was excavated.", "note": "On the eastern Mediterranean shore."},
+    {"code": "ET", "prompt": "Find Ethiopia, where traditional lyres like the begena preserve buzzing-bridge tones.", "note": "Horn of Africa highlands."}
+  ],
+  "quiz": [
+    {"q": "How did Leonard Woolley recover the shape of Ur's wooden lyres after 4,500 years?", "options": ["They were carved from titanium", "He poured plaster into empty cavities left by rotted wood frames", "He found photographs inside the tomb", "They floated in oil"], "answer": 1, "explanation": "The wood had vanished, leaving exact hollow shapes in packed silt that Woolley preserved with plaster casts."},
+    {"q": "What is Hurrian Hymn No. 6 (c. 1400 BCE)?", "options": ["A Roman marching song", "The world's oldest substantially complete piece of notated music", "A Greek flute solo", "An Egyptian tax bill"], "answer": 1, "explanation": "Discovered at Ugarit (modern Syria), it pairs lyrics for goddess Nikkal with tuning/interval instructions."},
+    {"q": "What do Babylonian tuning tablets (c. 1800–1500 BCE) prove?", "options": ["Only Greece understood harmony", "Seven-note scale tuning existed in Mesopotamia a millennium before classical Greece", "Strings were made of steel", "Lyres had 88 keys"], "answer": 1, "explanation": "Mesopotamian musicians systematically tuned strings using fifths and fourths long before Pythagoras."},
+    {"q": "Which sacred rattling instrument honored the Egyptian goddess Hathor?", "options": ["Tuba", "Sistrum", "Bagpipe", "Bongos"], "answer": 1, "explanation": "Metal bars sliding inside a frame made a crisp shimmer associated with joy, ritual, and fertility."},
+    {"q": "Why might ancient Near Eastern lyres have sounded slightly buzzing to modern ears?", "options": ["Electricity interfered", "Gut strings sat over flat, grooveless bridges—like living East African lyres today", "They were intentionally broken", "Players sang inside jars"], "answer": 1, "explanation": "Flat bridges let vibrating strings touch gently, creating the warm buzzing timbre preserved in instruments like Ethiopia's begena."},
+    {"q": "What happened to Tutankhamun's ancient trumpets in 1939?", "options": ["They melted", "They were blown live on a BBC radio broadcast", "They were lost at sea", "They broke in half"], "answer": 1, "explanation": "Bandsman James Tappern famously blew them on BBC radio—one of history's most haunting broadcasts."},
+    {"q": "What global agricultural product does Côte d'Ivoire lead the world in producing?", "options": ["Tea", "Cocoa (~40% of world supply)", "Olive oil", "Maple syrup"], "answer": 1, "explanation": "Smallholder farms across Côte d'Ivoire supply nearly four in ten cocoa beans globally."},
+    {"q": "What is the official political capital of Côte d'Ivoire?", "options": ["Abidjan", "Yamoussoukro", "Accra", "Dakar"], "answer": 1, "explanation": "Yamoussoukro is the official capital, while Abidjan remains the economic and largest city."},
+    {"q": "What is the population of Côte d'Ivoire (World Bank, 2025)?", "options": ["3.2 million", "12.7 million", "32,711,547", "82 million"], "answer": 2, "explanation": "World Bank 2025 data lists 32,711,547 inhabitants."},
+    {"q": "What major scientific work did Galileo finish dictating while under house arrest before dying on 8 January 1642?", "options": ["On the Origin of Species", "Two New Sciences", "Principia Mathematica", "Dialogue on Music"], "answer": 1, "explanation": "Smuggled out to Holland for printing, 'Two New Sciences' laid foundations for modern physics and motion."}
+  ],
+  "tryIt": {
+    "title": "Build a Buzzing Rubber-Band Lyre",
+    "time": "10 minutes",
+    "materials": "An empty tissue box or sturdy carton, 3–4 rubber bands of varied thickness, and a pencil",
+    "prompt": "Hear the difference between a crisp plucked tone and the ancient Mesopotamian 'buzzing bridge' timbre.",
+    "steps": [
+      "Stretch 3–4 rubber bands lengthwise across the open box and pluck them to hear how thickness and tension change pitch.",
+      "Now slide a pencil under the bands near one end as a raised bridge—listen how clear and pure the notes ring.",
+      "Next, gently rest a tiny folded strip of paper barely grazing the vibrating bands near the pencil—hear the rich, lively buzz resembling ancient gut-string lyres and East Africa's begena!"
+    ]
+  },
+  "reflect": "Hearing a replica of a 4,000-year-old lyre narrows the gap between us and Queen Puabi's court in an instant. What single sound from today's world do you hope archaeologists somehow preserve for people 4,000 years from now?"
+}

@@ -1,0 +1,226 @@
+{
+  "date": "2027-01-13",
+  "day": 14,
+  "country": {
+    "cca2": "CN",
+    "lede": "Home to more than 1.4 billion people, three thousand years of continuous written history, dazzling landscapes from the Gobi Desert to karst peaks, and transformative global innovations.",
+    "facts": [
+      ["Capital", "Beijing", "largest city: Shanghai"],
+      ["Population", "1,406,585,000", "2025 · World Bank"],
+      ["Area", "9,596,961 km²", "3rd–4th largest country"],
+      ["Languages", "Mandarin Chinese (Putonghua); Cantonese, Wu, Hakka, Tibetan, Uyghur, etc."],
+      ["Currency", "Renminbi / Chinese yuan (CNY)"],
+      ["Continuous script", "c. 1200 BCE oracle bones → today", "longest continuously used writing system"],
+      ["UNESCO Sites", "59 inscribed sites", "among the world's top two"]
+    ],
+    "note": "Papermaking, woodblock and movable-type printing, gunpowder, and the magnetic compass—traditionally celebrated as China's 'Four Great Inventions'—reshaped human civilization worldwide.",
+    "photo": {
+      "title": "The Great Wall at Jinshanling, China",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "caption": "Ming-era watchtowers and stone ramparts of the Great Wall winding along steep mountain ridges northeast of Beijing—part of thousands of kilometers of frontier fortifications built across multiple dynasties.",
+      "author": "Severin.stalder",
+      "license": "CC BY-SA 3.0",
+      "alt": "Stone ramparts and watchtowers of the Great Wall snaking across sunlit green mountain ridges in China"
+    },
+    "glossary": [
+      ["Oracle bones", "Ox shoulder blades and turtle plastrons inscribed with China's earliest known writing (~1200 BCE, Shang dynasty) for royal divination."],
+      ["Four Great Inventions", "Paper, printing, gunpowder, and the magnetic compass—transformative technologies developed in imperial China."],
+      ["Silk Road", "Interconnected land and sea trade corridors linking East Asia, Central Asia, India, Persia, and the Mediterranean."],
+      ["Dynastic cycle", "Traditional historical pattern tracing the rise, prosperity, decline, and replacement of ruling dynasties under the 'Mandate of Heaven.'"]
+    ],
+    "sections": [
+      {
+        "h": "A Continental Scale of Landscapes",
+        "p": [
+          "Stretching roughly 5,000 kilometers east to west, China holds the sweep of an entire continent. In the southwest towers the Tibetan Plateau—the 'Roof of the World,' averaging above 4,500 meters and feeding Asia's greatest rivers: the Yellow River (Huang He), Yangtze (Chang Jiang), Mekong, and Brahmaputra. North and west sprawl the arid Taklamakan and Gobi deserts, while the densely populated eastern plains and southern subtropical hills house the vast majority of China's 1.4 billion citizens in colossal cities like Shanghai, Beijing, Guangzhou, and Chongqing."
+        ]
+      },
+      {
+        "h": "Three Millennia of Continuity and Innovation",
+        "p": [
+          "Beginning with Shang dynasty oracle-bone inscriptions around 1200 BCE, Chinese script evolved into the oldest continuously used writing system still read and written today—allowing literate speakers of wildly different regional varieties (Mandarin, Cantonese, Hokkien, Wu) to share common texts. Over successive dynasties—Zhou, Qin, Han, Tang, Song, Yuan, Ming, and Qing—China pioneered silk textiles, porcelain, cast iron, seismoscopes, suspension bridges, paper money, and the Four Great Inventions (paper, printing, compass, gunpowder). Silk Road caravans and Ming admiral Zheng He's treasure fleets carried goods and ideas across Eurasia and the Indian Ocean."
+        ]
+      },
+      {
+        "h": "Modern Transformation and Today's China",
+        "p": [
+          "After devastating 19th-century wars, the fall of the last empire in 1912, World War II, and the founding of the People's Republic of China in 1949, market-oriented reforms launched in 1978 sparked the largest rapid poverty reduction in recorded history, lifting hundreds of millions into urban middle-class life. Today, China is the world's second-largest economy, a leader in solar panels, high-speed rail, electric vehicles, and lunar space exploration—while confronting deep demographic aging, environmental transition challenges, and complex global debates over governance and human rights."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: China Population (2025)", "https://data.worldbank.org/country/CN"],
+      ["UNESCO: The Great Wall", "https://whc.unesco.org/en/list/438/"],
+      ["Britannica: China", "https://www.britannica.com/place/China"]
+    ]
+  },
+  "main": {
+    "title": "How Stars Are Born and Die: Forging the Elements of Life",
+    "lede": "Every atom of calcium in your bones, oxygen in your breath, and iron in your blood was cooked inside the blazing heart—and violent death—of an ancient star.",
+    "note": "Carl Sagan famously summed up stellar nucleosynthesis in one unforgettable line: 'We are made of star-stuff.' Without dying massive stars, the universe would hold almost nothing except hydrogen and helium.",
+    "glossary": [
+      ["Nebula", "A giant cold cloud of hydrogen, helium, and cosmic dust—often stretching dozens of light-years—where gravity collapses clumps into newborn stars."],
+      ["Nuclear fusion", "Fusing light atomic nuclei (like hydrogen) into heavier ones (like helium) under immense pressure and temperature, releasing vast light and heat."],
+      ["Main sequence", "The long, stable adult life of a star (like our Sun today) during which core fusion balances inward gravitational pull."],
+      ["Red giant / planetary nebula", "Late-life stage of a Sun-like star that swells brightly, sheds glowing outer shells of gas, and leaves a dense Earth-sized white dwarf."],
+      ["Supernova", "The colossal explosion ending a massive star's life (8+ times the Sun's mass), briefly outshining an entire galaxy and scattering heavy elements into space."],
+      ["Neutron star / black hole", "Ultra-dense remnants left behind after a core-collapse supernova—either a city-sized neutron star or a region where gravity traps even light."]
+    ],
+    "sections": [
+      {
+        "h": "Born Inside Cold Dark Clouds",
+        "p": [
+          "It sounds paradoxical, but blazing stars are born in some of the coldest places in the universe. Giant molecular clouds—nebulae like Orion and Carina—float through galaxies at barely 10–20 degrees above absolute zero. Over millions of years, subtle shockwaves (perhaps from a nearby exploding star or spiral-arm density) nudge a pocket of gas inward. Gravity takes over, pulling trillions of tons of hydrogen and dust tighter and tighter into a spinning protostar.",
+          "As the core compresses, friction and pressure drive temperatures skyrocketing. Once the heart hits roughly 15 million °C, magic happens: hydrogen nuclei smash together so violently they fuse into helium, converting a tiny slice of mass directly into pure radiant energy (Einstein's famous E = mc²). A star is born! Outward radiation pressure balances inward gravity—a peaceful tug-of-war called hydrostatic equilibrium that keeps our Sun shining steadily for roughly 10 billion years."
+        ]
+      },
+      {
+        "h": "Small Stars Live Long; Giants Burn Fast",
+        "p": [
+          "A star's entire destiny is written by one number: its birth mass. Tiny red dwarfs—less than half the Sun's mass—sip their hydrogen fuel so gently they can glow steadily for trillions of years (far longer than the current 13.8-billion-year age of the universe!). Medium stars like our Sun live comfortably for about 10 billion years; we are right near the halfway mark at 4.6 billion years.",
+          "Blue supergiant stars—ten, twenty, or fifty times heavier than the Sun—live fast and die young. Their crushing gravity heats their cores dramatically, forcing fusion to race hundreds of thousands of times faster. Instead of billions of years, a giant star burns out completely in just a few million years."
+        ]
+      },
+      {
+        "h": "How a Sun-Like Star Says Goodbye",
+        "p": [
+          "About five billion years from now, our Sun will exhaust the hydrogen inside its core. Gravity briefly squeezes the center hotter until helium ignites into carbon and oxygen—forcing the outer envelope to puff dramatically outward into a vast red giant, likely swallowing Mercury and Venus and scorching Earth. Eventually, the aging star gently lifts away its glowing outer layers into an iridescent cloud called a planetary nebula (nothing to do with planets—18th-century telescopes simply made them look round!). At the center stays a sparkling, Earth-sized diamond-dense cinder called a white dwarf, slowly cooling over eons."
+        ]
+      },
+      {
+        "h": "Supernovae: The Cosmic Forges of Heavy Elements",
+        "p": [
+          "Massive stars (roughly 8+ times the Sun's mass) stage a far grander finale. Inside their roaring onion-like cores, fusion climbs steadily up the periodic table: hydrogen → helium → carbon → neon → oxygen → silicon → IRON. Iron is the deadly stop sign. Fusing iron absorbs energy instead of releasing it! In less than a single second, the fusion furnace switches off, gravity wins catastrophically, and the core collapses inward at roughly a quarter of the speed of light—rebounding outward as a titanic supernova explosion.",
+          "For weeks, a single dying star outshines billions of neighbors combined. That unimaginable shockwave—alongside collisions of ultra-dense neutron stars—forges elements heavier than iron: gold, silver, platinum, iodine, and uranium, blasting the entire periodic table outward into nearby nebulae. What stays crushed at ground zero becomes either a spinning city-sized neutron star (where a single teaspoon of matter weighs billions of tons!) or, if massive enough, a black hole."
+        ]
+      },
+      {
+        "h": "Why Astronomers Found One Inside Chinese Records",
+        "p": [
+          "Stars die on human timescales too—and astronomers rely directly on ancient witnesses! In July 1054 CE, Song dynasty imperial astronomers in China meticulously recorded a startling 'guest star' glowing bright enough in broad daylight to read by for 23 days before fading over two years. Today, turning telescopes toward that exact patch of sky reveals the shimmering, expanding Crab Nebula—powered by a rapidly spinning neutron star born nearly a thousand years ago."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "after",
+      "log": true,
+      "caption": "Fig. 2 — Typical lifetimes of stars by birth mass (approximate, logarithmic scale).",
+      "items": [
+        ["Very massive star (20+ Solar masses)", 10000000, "≈10 million yrs"],
+        ["High-mass star (5 Solar masses)", 100000000, "≈100 million yrs"],
+        ["Sun-like star (1 Solar mass)", 10000000000, "≈10 billion yrs"],
+        ["Low-mass red dwarf (0.3 Solar masses)", 200000000000, "200+ billion yrs (to trillions)"]
+      ]
+    },
+    "sources": [
+      ["NASA Science: Stars — Evolution and Death", "https://science.nasa.gov/universe/stars/"],
+      ["NASA Hubble / ESA: Orion Nebula Archive", "https://science.nasa.gov/mission/hubble/"],
+      ["Britannica: Star — Formation and Evolution", "https://www.britannica.com/science/star-astronomy"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "The Orion Nebula (Hubble Space Telescope)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg/960px-Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Orion_Nebula_-_Hubble_2006_mosaic_18000.jpg",
+      "caption": "Hubble Space Telescope mosaic of the Orion Nebula—our closest major stellar nursery (~1,344 light-years away), where thousands of infant stars and protoplanetary disks are actively forming.",
+      "author": "NASA, ESA, M. Robberto (STScI)",
+      "license": "Public domain"
+    },
+    {
+      "title": "The Carina Nebula",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Carina_Nebula_by_Harel_Boren_%28151851961%2C_modified%29.jpg/960px-Carina_Nebula_by_Harel_Boren_%28151851961%2C_modified%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Carina_Nebula_by_Harel_Boren_(151851961,_modified).jpg",
+      "caption": "Towering pillars of glowing gas and dark dust sculpted by radiation from fiercely hot, short-lived massive stars in the Carina Nebula.",
+      "author": "Harel Boren",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "onthisday": {
+    "year": 1908,
+    "title": "First long-distance radio message transmitted from the Eiffel Tower",
+    "text": "On 12–13 January 1908, engineers using the Eiffel Tower in Paris as a towering wireless antenna successfully sent a long-distance radio message across hundreds of kilometers (reaching Casablanca, Morocco, over 1,800 km away)—dramatically proving the strategic and scientific value of Gustave Eiffel's iron latticework. Originally built for the 1889 World's Fair and scheduled to be dismantled after twenty years, the tower's sudden usefulness for radio communications helped save it from demolition!",
+    "sources": [
+      ["Official Eiffel Tower Archive: The Tower and Radio", "https://www.toureiffel.paris/en/the-monument/history"],
+      ["Britannica: Eiffel Tower", "https://www.britannica.com/topic/Eiffel-Tower-Paris-France"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "Stars: Crash Course Astronomy #26",
+      "creator": "CrashCourse",
+      "youtubeId": "ld75W1dz-h0",
+      "url": "https://www.youtube.com/watch?v=ld75W1dz-h0",
+      "watchFor": "Pay special attention to how a star's color tells astronomers its surface temperature (blue = hottest, red = coolest)."
+    },
+    {
+      "kind": "Video",
+      "title": "High Mass Stars: Crash Course Astronomy #31",
+      "creator": "CrashCourse",
+      "youtubeId": "PWx9DurgPn8",
+      "url": "https://www.youtube.com/watch?v=PWx9DurgPn8",
+      "watchFor": "Watch the exact instant iron builds up in the core—explaining why massive stars collapse in less than one second!"
+    },
+    {
+      "kind": "Video",
+      "title": "Nebulae: Crash Course Astronomy #36",
+      "creator": "CrashCourse",
+      "youtubeId": "W8UI7F43_Yk",
+      "url": "https://www.youtube.com/watch?v=W8UI7F43_Yk",
+      "watchFor": "Compare star-birth nurseries (like Orion) with glowing planetary nebulae left by dying Sun-like stars."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Birth", "front": "Nebula", "back": "Cold, dense cloud of gas and dust (e.g., Orion, Carina) where gravity collapses pockets into newborn stars."},
+    {"tag": "Engine", "front": "Nuclear fusion", "back": "Smashing light nuclei (hydrogen) into heavier ones (helium) at ~15 million °C, releasing light and heat via E = mc²."},
+    {"tag": "Paradox", "front": "Massive vs. small star lifespans", "back": "Heavy blue giants burn out in millions of years; tiny red dwarfs shine for hundreds of billions to trillions of years."},
+    {"tag": "Death (Sun-like)", "front": "Planetary nebula & white dwarf", "back": "A Sun-like star swells into a red giant, sheds glowing gas shells, and leaves an Earth-sized white dwarf core."},
+    {"tag": "Trigger", "front": "Why iron triggers supernovae", "back": "Fusing iron absorbs energy instead of releasing it—killing core support and triggering collapse in under a second."},
+    {"tag": "History", "front": "SN 1054 'Guest Star'", "back": "Daylight supernova carefully logged by Song dynasty astronomers in China in 1054 CE—now the Crab Nebula."},
+    {"tag": "Country Fact", "front": "Oracle bones", "back": "China's earliest known writing (~1200 BCE, Shang dynasty), carved on ox bones and turtle shells."},
+    {"tag": "Country Fact", "front": "China's Four Great Inventions", "back": "Papermaking, printing, gunpowder, and the magnetic compass."},
+    {"tag": "On This Day", "front": "January 1908", "back": "Long-distance radio transmissions from the Eiffel Tower proved its practical value and helped save it from demolition."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these cosmic and Chinese historical milestones from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Our Sun ignites from a collapsing nebula", "date": "≈4.6 billion yrs ago", "note": "Currently about halfway through its 10-billion-year life."},
+      {"label": "Shang dynasty scribes carve oracle bones", "date": "≈1200 BCE", "note": "Earliest known stage of continuous Chinese writing."},
+      {"label": "Song dynasty astronomers record the 'guest star' SN 1054", "date": "1054 CE", "note": "Created the expanding Crab Nebula."},
+      {"label": "Eiffel Tower radio tests prove long-distance transmission", "date": "January 1908", "note": "Helped save the tower from scheduled demolition."},
+      {"label": "China begins market-oriented economic reforms", "date": "1978 CE", "note": "Largest rapid poverty reduction in history."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "CN", "prompt": "Find today's country: China (East Asia, spanning from Tibet to the Pacific).", "note": "Over 1.4 billion residents and home to the SN 1054 astronomers."},
+    {"code": "FR", "prompt": "Find France, where the Eiffel Tower beamed long-distance radio messages in January 1908.", "note": "Saved from demolition thanks to radio science."},
+    {"code": "MA", "prompt": "Find Morocco, home to Casablanca—over 1,800 km from Paris, reached by Eiffel Tower radio signals.", "note": "Across the Mediterranean in northwest Africa."}
+  ],
+  "quiz": [
+    {"q": "What triggers a collapsing cloud of gas to officially ignite as a star?", "options": ["Lightning bolts", "Core temperatures hitting ~15 million °C so hydrogen fuses into helium", "Collision with a comet", "Freezing below absolute zero"], "answer": 1, "explanation": "Nuclear fusion supplies outward energy balancing inward gravity."},
+    {"q": "Which type of star lives the longest?", "options": ["Massive blue supergiant", "Yellow Sun-like star", "Tiny low-mass red dwarf", "Neutron star"], "answer": 2, "explanation": "Red dwarfs burn their fuel so slowly they can last hundreds of billions to trillions of years."},
+    {"q": "What will our Sun eventually leave behind after shedding a planetary nebula?", "options": ["A black hole", "A white dwarf roughly Earth-sized", "A rocky asteroid belt", "A ring of ice"], "answer": 1, "explanation": "Our Sun lacks the mass needed to go supernova; it ends calmly as a white dwarf."},
+    {"q": "Which element acts as the 'stop sign' inside a massive star's core, triggering a supernova collapse?", "options": ["Oxygen", "Carbon", "Iron", "Helium"], "answer": 2, "explanation": "Fusing iron consumes energy instead of producing it, halting outward pressure in under a second."},
+    {"q": "Where do heavy elements like gold, silver, oxygen, and carbon originally come from?", "options": ["Volcanoes on Earth", "Stellar fusion, supernovae, and neutron-star collisions", "Ocean tides", "The Moon"], "answer": 1, "explanation": "The Big Bang made mainly hydrogen and helium; stars forged nearly everything else."},
+    {"q": "Which historical event did Song dynasty astronomers in China record in July 1054 CE?", "options": ["Discovery of Pluto", "The daylight supernova that created the Crab Nebula", "First solar eclipse", "First rocket launch"], "answer": 1, "explanation": "Chinese records pinpoint SN 1054—visible in daylight for 23 days."},
+    {"q": "What are China's 'Four Great Inventions'?", "options": ["Silk, tea, jade, bronze", "Paper, printing, gunpowder, magnetic compass", "Glass, steel, wheels, ships", "Coffee, porcelain, clocks, lenses"], "answer": 1, "explanation": "Each spread across Eurasia and deeply reshaped global history."},
+    {"q": "What is the approximate population of China (World Bank, 2025)?", "options": ["406 million", "906 million", "1,406,585,000", "2.4 billion"], "answer": 2, "explanation": "World Bank 2025 data lists 1,406,585,000 residents."},
+    {"q": "What are Shang dynasty oracle bones (~1200 BCE)?", "options": ["Ancient musical flutes", "Ox bones and turtle shells bearing China's earliest known writing", "Fishing hooks", "Coin money"], "answer": 1, "explanation": "Used in royal divination, they mark the earliest attested stage of Chinese script."},
+    {"q": "How did long-distance radio tests in January 1908 change the fate of the Eiffel Tower?", "options": ["They melted its top", "They proved its scientific usefulness, helping save it from scheduled demolition", "They turned it into a lighthouse", "They moved it to Lyon"], "answer": 1, "explanation": "Originally meant to stand only 20 years after 1889, its towering antenna role ensured permanence."}
+  ],
+  "tryIt": {
+    "title": "Spot Star Colors Tonight (Orion's Betelgeuse vs. Rigel)",
+    "time": "5 minutes (on a clear evening)",
+    "materials": "Just your eyes (no telescope required!)",
+    "prompt": "January evenings offer the single best view of the Orion Nebula's glowing constellation—let's read star temperatures directly from color.",
+    "steps": [
+      "Step outside on a clear night in January and face south to locate the three bright stars of Orion's Belt.",
+      "Look at the bright upper-left shoulder star (Betelgeuse) — notice its warm reddish-orange glow, marking a cooler aging red supergiant nearing the end of its life.",
+      "Compare it immediately with the lower-right knee star (Rigel) — a dazzling icy blue-white supergiant burning far hotter and faster!",
+      "Look just beneath the Belt for the faint fuzzy 'star' in Orion's sword — that's actually the glowing Orion Nebula pictured above, actively giving birth to new stars right now."
+    ]
+  },
+  "reflect": "Carl Sagan reminded us that every heavy atom in our bodies once burned inside an ancient star that exploded so newer worlds could form. How does that change the way you feel looking up at the night sky?"
+}

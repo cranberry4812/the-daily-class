@@ -1,0 +1,21 @@
+/sw.js
+  Cache-Control: no-cache
+
+/data/manifest-lessons.json
+  Cache-Control: public, max-age=300, must-revalidate
+
+/data/schedule.json
+  Cache-Control: public, max-age=3600
+
+/lessons/*
+  Cache-Control: public, max-age=300, must-revalidate
+
+/flags/*
+  Cache-Control: public, max-age=604800, immutable
+
+/vendor/*
+  Cache-Control: public, max-age=2592000, immutable
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

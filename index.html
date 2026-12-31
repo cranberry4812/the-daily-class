@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Daily Class — A Year of World Learning</title>
+  <meta name="description" content="One 45–60 minute textbook class a day for a full year: all 195 countries, history, literature, science, art, music, and philosophy.">
+  <meta name="theme-color" content="#1d4ed8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Daily Class">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;600;700;800&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar" role="banner">
+    <div class="bar-in">
+      <a class="brand" href="#top" id="brandLink" aria-label="The Daily Class — jump to today">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>The Daily <b>Class</b></span>
+      </a>
+      <nav class="nav-group" aria-label="Day navigation">
+        <button id="prevBtn" aria-label="Previous day">‹ Prev</button>
+        <button id="calBtn" aria-label="Open year calendar">Calendar</button>
+        <button id="todayBtn" class="today-btn">Today</button>
+        <button id="nextBtn" aria-label="Next day">Next ›</button>
+        <button id="settingsBtn" class="icon-btn" aria-label="Settings, reminders, and offline options" title="Settings &amp; Reminders">⚙</button>
+      </nav>
+    </div>
+    <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+  </header>
+
+  <section class="hero" id="top" aria-label="Chapter header">
+    <div class="in">
+      <div>
+        <div class="kicker" id="kick">Loading today's class…</div>
+        <h1 id="title">The Daily Class</h1>
+        <p class="hero-sub" id="sub">A year of countries, history, literature, science, art, music, and philosophy — one calm chapter a day.</p>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div class="globe-wrap">
+        <div class="globe" id="globe" role="img" aria-label="Orthographic globe centered on today's country"></div>
+        <div class="globe-cap" id="globeCap"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="preview-banner" id="previewBanner" hidden>
+    <div class="in">
+      <span>Preview chapter:</span>
+      <span id="previewBannerText">This day is currently a syllabus preview. Full researched lessons are published weekly, at least a week ahead.</span>
+    </div>
+  </div>
+
+  <div class="plan-strip">
+    <nav class="plan" id="plan" aria-label="Today's lesson plan"></nav>
+  </div>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer>
+    <p><strong>How The Daily Class works:</strong> Every day pairs one Country of the Day (all 195 UN member states plus Vatican City and Palestine with zero repeats in Days 1–195) with a chronological main lesson rotating by weekday: Mon &amp; Sun History, Tue Literature, Wed Science, Thu Art, Fri Music, Sat Philosophy &amp; Ideas.</p>
+    <p><strong>Offline &amp; privacy:</strong> Your progress, quiz scores, flashcard mastery, and notebook reflections stay privately in your browser. Use the ⚙ button to download published lessons for offline reading, install as an app, or grab your daily 8:00 AM calendar reminder.</p>
+    <p>Maps: Natural Earth via world-atlas. Flags: flag-icons (MIT). Photos and artworks are sourced from Wikimedia Commons and museum open-access collections with individual credits and licenses listed on each plate.</p>
+  </footer>
+
+  <!-- Year Calendar Dialog -->
+  <dialog id="calDlg" aria-labelledby="calTitle">
+    <div class="dh">
+      <b class="sans" id="calTitle">Your Year: 31 Dec 2026 – 30 Dec 2027</b>
+      <button id="calClose">Close</button>
+    </div>
+    <div class="cal-stats" id="calStats"></div>
+    <div class="months" id="calMonths"></div>
+    <div class="legend">
+      <span class="legend-item"><span class="swatch has"></span> Full lesson ready</span>
+      <span class="legend-item"><span class="swatch"></span> Syllabus preview</span>
+      <span class="legend-item"><span class="swatch d"></span> Completed</span>
+      <span class="legend-item"><span class="swatch cur"></span> Currently viewing</span>
+    </div>
+  </dialog>
+
+  <!-- Settings, Reminder & Offline Dialog -->
+  <dialog id="setDlg" class="narrow" aria-labelledby="setTitle">
+    <div class="dh">
+      <b class="sans" id="setTitle">Settings, Reminders &amp; Offline</b>
+      <button id="setClose">Close</button>
+    </div>
+    <div class="settings-body">
+      <div class="set-row">
+        <div>
+          <strong>Daily 8:00 AM reminder</strong>
+          <small>Download a recurring calendar event (.ics) for Google Calendar, Apple Calendar, or Android Calendar — or enable browser reminders below.</small>
+        </div>
+        <div class="set-actions">
+          <a href="downloads/daily-class-reminder.ics" download="daily-class-reminder.ics"><button type="button">Download .ics</button></a>
+        </div>
+      </div>
+
+      <div class="set-row">
+        <div>
+          <strong>In-browser notification time</strong>
+          <small id="notifStatus">Optional reminder while the app is open or running in the background.</small>
+        </div>
+        <div class="set-actions">
+          <input type="time" id="remTime" value="08:00" aria-label="Daily reminder time">
+          <button type="button" id="notifToggle">Enable</button>
+        </div>
+      </div>
+
+      <div class="set-row">
+        <div>
+          <strong>Offline textbook &amp; app install</strong>
+          <small id="offlineStatus">Cache all published lessons, flags, and maps for reading with no internet connection.</small>
+        </div>
+        <div class="set-actions">
+          <button type="button" id="cacheAllBtn">Save offline</button>
+          <button type="button" id="installBtn" hidden>Install app</button>
+        </div>
+      </div>
+
+      <div class="set-row">
+        <div>
+          <strong>Reading appearance</strong>
+          <small>Switch paper theme or adjust reading text size for comfortable 45–60 minute sessions.</small>
+        </div>
+        <div class="set-actions">
+          <select id="themeSel" aria-label="Color theme">
+            <option value="auto">Auto theme</option>
+            <option value="light">Light paper</option>
+            <option value="dark">Dark study</option>
+          </select>
+          <select id="sizeSel" aria-label="Text size">
+            <option value="normal">Normal text</option>
+            <option value="large">Large text</option>
+            <option value="xl">Extra large</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="set-row">
+        <div>
+          <strong>Export notebook</strong>
+          <small>Save all your daily reflections as a single Markdown file (.md) you can keep forever.</small>
+        </div>
+        <div class="set-actions">
+          <button type="button" id="exportNbBtn">Export .md</button>
+        </div>
+      </div>
+
+      <div class="set-row">
+        <div>
+          <strong>Android Home screen widget</strong>
+          <small>Shows today's Day N, Country, Subject, and Topic on your Android Home screen and opens today's lesson on tap.</small>
+        </div>
+        <div class="set-actions">
+          <a href="downloads/daily-class-widget.apk" download="daily-class-widget.apk"><button type="button">Download APK</button></a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Photo Lightbox Dialog -->
+  <dialog id="lbDlg" class="lightbox" aria-label="Image preview">
+    <div class="dh">
+      <b class="sans" id="lbTitle">Plate view</b>
+      <button id="lbClose">Close</button>
+    </div>
+    <div class="lb-body">
+      <img id="lbImg" alt="">
+      <div class="lb-cap" id="lbCap"></div>
+    </div>
+  </dialog>
+
+  <script src="vendor/d3.min.js"></script>
+  <script src="vendor/topojson-client.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

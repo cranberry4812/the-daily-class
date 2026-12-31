@@ -1,0 +1,215 @@
+{
+  "date": "2027-01-11",
+  "day": 12,
+  "country": {
+    "cca2": "VU",
+    "lede": "A Y-shaped archipelago of 83 volcanic islands in the South Pacific, Vanuatu is one of the most linguistically diverse nations on Earth—speaking over 130 indigenous languages among just 335,000 people.",
+    "facts": [
+      ["Capital", "Port Vila", "on Efate"],
+      ["Population", "335,169", "2025 · World Bank"],
+      ["Area", "12,189 km²", "83 islands (65 inhabited)"],
+      ["Languages", "Bislama, English, French (official); 130+ local languages"],
+      ["Currency", "Vanuatu vatu (VUV)"],
+      ["Independence", "30 July 1980", "from UK–France condominium"],
+      ["Active icon", "Mount Yasur", "Tanna Island volcano"]
+    ],
+    "note": "Vanuatu holds the highest density of languages per capita in the world—an average of fewer than 3,000 speakers per Indigenous language—making the islands a treasure trove for linguists.",
+    "photo": {
+      "title": "Mount Yasur Volcano, Tanna Island, Vanuatu",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Mount_Yasur_eruption_2006%2C_Tanna_Island%2C_Vanuatu%2C_VAN_0516.jpg/960px-Mount_Yasur_eruption_2006%2C_Tanna_Island%2C_Vanuatu%2C_VAN_0516.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Yasur_eruption_2006,_Tanna_Island,_Vanuatu,_VAN_0516.jpg",
+      "caption": "Glowing lava fountains erupting from Mount Yasur on Tanna Island, Vanuatu—one of the world's most consistently active, accessible volcanoes.",
+      "author": "Rolf Cosar",
+      "license": "CC BY 2.5",
+      "alt": "Active volcano cone throwing glowing red lava arcs against a dark twilight sky on Tanna Island"
+    },
+    "glossary": [
+      ["Bislama", "Vanuatu's English-based creole lingua franca uniting speakers of more than 130 distinct island languages."],
+      ["Condominium", "Rare joint colonial rule—from 1906 to 1980, Britain and France governed the 'New Hebrides' side by side with two police forces and two court systems."],
+      ["Sand drawing", "UNESCO-listed geometric continuous-line art traced swiftly in volcanic ash or beach sand without lifting a finger."],
+      ["Land diving (naghol)", "Traditional vine-jumping harvest ritual on Pentecost Island—historical ancestor of modern bungee jumping."]
+    ],
+    "sections": [
+      {
+        "h": "Volcanoes, Reefs, and Over 130 Voices",
+        "p": [
+          "Stretch along the fiery Pacific Ring of Fire between Fiji and northern Australia and you encounter Vanuatu—83 emerald islands arranged like a curved 'Y.' Coral lagoons wrap white sands while fiery stratovolcanoes like Mount Yasur on Tanna rumble almost continuously into the twilight sky. Even more astonishing than its geology is its human voice: within a population smaller than many mid-sized cities (335,169 in 2025), Ni-Vanuatu communities speak over 130 distinct Oceanic languages, linked day to day by Bislama, a lively English-lexified creole, alongside English and French."
+        ]
+      },
+      {
+        "h": "The Unusual Condominium and Independence",
+        "p": [
+          "Ancient Lapita voyagers settled these islands more than 3,000 years ago, crafting distinctive stamped pottery and building thriving chiefly networks linked by shell money and pig-exchange ceremonies. In the 19th century, devastating 'blackbirding' (coerced labor recruitment to overseas plantations) scarred island communities before Britain and France established a bizarre joint colony called the New Hebrides Condominium in 1906—complete with separate courts, currencies, and even opposite sides of the road depending on which administrator ran a town! Islanders wryly nicknamed it the 'Pandemonium.' Peaceful organizing led by Walter Lini achieved full independence as the Republic of Vanuatu on 30 July 1980."
+        ]
+      },
+      {
+        "h": "Living Traditions on the Frontlines of Climate",
+        "p": [
+          "Vanuatu celebrates extraordinary living heritage: UNESCO-listed sand drawings trace intricate geometric memory-maps in a single unbroken finger-stroke, while Pentecost Island's naghol land-diving ceremony honors the yam harvest and inspired modern bungee jumping. Today, Vanuatu consistently ranks among the countries most exposed to cyclones and sea-level rise, making Ni-Vanuatu voices prominent leaders in global climate-justice diplomacy."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Vanuatu Population (2025)", "https://data.worldbank.org/country/VU"],
+      ["UNESCO: Vanuatu Sand Drawings", "https://ich.unesco.org/en/RL/vanuatu-sand-drawings-00073"],
+      ["Britannica: Vanuatu", "https://www.britannica.com/place/Vanuatu"]
+    ]
+  },
+  "main": {
+    "title": "Sumer and the First Cities: Mud, Writing, and the First Named Author",
+    "lede": "Between two restless rivers in southern Iraq, mud and reeds gave birth to the world's first true cities, the first writing system, the 60-minute hour, and the very first signed author in human history—a woman named Enheduanna.",
+    "note": "Every time you glance at a clock (60 minutes, 60 seconds) or measure a circle (360 degrees), you are borrowing math invented by Sumerian accountants more than 4,000 years ago.",
+    "glossary": [
+      ["Mesopotamia", "Greek for 'land between the rivers'—the alluvial plain nourished by the Tigris and Euphrates (modern Iraq and parts of Syria/Turkey)."],
+      ["City-state", "An independent city governing itself and its surrounding irrigated farmland, such as Uruk, Ur, Lagash, and Eridu."],
+      ["Ziggurat", "A towering stepped mud-brick temple platform lifting a city's patron deity closer to the heavens."],
+      ["Sexagesimal (base-60)", "Sumerian counting system based on 60—divisible evenly by 2, 3, 4, 5, 6, 10, 12, 15, 20, and 30—surviving today in time and angles."],
+      ["Enheduanna", "High priestess of the moon god Nanna at Ur (c. 2285–2250 BCE)—the earliest known named author in world history."],
+      ["Standard of Ur", "A hollow wooden box inlaid with shell, red limestone, and lapis lazuli showing Sumerian society divided into 'War' and 'Peace' panels."]
+    ],
+    "sections": [
+      {
+        "h": "Why Build a City in a Treeless Marsh?",
+        "p": [
+          "At first glance, southern Mesopotamia (Sumer, modern southern Iraq) looks like an unlikely cradle of civilization. Summer heat blasts past 45 °C, rainfall barely wets the dust, and there is almost no building stone, metal ore, or sturdy timber. What Sumer possessed in dazzling abundance was two great snow-fed rivers—the Tigris and Euphrates—plus thick, endlessly workable alluvial mud.",
+          "Digging and maintaining cooperative irrigation canals required hundreds—then thousands—of neighbors pulling together under disciplined schedules. Those irrigated barley fields produced astonishing surpluses. By around 3500–3100 BCE, Uruk swelled past 40,000–50,000 residents—Earth's first true metropolis—surrounded by rival walled city-states including Ur, Lagash, Nippur, and Kish. Without stone or oak, Sumerians invented monumental kiln-baked brick architecture, crowned by stepped mud-brick ziggurats rising dramatically over flat plains."
+        ]
+      },
+      {
+        "h": "Writing Began With Barley Receipts",
+        "p": [
+          "Contrary to romantic myths, humans did not invent writing to compose love poems. They invented writing to stop people from cheating on tax and barley shipments! Temple administrators in Uruk started pressing hollow clay tokens into soft envelopes, then realized they could simply scratch pictures directly onto flat clay tablets—counting sheep, jars of oil, and sacks of grain. Over centuries, reed styluses sped up those drawings into wedge-shaped cuneiform impressions capable of recording not just numbers, but syllables, spoken grammar, laws, letters, treaties, and epics."
+        ]
+      },
+      {
+        "h": "Lapis, Gold, and Long-Distance Trade",
+        "p": [
+          "Because Sumer lacked wood, copper, tin, and gems, it became history's first great hub of long-distance trade. River barges and desert caravans hauled woolen textiles and surplus grain outward—importing cedar logs from Lebanon, copper from Oman (Magan), carnelian beads from the Indus Valley (Meluhha), and prized deep-blue lapis lazuli all the way from the mountains of Afghanistan! You can see that global reach glittering right on the Standard of Ur and the jewelry of Queen Puabi's royal graves."
+        ]
+      },
+      {
+        "h": "Enheduanna: History's First Named Author",
+        "p": [
+          "Around 2334 BCE, Sargon of Akkad conquered the squabbling Sumerian city-states to forge the world's first multi-city empire. To unite Sumerian and Akkadian traditions peacefully, Sargon appointed his brilliantly educated daughter, Enheduanna, as high priestess of the moon god Nanna in the great city of Ur. There, Enheduanna composed passionate hymns—most famously 'The Exaltation of Inanna'—and signed her own name directly to them, stepping forward as the very first known named author in human history! Writing in the gripping first person ('I, Enheduanna'), she even recorded surviving political exile and reclaiming her sacred office."
+        ]
+      },
+      {
+        "h": "The Quiet Legacy in Your Pocket",
+        "p": [
+          "Independent Sumerian city-states faded by around 2000–1750 BCE, absorbed into Babylon and Assyria—yet their inventions never died. Babylonians borrowed Sumerian cuneiform and kept Sumerian alive as a scholarly language for two millennia (much like Latin in medieval Europe). Whenever you divide an hour into 60 minutes, split a circle into 360 degrees, glance at a lunar calendar, or sign your name to an email, you are standing directly inside the clay-tablet world built by Sumer."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "ce",
+      "log": false,
+      "caption": "Fig. 2 — From Uruk's first barley tablets to history's first signed poems.",
+      "items": [
+        ["Uruk swells into Earth's first great city", -3500, "≈3500–3100 BCE"],
+        ["Earliest proto-cuneiform accounting tablets", -3200, "≈3200 BCE"],
+        ["Standard of Ur crafted in southern Sumer", -2550, "≈2600–2400 BCE"],
+        ["Sargon of Akkad & priestess-poet Enheduanna", -2300, "≈2334–2250 BCE"],
+        ["Great Ziggurat of Ur built under Ur-Nammu", -2100, "≈2100 BCE"]
+      ]
+    },
+    "sources": [
+      ["The British Museum: Standard of Ur", "https://www.britishmuseum.org/collection/object/W_1928-1010-3"],
+      ["World History Encyclopedia: Enheduanna", "https://www.worldhistory.org/Enheduanna/"],
+      ["Britannica: Sumer", "https://www.britannica.com/place/Sumer"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "The Standard of Ur (British Museum)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg/960px-Denis_Bourez_-_British_Museum%2C_London_%288747049029%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Denis_Bourez_-_British_Museum,_London_(8747049029)_(2).jpg",
+      "caption": "Inlaid mosaic box from Ur (c. 2600–2400 BCE) featuring shell, red limestone, and Afghan lapis lazuli arranged in narrative registers showing Sumerian chariots, farmers, and banquets.",
+      "author": "Denis Bourez",
+      "license": "CC BY 2.0"
+    },
+    {
+      "title": "Great Ziggurat of Ur, Iraq",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ziggarat_of_Ur_001.jpg/960px-Ziggarat_of_Ur_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Ziggarat_of_Ur_001.jpg",
+      "caption": "Partially reconstructed stepped mud-brick ziggurat originally raised by King Ur-Nammu around 2100 BCE honoring the moon god Nanna.",
+      "author": "Tla2006",
+      "license": "Public domain"
+    }
+  ],
+  "onthisday": {
+    "year": 1787,
+    "title": "William Herschel discovers Titania and Oberon, moons of Uranus",
+    "text": "On 11 January 1787, six years after discovering Uranus itself, German-born British astronomer and composer William Herschel sighted two faint moons orbiting the distant ice giant using his massive 20-foot reflecting telescope at Slough, England. Later named Titania and Oberon (after characters from Shakespeare's 'A Midsummer Night's Dream' at the suggestion of Herschel's son John), they remain the two largest moons orbiting Uranus.",
+    "sources": [
+      ["NASA Science: Uranus Moons", "https://science.nasa.gov/uranus/moons/"],
+      ["Britannica: William Herschel", "https://www.britannica.com/biography/William-Herschel"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "Mesopotamia: Crash Course World History #3",
+      "creator": "CrashCourse",
+      "youtubeId": "sohXPx_XZ6Y",
+      "url": "https://www.youtube.com/watch?v=sohXPx_XZ6Y",
+      "watchFor": "Watch how unpredictable Tigris/Euphrates flooding shaped early Mesopotamian temples, taxes, and literature."
+    },
+    {
+      "kind": "Video",
+      "title": "The rise and fall of history's first empire — Soraya Field Fiorio",
+      "creator": "TED-Ed",
+      "youtubeId": "XBk9KywTIgk",
+      "url": "https://www.youtube.com/watch?v=XBk9KywTIgk",
+      "watchFor": "Listen closely for Enheduanna—high priestess of Ur and the first person in recorded history to sign her own name as an author."
+    }
+  ],
+  "flashcards": [
+    {"tag": "First", "front": "Enheduanna", "back": "Daughter of Sargon of Akkad and high priestess at Ur (c. 2285–2250 BCE)—the earliest known named author in world history."},
+    {"tag": "Math", "front": "Sexagesimal (base-60)", "back": "Sumerian counting system surviving today in our 60-minute hour, 60-second minute, and 360-degree circle."},
+    {"tag": "Architecture", "front": "Ziggurat", "back": "Stepped mud-brick temple platform lifting a city's shrine above Mesopotamia's flat alluvial plain."},
+    {"tag": "Origin", "front": "Original purpose of writing", "back": "Accounting! Tracking barley, sheep, oil, and labor in temple stores at Uruk (~3200 BCE)."},
+    {"tag": "Artifact", "front": "Standard of Ur", "back": "Lapis-and-shell inlaid box contrasting Sumerian 'War' and 'Peace' scenes from c. 2600–2400 BCE."},
+    {"tag": "Country Fact", "front": "Vanuatu's languages", "back": "Over 130 indigenous languages spoken among just ~335,000 people—highest language density per capita worldwide."},
+    {"tag": "Country Fact", "front": "Vanuatu Condominium", "back": "Rare joint British–French colonial rule (1906–1980) jokingly nicknamed the 'Pandemonium.'"},
+    {"tag": "On This Day", "front": "11 January 1787", "back": "William Herschel discovered Titania and Oberon, the two largest moons orbiting Uranus."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these milestones from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Uruk swells into Earth's first major walled metropolis", "date": "≈3500–3100 BCE", "note": "Irrigated barley surplus supported tens of thousands."},
+      {"label": "Proto-cuneiform tablets record grain and livestock at Uruk", "date": "≈3200 BCE", "note": "Humanity's earliest writing began as accounting."},
+      {"label": "Enheduanna composes signed hymns at Ur", "date": "≈2300 BCE", "note": "First named author in history."},
+      {"label": "William Herschel discovers Titania and Oberon", "date": "11 January 1787", "note": "Two largest moons of Uranus."},
+      {"label": "Vanuatu gains independence from UK–France Condominium", "date": "30 July 1980", "note": "83 volcanic islands across the South Pacific."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "VU", "prompt": "Click the marker for Vanuatu in the South Pacific (west of Fiji, northeast of Australia).", "pins": ["VU", "FJ", "SB", "PG", "NC"], "note": "83 volcanic islands including active Mount Yasur."},
+    {"code": "IQ", "prompt": "Find Iraq, home to ancient Sumerian cities Uruk and Ur.", "note": "Lies between the Tigris and Euphrates rivers."},
+    {"code": "AF", "prompt": "Find Afghanistan, whose mountains supplied Sumer's prized deep-blue lapis lazuli.", "note": "Over 2,000 km away by ancient caravan trade!"},
+    {"code": "GB", "prompt": "Find the United Kingdom, where William Herschel spotted Titania and Oberon in 1787.", "note": "Observed from Slough, west of London."}
+  ],
+  "quiz": [
+    {"q": "What everyday practical need originally drove the invention of writing at Uruk (~3200 BCE)?", "options": ["Novel writing", "Accounting for barley, livestock, and temple taxes", "Comic strips", "Map atlases"], "answer": 1, "explanation": "Proto-cuneiform grew directly out of clay tokens used to track trade and harvests."},
+    {"q": "Who holds the title of the earliest known named author in world history?", "options": ["Homer", "Enheduanna, high priestess at Ur", "Socrates", "Shakespeare"], "answer": 1, "explanation": "Writing around 2300 BCE in the first person, Enheduanna signed hymns to Inanna directly."},
+    {"q": "Which Sumerian counting system survives every time you check a clock or draw a circle?", "options": ["Base-2 binary", "Base-60 (sexagesimal)", "Base-7", "Base-12 only"], "answer": 1, "explanation": "60 minutes, 60 seconds, and 360 degrees all come straight from Mesopotamian base-60 math."},
+    {"q": "From which distant region did Sumerians import deep-blue lapis lazuli for royal tombs and the Standard of Ur?", "options": ["Scandinavia", "Afghanistan", "Canada", "New Zealand"], "answer": 1, "explanation": "Ancient trade networks carried lapis lazuli over 2,000 km from Badakhshan, Afghanistan."},
+    {"q": "What is a ziggurat?", "options": ["A bronze chariot", "A stepped mud-brick temple platform", "A reed writing pen", "A fishing net"], "answer": 1, "explanation": "Built of abundant sun- and kiln-dried brick, ziggurats crowned Sumerian city-states."},
+    {"q": "Why did southern Mesopotamia turn into a hub of organized city-states despite harsh heat and little rain?", "options": ["Dense forests provided wood", "Cooperative irrigation canals along the Tigris and Euphrates yielded huge grain surpluses", "It had huge gold mines", "Cool snow fell year-round"], "answer": 1, "explanation": "Managing river canals encouraged large-scale coordination, storage, and urban density."},
+    {"q": "What linguistic record does Vanuatu hold worldwide?", "options": ["Only one language", "Highest density of indigenous languages per capita (130+ languages)", "Invented Cyrillic", "Spoke only Latin"], "answer": 1, "explanation": "Over 130 Oceanic languages flourish among ~335,000 residents, bridged by Bislama."},
+    {"q": "Which two European powers jointly ruled Vanuatu (then New Hebrides) from 1906 to 1980?", "options": ["Spain and Portugal", "United Kingdom and France", "Germany and Italy", "Netherlands and Belgium"], "answer": 1, "explanation": "Their dual condominium—complete with rival courts—was nicknamed the 'Pandemonium.'"},
+    {"q": "What is the population of Vanuatu (World Bank, 2025)?", "options": ["33,500", "335,169", "3.35 million", "13 million"], "answer": 1, "explanation": "World Bank 2025 data lists 335,169."},
+    {"q": "Which two moons of Uranus did William Herschel discover on 11 January 1787?", "options": ["Io and Europa", "Titania and Oberon", "Phobos and Deimos", "Titan and Enceladus"], "answer": 1, "explanation": "Later named after Shakespeare's 'A Midsummer Night's Dream' characters."}
+  ],
+  "tryIt": {
+    "title": "Draw a Continuous-Line Sand Drawing & Count in Base-60",
+    "time": "10 minutes",
+    "materials": "Paper, pen (or tray of salt/flour)",
+    "prompt": "Connect Vanuatu's living math-art with Sumer's base-60 genius.",
+    "steps": [
+      "Draw a simple 3×3 grid of dots on paper. Like a Ni-Vanuatu sand drawing, try weaving ONE continuous curved loop around every dot without lifting your pen or crossing backward.",
+      "Now test why Sumerians adored the number 60: list every whole number that divides evenly into 60 (1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60 — twelve factors!) versus 10 (only 1, 2, 5, 10!)."
+    ]
+  },
+  "reflect": "Writing began as grocery bills and tax receipts—yet within centuries humans used it to pour out exile, grief, love, and devotion like Enheduanna did. What humble everyday tool today might future historians see as unlocking unexpected beauty?"
+}

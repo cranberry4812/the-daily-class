@@ -1,0 +1,219 @@
+{
+  "date": "2027-01-03",
+  "day": 4,
+  "country": {
+    "cca2": "KM",
+    "lede": "Three volcanic 'Perfume Islands' in the Mozambique Channel blend East African, Arab, Malagasy, and French threads—crowned by one of Earth's largest active shield volcanoes.",
+    "facts": [
+      ["Capital", "Moroni", "on Grande Comore"],
+      ["Population", "882,847", "2025 · World Bank"],
+      ["Area", "1,861 km²", "3 main islands (Grande Comore, Anjouan, Mohéli)"],
+      ["Languages", "Comorian (Shikomor), Arabic, French"],
+      ["Currency", "Comorian franc (KMF)"],
+      ["Independence", "6 July 1975", "from France"],
+      ["Highest point", "Mount Karthala (2,361 m)", "active shield volcano"]
+    ],
+    "note": "The Comoros are known worldwide as the 'Perfume Islands' because they are a leading producer of ylang-ylang essential oil—used in classic French perfumes—alongside cloves and vanilla.",
+    "photo": {
+      "title": "Mount Karthala, Grande Comore",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mount_Karthala_%2811000398163%29.jpg/960px-Mount_Karthala_%2811000398163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Karthala_(11000398163).jpg",
+      "caption": "Mount Karthala rises above Grande Comore (Ngazidja). Its immense summit caldera—one of the largest on Earth—sits above forested slopes draped in cloud.",
+      "author": "David Stanley",
+      "license": "CC BY 2.0",
+      "alt": "Volcanic slope and crater ridge of Mount Karthala under drifting tropical clouds"
+    },
+    "glossary": [
+      ["Shield volcano", "A broad, gently sloping volcano built by fluid basaltic lava flows over long periods, like Mount Karthala."],
+      ["Coelacanth", "A deep-sea lobe-finned fish once thought extinct for 66 million years until rediscovered in 1938; Comorian waters shelter a rare surviving population."],
+      ["Swahili coast", "The Indian Ocean cultural and trading zone linking East Africa, the Comoros, Madagascar, and Arabian Peninsula merchants."],
+      ["Ylang-ylang", "Fragrant tropical tree blossom distilled into an essential oil prized in global perfumery."]
+    ],
+    "sections": [
+      {
+        "h": "Volcanic Stepping-Stones in the Indian Ocean",
+        "p": [
+          "Between northern Madagascar and the coast of Mozambique lies a volcanic arc known as the Comoros. The Union of the Comoros comprises three main islands—Grande Comore (Ngazidja), Anjouan (Ndzuwani), and Mohéli (Mwali)—while neighboring Mayotte remains a disputed French overseas department. Born of a deep-sea volcanic hotspot, these rugged islands rise dramatically out of warm Indian Ocean currents. On Grande Comore, Mount Karthala towers 2,361 meters above Moroni's coral-stone waterfront, periodically erupting with rivers of basalt lava. Offshore, deep rocky ledges harbor the legendary coelacanth, a 'living fossil' lobe-finned fish related to ancient ancestors of four-limbed land vertebrates."
+        ]
+      },
+      {
+        "h": "A Crossroads of Sea Routes",
+        "p": [
+          "Monsoon winds carried settlers from across the Indian Ocean to these islands more than a thousand years ago. Austronesian sailors from Borneo (who also settled Madagascar), Bantu-speaking communities from East Africa, and merchants from Oman, Yemen, and Persia intermarried, traded spices, and built bustling stone towns called sultanates. That heritage breathes through Comorian culture today: virtually the entire population is Sunni Muslim, women wear colorful patterned leso wraps and sandalwood-paste beauty masks (msindzano), and Shikomor—a Bantu language rich with Arabic and French loanwords—is spoken across daily life."
+        ]
+      },
+      {
+        "h": "Perfume, Challenges, and Resilience",
+        "p": [
+          "France established colonial control across the archipelago in the 19th century, and three islands voted for independence on 6 July 1975. Since then, the Comoros has navigated fragile coalition politics, frequent coups in earlier decades, and limited natural resources, with many families relying on remittances sent home by a large diaspora in France. Yet the islands' agricultural craft remains extraordinary: terraced volcanic hillsides still scent the breeze with ylang-ylang blossoms, cloves, and hand-pollinated vanilla beans—making Comoros a top global exporter of fine perfume oils."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Comoros Population (2025)", "https://data.worldbank.org/country/KM"],
+      ["Britannica: Comoros", "https://www.britannica.com/place/Comoros"],
+      ["UNESCO: Historical Sultanates of The Comoros (Tentative List)", "https://whc.unesco.org/en/tentativelists/5109/"]
+    ]
+  },
+  "main": {
+    "title": "Human Origins in Africa: A Braided Stream",
+    "lede": "Every person alive today—across every language, skin tone, and continent—carries an African story. Modern fossils and DNA reveal not a neat single ladder, but a vast, branching family tree shaped over millions of years.",
+    "note": "In 2017, re-dated fossils from Jebel Irhoud in Morocco pushed the earliest known Homo sapiens back to roughly 300,000 years ago—showing our species emerged across the entire African continent, not just in one valley.",
+    "glossary": [
+      ["Hominin", "Any member of the human evolutionary branch after splitting from the lineage leading to chimpanzees and bonobos (~6–7 million years ago)."],
+      ["Bipedalism", "Walking upright on two legs—one of the earliest defining traits of hominins, evolving millions of years before large brains."],
+      ["Homo sapiens", "Our own species ('wise human'), emerging in Africa around 300,000 years ago with lighter skeletons and globular braincases."],
+      ["Pan-African origin", "The modern hypothesis that early Homo sapiens evolved through interconnected populations exchanging genes across all of Africa."],
+      ["Paleoanthropology", "The scientific study of ancient human relatives through fossils, stone tools, sediments, and ancient DNA."]
+    ],
+    "sections": [
+      {
+        "h": "Ditching the March of Progress",
+        "p": [
+          "Almost everyone has seen the misleading textbook cartoon: a stooped ape slowly straightening up through four intermediate figures into a modern human striding briskly forward. Paleoanthropologists beg us to erase that image. Human evolution was never a neat single-file march toward us. It was a bushy, branching tree—or, as researchers now describe it, a braided stream—in which several distinct hominin species lived at the exact same time, sometimes sharing landscapes, tools, and even genes."
+        ]
+      },
+      {
+        "h": "Walking Upright Before Thinking Big",
+        "p": [
+          "Genetic and fossil evidence indicates the lineage leading to humans separated from our closest living relatives, chimpanzees and bonobos, roughly 6 to 7 million years ago in Africa. Early hominins like Sahelanthropus tchadensis (Chad) and Ardipithecus ramidus (Ethiopia) already carried hints of upright posture. Then came the remarkable australopithecines—most famously 'Lucy,' a 3.2-million-year-old Australopithecus afarensis skeleton unearthed at Hadar, Ethiopia, in 1974 by Donald Johanson and Tom Gray.",
+          "Lucy stood barely a meter tall and had a brain roughly the size of a chimpanzee's—yet her pelvis, knees, and curved spine prove she walked comfortably on two legs. Even earlier, 3.66-million-year-old footprints preserved in volcanic ash at Laetoli, Tanzania, show upright travelers walking side by side with arched feet. That overturned an old assumption: our ancestors walked upright millions of years before they developed huge brains, freeing their hands to carry infants, food, and early stone tools across widening African savannas."
+        ]
+      },
+      {
+        "h": "Stone Tools, Fire, and the Genus Homo",
+        "p": [
+          "By about 2.6 million years ago (and possibly 3.3 million years ago at Lomekwi, Kenya), hominins were deliberately flaking sharp stone cores to slice meat and crack bone marrow. Around 1.9 million years ago appeared Homo erectus—taller, long-legged, and built for efficient endurance walking and running under hot African suns. Controlled use of fire gradually allowed cooked food, which unlocked far more calories per bite and helped fuel the enormous energy cost of an expanding brain.",
+          "Homo erectus was also the first hominin known to leave Africa in large waves, settling Eurasia from the Caucasus (Dmanisi, Georgia, ~1.8 million years ago) all the way to Java and China. Meanwhile, populations still evolving inside Africa kept innovating more refined handaxes, symbolic pigments, and social networks."
+        ]
+      },
+      {
+        "h": "300,000 Years Ago: Pan-African Homo sapiens",
+        "p": [
+          "For decades, scientists assumed Homo sapiens originated exclusively in East Africa around 200,000 years ago, pointing to Ethiopian fossils like Omo Kibish and Herto. Then, in June 2017, a team led by Jean-Jacques Hublin reported astonishing redated fossils from Jebel Irhoud in Morocco—far across North Africa. Thermoluminescence dating placed stone tools found beside the skulls at roughly 300,000 years old. Their faces looked strikingly modern, even though their braincases were still slightly elongated compared with ours.",
+          "Put together with genetic studies showing deep, ancient splits among African populations (such as southern African Khoe-San lineages), a grander picture emerged: the 'Pan-African origin' model. Rather than bursting out of one tiny 'Garden of Eden,' early Homo sapiens evolved across a continent-wide network of regional groups—from Morocco to Ethiopia to South Africa—periodically separated by Sahara deserts and reconnected during green monsoon periods, swapping ideas and DNA like a braided river."
+        ]
+      },
+      {
+        "h": "One Family Meeting Cousins Worldwide",
+        "p": [
+          "Starting over 100,000 years ago—and in a major wave expanding roughly 60,000–70,000 years ago—small bands of Homo sapiens carried African genetic diversity out across Eurasia, reaching Australia by around 65,000 years ago and the Americas well before 15,000 years ago. Crucially, they did not walk into an empty planet. They met and sometimes interbred with close cousins: Neanderthals in Europe and western Asia, and Denisovans across eastern Eurasia. Today, roughly 1–2% of the DNA of most non-African people comes from Neanderthals, and some Melanesian and Indigenous Australian populations carry up to 4–5% Denisovan ancestry—including high-altitude adaptation genes passed down to Tibetans. We are all the lone surviving branch of a once-crowded human family."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "bp",
+      "log": true,
+      "caption": "Fig. 2 — Key milestones of human origins (logarithmic scale; each gridline is ten times older).",
+      "items": [
+        ["Major wave of Homo sapiens spreads globally", 65000, "≈60,000–70,000 yrs ago"],
+        ["Earliest Homo sapiens at Jebel Irhoud, Morocco", 300000, "≈300,000 yrs ago"],
+        ["Homo erectus spreads out of Africa (Dmanisi)", 1800000, "≈1.8 million yrs ago"],
+        ["'Lucy' (Australopithecus afarensis), Ethiopia", 3200000, "≈3.2 million yrs ago"],
+        ["Laetoli upright footprints, Tanzania", 3660000, "≈3.66 million yrs ago"],
+        ["Human–chimp lineage divergence", 6500000, "≈6–7 million yrs ago"]
+      ]
+    },
+    "sources": [
+      ["Smithsonian Human Origins Program: Introduction to Human Evolution", "https://humanorigins.si.edu/education/introduction-human-evolution"],
+      ["Nature (2017): New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens", "https://www.nature.com/articles/nature22336"],
+      ["Britannica: Human Evolution", "https://www.britannica.com/science/human-evolution"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Reconstruction of 'Lucy' (Australopithecus afarensis)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg/960px-Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_the_fossil_skeleton_of_%22Lucy%22_the_Australopithecus_afarensis.jpg",
+      "caption": "Reconstruction of the 3.2-million-year-old partial skeleton discovered at Hadar, Ethiopia, in 1974—demonstrating upright bipedal walking long before modern brain size.",
+      "author": "120 (Wikimedia Commons)",
+      "license": "CC BY 2.5"
+    },
+    {
+      "title": "Jebel Irhoud Excavation, Morocco",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Jean-Jacques_Hublin_at_Jebel_Irhoud.jpg/960px-Jean-Jacques_Hublin_at_Jebel_Irhoud.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Hublin_at_Jebel_Irhoud.jpg",
+      "caption": "Paleoanthropologist Jean-Jacques Hublin inspecting layers at Jebel Irhoud, Morocco, where ~300,000-year-old Homo sapiens fossils reshaped human origins research.",
+      "author": "Shannon McPherron, Max Planck Institute",
+      "license": "CC BY-SA 2.0"
+    }
+  ],
+  "onthisday": {
+    "year": 1870,
+    "title": "Construction begins on the Brooklyn Bridge",
+    "text": "On 3 January 1870, workers began sinking the massive pneumatic caissons for the Brooklyn Bridge across New York's East River. Designed by German-born engineer John Augustus Roebling—who died from a surveying injury before work started—the monumental span was completed over thirteen years by his son Washington Roebling and Washington's remarkable wife Emily Warren Roebling, who mastered advanced engineering mathematics after Washington fell ill with decompression sickness. Opening in 1883 as the world's first steel-wire suspension bridge, it instantly united the then-separate cities of Manhattan and Brooklyn.",
+    "sources": [
+      ["Britannica: Brooklyn Bridge", "https://www.britannica.com/topic/Brooklyn-Bridge"],
+      ["ASCE: Historic Civil Engineering Landmark — Brooklyn Bridge", "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/brooklyn-bridge"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "There's No Single Cradle of Humankind",
+      "creator": "PBS Eons",
+      "youtubeId": "WqcoMOxGWfs",
+      "url": "https://www.youtube.com/watch?v=WqcoMOxGWfs",
+      "watchFor": "Track how fossils from Morocco (Jebel Irhoud), Ethiopia, and South Africa turned a 'single cradle' into a continent-wide braided stream."
+    },
+    {
+      "kind": "Video",
+      "title": "When We Took Over the World",
+      "creator": "PBS Eons",
+      "youtubeId": "xmboVmtqNJc",
+      "url": "https://www.youtube.com/watch?v=xmboVmtqNJc",
+      "watchFor": "Notice how Homo sapiens met Neanderthals and Denisovans as fellow humans rather than empty landscapes."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Concept", "front": "Bipedalism vs. Brain Size", "back": "Upright walking evolved millions of years BEFORE large human brains, as shown by Lucy (3.2 Ma) and Laetoli footprints (3.66 Ma)."},
+    {"tag": "Fossil", "front": "Lucy (Australopithecus afarensis)", "back": "3.2-million-year-old partial skeleton found in Ethiopia in 1974; walked upright with a chimp-sized brain."},
+    {"tag": "Site", "front": "Jebel Irhoud (Morocco)", "back": "Site where ~300,000-year-old Homo sapiens fossils pushed back our species' earliest known age and supported Pan-African origins."},
+    {"tag": "Species", "front": "Homo erectus", "back": "Long-legged hominin (~1.9 Ma) that mastered endurance walking and was the first known hominin to spread widely across Eurasia."},
+    {"tag": "Model", "front": "Braided stream / Pan-African origin", "back": "Interconnected populations across all of Africa separating and reconnecting over millennia, swapping genes and culture."},
+    {"tag": "Genetics", "front": "Neanderthal & Denisovan DNA", "back": "Proof of ancient interbreeding: non-African humans carry ~1–2% Neanderthal DNA; some Oceanian groups carry up to 4–5% Denisovan DNA."},
+    {"tag": "Country Fact", "front": "Why Comoros is the 'Perfume Islands'", "back": "Its volcanic slopes produce ylang-ylang essential oil, cloves, and vanilla prized by perfumers worldwide."},
+    {"tag": "On This Day", "front": "3 January 1870", "back": "Construction started on the Brooklyn Bridge—completed in 1883 with vital leadership from Emily Warren Roebling."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Put these milestones of human evolution and history in order from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Laetoli volcanic-ash footprints walk upright in Tanzania", "date": "≈3.66 million yrs ago", "note": "Clear arched feet striding side by side."},
+      {"label": "Lucy (Australopithecus afarensis) lives in Hadar, Ethiopia", "date": "≈3.2 million yrs ago", "note": "Discovered by Johanson & Gray in 1974."},
+      {"label": "Homo erectus reaches Dmanisi in the Caucasus", "date": "≈1.8 million yrs ago", "note": "Earliest well-dated hominin fossils outside Africa."},
+      {"label": "Homo sapiens fossils deposited at Jebel Irhoud, Morocco", "date": "≈300,000 yrs ago", "note": "Supports Pan-African origins of our species."},
+      {"label": "Settlers from Africa, Madagascar & Arabia build Comorian towns", "date": "≈9th–15th century CE", "note": "Monsoon Indian Ocean trade crossroads."},
+      {"label": "Brooklyn Bridge construction begins", "date": "3 January 1870", "note": "First steel-wire suspension bridge, opened 1883."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "KM", "prompt": "Click the marker for Comoros in the Mozambique Channel (northwest of Madagascar).", "pins": ["KM", "SC", "MU", "MG", "TZ"], "note": "Three volcanic islands crowned by Mount Karthala."},
+    {"code": "ET", "prompt": "Find Ethiopia, where 'Lucy' was discovered at Hadar in 1974.", "note": "Lies in the Horn of Africa along the East African Rift."},
+    {"code": "MA", "prompt": "Find Morocco, home to Jebel Irhoud and its 300,000-year-old Homo sapiens fossils.", "note": "Northwestern corner of Africa."},
+    {"code": "TZ", "prompt": "Find Tanzania, where the 3.66-million-year-old Laetoli footprints are preserved.", "note": "South of Kenya along the Rift Valley."}
+  ],
+  "quiz": [
+    {"q": "Which key human trait evolved first according to the fossil record?", "options": ["Huge modern brains", "Upright bipedal walking", "Written language", "Complex metalworking"], "answer": 1, "explanation": "Lucy (3.2 Ma) and the Laetoli footprints (3.66 Ma) prove upright walking preceded large brains by millions of years."},
+    {"q": "Why did the 2017 Jebel Irhoud discovery in Morocco transform how scientists view Homo sapiens' origin?", "options": ["It proved humans started in Europe", "It showed Homo sapiens existed ~300,000 years ago across Africa—not just in East Africa", "It disproved evolution", "It showed humans never left North Africa"], "answer": 1, "explanation": "Jebel Irhoud pushed back our species' earliest age by ~100,000 years and pointed toward Pan-African origins."},
+    {"q": "What does the 'braided stream' metaphor describe in human evolution?", "options": ["Rivers flooding caves", "Interconnected hominin populations splitting, reuniting, and exchanging genes over time", "Human hair styles", "Trade routes across the Nile"], "answer": 1, "explanation": "Evolution wasn't a straight ladder; separate populations periodically reconnected and interbred."},
+    {"q": "Which hominin species was the first known to disperse widely out of Africa across Eurasia?", "options": ["Australopithecus afarensis", "Homo erectus", "Sahelanthropus", "Denisovans"], "answer": 1, "explanation": "Homo erectus fossils at Dmanisi (Georgia) date to roughly 1.8 million years ago."},
+    {"q": "Approximately how much Neanderthal DNA do most people of non-African ancestry carry today?", "options": ["0%", "1–2%", "25%", "50%"], "answer": 1, "explanation": "Ancient interbreeding left roughly 1–2% Neanderthal ancestry in modern non-African genomes."},
+    {"q": "What role did cooking with fire likely play in human evolution?", "options": ["It shrank our brains", "It unlocked more usable calories to support energy-hungry brains", "It stopped upright walking", "It eliminated stone tools"], "answer": 1, "explanation": "Cooked food is easier to chew and digest, freeing metabolic energy for larger brains."},
+    {"q": "Why is the Comoros archipelago nicknamed the 'Perfume Islands'?", "options": ["Because of volcanic sulfur", "Its hillsides are major producers of ylang-ylang oil, cloves, and vanilla", "It banned salt mining", "Every beach smells like eucalyptus"], "answer": 1, "explanation": "Comoros is one of the world's top exporters of ylang-ylang essential oil used in perfumery."},
+    {"q": "What famous deep-sea 'living fossil' fish inhabits the waters off the Comoros?", "options": ["Great white shark", "Coelacanth", "Bluefin tuna", "Narwhal"], "answer": 1, "explanation": "Thought extinct for 66 million years, the lobe-finned coelacanth survives in deep volcanic caves off Comoros and southern Africa."},
+    {"q": "What is the population of the Comoros (World Bank, 2025)?", "options": ["88,000", "882,847", "8.8 million", "18 million"], "answer": 1, "explanation": "World Bank 2025 data lists 882,847 residents."},
+    {"q": "Who stepped up to manage day-to-day engineering of the Brooklyn Bridge when Washington Roebling fell ill?", "options": ["Thomas Edison", "His wife, Emily Warren Roebling", "Gustave Eiffel", "Abraham Lincoln"], "answer": 1, "explanation": "Emily Warren Roebling learned higher mathematics and cable engineering, guiding the bridge to completion in 1883."}
+  ],
+  "tryIt": {
+    "title": "Sketch Your Own 'Braided Stream'",
+    "time": "10 minutes",
+    "materials": "Paper and two colored pens",
+    "prompt": "Replace the outdated single-file 'March of Progress' cartoon with a more accurate visual diagram.",
+    "steps": [
+      "Draw a vertical timeline on your paper from 7 million years ago (bottom) to today (top).",
+      "Instead of a single straight line, draw 4–5 branching streams weaving across Africa: early hominins, Lucy (3.2 Ma), Homo erectus spreading outward (1.8 Ma), and Homo sapiens braiding together across North, East, and South Africa (300,000 yrs ago).",
+      "Add two tiny side-branches labeled 'Neanderthals' and 'Denisovans' sending thin dotted threads into the main stream around 50,000–60,000 years ago."
+    ]
+  },
+  "reflect": "How does discovering that all living humans share deep Pan-African roots—and carry tiny traces of cousin species like Neanderthals—change the way you picture human 'difference' and unity?"
+}

@@ -1,0 +1,221 @@
+{
+  "date": "2027-01-02",
+  "day": 3,
+  "country": {
+    "cca2": "LA",
+    "lede": "The only landlocked country in Southeast Asia, Laos is woven together by the mighty Mekong River, limestone mountains, golden Buddhist stupas, and extraordinary ethnic diversity.",
+    "facts": [
+      ["Capital", "Vientiane"],
+      ["Population", "7,873,046", "2025 · World Bank"],
+      ["Area", "236,800 km²", "CIA World Factbook"],
+      ["Languages", "Lao (official); Hmong, Khmu, and dozens of ethnic languages"],
+      ["Currency", "Lao kip (LAK)"],
+      ["Independence", "19 July 1949 / 22 October 1953", "from France"],
+      ["Geography", "Landlocked", "borders 5 nations"]
+    ],
+    "note": "Between 1964 and 1973, during the Vietnam War era, more than two million tons of ordnance were dropped on Laos—making it the most heavily bombed country per capita in history. Unexploded ordnance clearance remains a vital ongoing effort.",
+    "photo": {
+      "title": "Pha That Luang, Vientiane",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Pha_That_Luang,_July_2023.jpg",
+      "caption": "Pha That Luang, a gold-covered Buddhist stupa in Vientiane dating back in its current form to King Setthathirath in the 16th century, stands as the national symbol of Laos.",
+      "author": "Coalfruit1012",
+      "license": "CC0",
+      "alt": "Brilliant golden stupa rising above white monastery walls against a blue sky in Vientiane, Laos"
+    },
+    "glossary": [
+      ["Lan Xang", "Literally 'Kingdom of a Million Elephants,' the powerful Lao kingdom founded in 1353 by Fa Ngum."],
+      ["Plain of Jars", "A UNESCO World Heritage Site in Xiengkhouang holding thousands of megalithic stone jars carved roughly 2,000+ years ago."],
+      ["Stupa", "A dome- or spire-shaped Buddhist monument housing sacred relics or honoring the Buddha."],
+      ["UXO", "Unexploded ordnance—bombs or shells left behind from past conflicts that remain dangerous until safely cleared."]
+    ],
+    "sections": [
+      {
+        "h": "Land of Mountains and the Mekong",
+        "p": [
+          "Tucked between China, Vietnam, Cambodia, Thailand, and Myanmar, Laos is Southeast Asia's only landlocked nation. Rather than cutting it off, the Mekong River—flowing for more than 1,800 kilometers along or inside Lao borders—acts as the country's lifeline, irrigation artery, and trade highway. In the north and east, forested limestone karst mountains shelter misty river valleys and caves; in the far south, near the Cambodian border, the Mekong splinters into thousands of islets called Si Phan Don ('Four Thousand Islands')."
+        ]
+      },
+      {
+        "h": "From the Plain of Jars to Lan Xang",
+        "p": [
+          "Archaeology in Laos reaches deep into prehistory. On the plateaus of Xiengkhouang lie thousands of carved sandstone jars—some nearly three meters tall and weighing several tons—known as the Plain of Jars. Inscribed as a UNESCO World Heritage Site in 2019, these megaliths appear linked to Iron Age funerary rituals dating roughly from 500 BCE to 500 CE. Centuries later, in 1353, Prince Fa Ngum unified rival river states into the Kingdom of Lan Xang ('Million Elephants'), spreading Theravada Buddhism across the valleys and building a flourishing trade center at Luang Prabang, today celebrated for its saffron-robed morning alms processions and temple architecture."
+        ]
+      },
+      {
+        "h": "Colonial Rule, War, and Resilience",
+        "p": [
+          "In the late 19th century, Laos became part of French Indochina, winning full independence from France by 1953. Yet neutrality proved fragile during the Vietnam War. Secret U.S. bombing campaigns targeting the Ho Chi Minh Trail along eastern Laos left devastating scars, with roughly a third of cluster munitions failing to detonate on impact. In 1975, the Lao People's Democratic Republic was established. Today, Laos balances a predominantly agrarian economy—growing glutinous sticky rice, coffee on the Bolaven Plateau, and exporting hydropower—with growing regional rail links and careful cultural preservation across over 50 officially recognized ethnic groups, including Lao, Khmu, and Hmong."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Laos Population (2025)", "https://data.worldbank.org/country/LA"],
+      ["UNESCO: Megalithic Jar Sites in Xiengkhuang — Plain of Jars", "https://whc.unesco.org/en/list/1587/"],
+      ["Britannica: Laos", "https://www.britannica.com/place/Laos"]
+    ]
+  },
+  "main": {
+    "title": "Confucius: Virtue, Ritual, and a Good Society",
+    "lede": "Born in an age of broken treaties and warring lords, an unassuming teacher from the state of Lu asked a practical question that still shapes East Asia 2,500 years later: how do ordinary people become genuinely good?",
+    "note": "Confucius claimed he was 'a transmitter, not a creator,' insisting he was merely recovering the humane wisdom of China's early Zhou dynasty—yet in doing so he transformed ethics, education, and government across China, Korea, Japan, and Vietnam.",
+    "glossary": [
+      ["Ren (仁)", "Humaneness, benevolence, or empathetic kindness—the central virtue of Confucian ethics."],
+      ["Li (禮)", "Ritual propriety, etiquette, and everyday customs that turn goodwill into graceful shared habits."],
+      ["Xiao (孝)", "Filial piety—deep respect, care, and responsibility toward parents and elders, viewed as the training ground for civic trust."],
+      ["Junzi (君子)", "Literally 'noble person' or exemplary individual—redefined by Confucius from inherited aristocracy to earned moral character."],
+      ["Analects (Lunyu)", "The classic collection of brief conversations, aphorisms, and observations recorded by Confucius's disciples after his death."],
+      ["Silver Rule", "Confucius's negative formulation of empathy: 'Do not impose on others what you yourself do not desire.'"]
+    ],
+    "sections": [
+      {
+        "h": "A Teacher in a Fractured World",
+        "p": [
+          "Imagine living in China during the late Spring and Autumn period, around 551–479 BCE. On paper, the Zhou dynasty king still held the Mandate of Heaven. In reality, local dukes ignored him, ambitious ministers usurped their lords, and rival states waged constant, exhausting wars. Into that turbulence was born Kong Qiu—known to history as Kongzi ('Master Kong'), Latinized by Jesuit scholars in the 17th century as Confucius—in the modest state of Lu (modern Shandong province).",
+          "Confucius was not born rich; his father died when he was young, and he worked practical clerk jobs managing granaries and livestock before becoming a teacher and brief political adviser. Frustrated when rulers refused to govern ethically, he spent over a decade wandering from state to state with a loyal circle of students, searching in vain for a duke willing to put virtue before quick conquest. He died thinking his mission had failed. Instead, his students preserved his conversations in the Analects (Lunyu), which became one of the most influential books in human history."
+        ]
+      },
+      {
+        "h": "Ren and Li: The Heart and the Form",
+        "p": [
+          "Western introductions sometimes stereotype Confucius as a rigid rule-follower obsessed with hierarchy. Reading the Analects carefully tells a much warmer story. Two linked virtues anchor his teaching: ren (humaneness or benevolence) and li (ritual propriety). Ren is the inner capacity to care about other people—to feel their joy and suffering and act for their good. Li is the outer pattern of respectful customs: greeting a neighbor properly, honoring promises, showing up calmly to a funeral, listening without interrupting, and keeping civic agreements.",
+          "To Confucius, neither works alone. Ritual without ren becomes cold theater—empty bowing by someone who harbors contempt. Yet goodwill without li turns clumsy or fragile. Just as a musician practices scales daily so that feeling can flow freely through a song, ordinary people practice small daily courtesies so that empathy becomes second nature under pressure."
+        ]
+      },
+      {
+        "h": "The Exemplary Person and the Power of Learning",
+        "p": [
+          "Before Confucius, the Chinese term junzi meant someone born into a noble bloodline. Confucius staged a quiet revolution: he insisted that true nobility belongs to character, not birth. Anyone—rich or poor—could become a junzi through lifelong study, honest self-examination, and steady practice. Crucially, he pioneered private education for students of varied backgrounds, reportedly saying: 'In teaching, there should be no distinction of classes.'",
+          "When asked to boil down his lifelong guideline into a single phrase, Confucius offered the concept of shu (reciprocity), often called the Silver Rule: 'Do not impose on others what you yourself do not desire.' Notice how humble and demanding that standard is. Before criticizing a colleague, raising taxes, or speaking carelessly to a parent, stop and imagine receiving the same treatment."
+        ]
+      },
+      {
+        "h": "Leading by Moral Gravity, Not Fear",
+        "p": [
+          "Confucius argued that laws and harsh punishments alone cannot build a healthy society, because people simply scheme to avoid getting caught. Instead, he urged leaders to govern through moral example and trust—likening virtuous leadership to the North Star, which 'stays in its place while all the other stars pay homage around it.' When rulers are corrupt or break promises, cynicism spreads downward; when leaders cultivate honesty, restraint, and fairness, ordinary citizens develop shame for wrongdoing and pride in decency.",
+          "He also emphasized the Rectification of Names (zhengming): letting words match reality. A parent should act like a caring parent; a judge should act justly; a leader should actually serve the public. Whenever powerful people bend language to disguise self-interest, society loses its moral compass."
+        ]
+      },
+      {
+        "h": "Two Thousand Years of Influence and Critique",
+        "p": [
+          "Two centuries after Confucius's death, the Han dynasty adopted Confucian classics as the backbone of state ideology and—eventually across imperial China—the civil service examinations. For over a millennium, ambitious scholars across China, Korea, and Vietnam memorized the Analects to prove they understood humane governance. At the same time, later critics—from ancient Daoists and Legalists to 20th-century reformers—rightly challenged ways rigid interpretations of Confucian hierarchy could stifle women's autonomy, suppress dissent, or trap young people in unquestioning obedience. Engaging Confucius fairly means holding both truths together: his enduring insight that communities thrive on daily trust, education, and mutual care, alongside the modern insistence that respect must flow mutually across every gender and generation."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "ce",
+      "log": false,
+      "caption": "Fig. 2 — Confucius and his intellectual tradition across East Asian history.",
+      "items": [
+        ["Confucius born in the state of Lu", -551, "551 BCE"],
+        ["Confucius dies; disciples compile Analects", -479, "479 BCE"],
+        ["Mencius expands Confucianism on human goodness", -372, "c. 372–289 BCE"],
+        ["Han dynasty elevates Confucian classics", -136, "136 BCE"],
+        ["Neo-Confucian synthesis (Zhu Xi)", 1175, "12th century CE"]
+      ]
+    },
+    "sources": [
+      ["Stanford Encyclopedia of Philosophy: Confucius", "https://plato.stanford.edu/entries/confucius/"],
+      ["Britannica: Confucius", "https://www.britannica.com/biography/Confucius"],
+      ["The Analects (Project Gutenberg, trans. James Legge)", "https://www.gutenberg.org/ebooks/3330"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Western Han Tomb Fresco Depicting Confucius",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Confucius%2C_fresco_from_a_Western_Han_tomb_of_Dongping_County%2C_Shandong_province%2C_China_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China_(cropped).jpg",
+      "caption": "One of the earliest surviving portraits of Confucius, painted on the wall of a Western Han dynasty tomb in Dongping County, Shandong—Confucius's home province.",
+      "author": "Anonymous Western Han painter",
+      "license": "Public domain"
+    },
+    {
+      "title": "Luang Prabang from Phou Si, Laos",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Phou_si_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6777.jpg/960px-Phou_si_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6777.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Phou_si_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6777.jpg",
+      "caption": "View across Luang Prabang, the former royal capital of the Lan Xang kingdom nestled beside the Mekong River and misty mountains of northern Laos.",
+      "author": "松岡明芳 (Matsuoka Akihiko)",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "onthisday": {
+    "year": 1959,
+    "title": "Luna 1 becomes the first spacecraft to escape Earth's gravity",
+    "text": "On 2 January 1959, the Soviet Union launched Luna 1 (also called Mechta, meaning 'Dream') from Baikonur Cosmodrome. Equipped with magnetometers, Geiger counters, and micrometeorite detectors, the spherical probe missed its intended impact with the Moon by roughly 6,000 kilometers—yet became the very first human-made object to reach escape velocity, leave Earth's gravitational hold, and enter orbit around the Sun. On its way past the Moon, Luna 1 confirmed that the Moon has no substantial magnetic field and directly detected the solar wind streaming through interplanetary space.",
+    "sources": [
+      ["NASA: Luna 1 Mission Archive", "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1959-012A"],
+      ["Britannica: Luna Space Probe", "https://www.britannica.com/technology/Luna-space-probe"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "Who was Confucius? — Bryan W. Van Norden",
+      "creator": "TED-Ed",
+      "youtubeId": "wFt_VGG0kJU",
+      "url": "https://www.youtube.com/watch?v=wFt_VGG0kJU",
+      "watchFor": "Notice how Confucius drew moral wisdom from everyday family relationships and stressed lifelong self-improvement over inherited status."
+    },
+    {
+      "kind": "Video",
+      "title": "Famous Brain: Confucius",
+      "creator": "Red T Kids' Media",
+      "youtubeId": "HWb_gut0COo",
+      "url": "https://www.youtube.com/watch?v=HWb_gut0COo",
+      "watchFor": "Look for the connection between Confucius's 'Silver Rule' and practical daily behavior when rulers behave selfishly."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Core Virtue", "front": "Ren (仁)", "back": "Humaneness, empathy, and benevolence—the inner ethical compass of Confucianism."},
+    {"tag": "Core Virtue", "front": "Li (禮)", "back": "Ritual propriety and everyday respectful customs that give ren graceful, repeatable form."},
+    {"tag": "Ideal", "front": "Junzi (君子)", "back": "An exemplary, noble person—redefined by Confucius from aristocratic birth to cultivated moral character."},
+    {"tag": "Rule", "front": "Shu (Reciprocity / Silver Rule)", "back": "'Do not impose on others what you yourself do not desire.'"},
+    {"tag": "Text", "front": "The Analects (Lunyu)", "back": "Collection of Confucius's sayings and conversations compiled by his disciples after his death in 479 BCE."},
+    {"tag": "Idea", "front": "Rectification of Names", "back": "Ensuring titles and words match honest conduct (a ruler acting like a true steward, a parent like a caring parent)."},
+    {"tag": "Country Fact", "front": "Lan Xang", "back": "The historic Lao kingdom founded in 1353, meaning 'Kingdom of a Million Elephants.'"},
+    {"tag": "Country Fact", "front": "Plain of Jars", "back": "UNESCO site in Xiengkhouang, Laos, holding thousands of Iron Age carved sandstone jars."},
+    {"tag": "On This Day", "front": "2 January 1959", "back": "Soviet probe Luna 1 launched and became the first spacecraft to escape Earth's gravity and enter solar orbit."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these historical moments from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Confucius born in the state of Lu", "date": "551 BCE", "note": "During China's turbulent Spring and Autumn period."},
+      {"label": "Megalithic stone jars placed across Laos's Plain of Jars", "date": "≈500 BCE–500 CE", "note": "Iron Age funerary landscapes in Xiengkhouang."},
+      {"label": "Han dynasty adopts Confucian classics as state learning", "date": "136 BCE", "note": "Turned Confucius's teachings into a lasting educational pillar."},
+      {"label": "Fa Ngum founds the Kingdom of Lan Xang", "date": "1353 CE", "note": "Unified Lao river states and spread Theravada Buddhism."},
+      {"label": "Laos completes full independence from France", "date": "1953 CE", "note": "Following French Indochina rule."},
+      {"label": "Luna 1 becomes first spacecraft to escape Earth's gravity", "date": "2 January 1959", "note": "Detected the solar wind en route past the Moon."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "LA", "prompt": "Find today's country: Laos (Southeast Asia's only landlocked nation).", "note": "Wedged between Vietnam, Thailand, Cambodia, China, and Myanmar."},
+    {"code": "CN", "prompt": "Find China, where Confucius taught in the state of Lu (modern Shandong).", "note": "Lu stood in eastern China near the Yellow River valley."},
+    {"code": "VN", "prompt": "Find Vietnam, which shares Laos's long eastern mountain border and historic Confucian examination traditions.", "note": "Forms the eastern rim of the Indochinese Peninsula."},
+    {"code": "KZ", "prompt": "Find Kazakhstan, home to the Baikonur Cosmodrome where Luna 1 launched on 2 January 1959.", "note": "Soviet rockets launched from the steppe of southern Kazakhstan."}
+  ],
+  "quiz": [
+    {"q": "What is the relationship between 'ren' and 'li' in Confucius's teachings?", "options": ["They are opposites that cannot coexist", "Ren is inner humaneness/empathy; li is the outer pattern of respectful customs", "Ren means wealth; li means military force", "Both apply only to kings"], "answer": 1, "explanation": "Confucius taught that ritual without humaneness is hollow, while goodwill without graceful habits lacks stability."},
+    {"q": "How did Confucius redefine the word 'junzi' (noble person)?", "options": ["Someone with royal ancestry", "Someone who earned moral character through learning and conduct", "Someone who won battles", "Someone who owned ten horses"], "answer": 1, "explanation": "He shifted nobility away from bloodlines toward ethical integrity, self-examination, and lifelong study."},
+    {"q": "Which sentence expresses Confucius's 'Silver Rule' (shu)?", "options": ["Strike first before others strike you", "Do not impose on others what you yourself do not desire", "Avoid all society and live alone", "Obey every law without question"], "answer": 1, "explanation": "Shu asks us to test every action by imagining how it feels to be on the receiving end."},
+    {"q": "What is the Analects (Lunyu)?", "options": ["A poem by Confucius's mother", "A collection of Confucius's conversations recorded by his disciples", "A tax ledger from the Zhou dynasty", "A military manual"], "answer": 1, "explanation": "Confucius himself wrote little; his students compiled the Analects after his death in 479 BCE."},
+    {"q": "What did Confucius mean by 'Rectification of Names'?", "options": ["Changing citizens' surnames", "Ensuring words and titles match honest behavior in reality", "Translating books into Latin", "Listing kings alphabetically"], "answer": 1, "explanation": "When leaders, judges, or parents act contrary to what their roles require, social trust breaks down."},
+    {"q": "Why did Confucius criticize relying purely on harsh punishments to govern?", "options": ["Punishments cost too much ink", "People simply try to avoid getting caught instead of developing inner moral conscience", "Laws were banned in Lu", "He preferred anarchy"], "answer": 1, "explanation": "He argued moral example and trust inspire genuine integrity far deeper than fear alone."},
+    {"q": "What makes Laos unique geographically among Southeast Asian nations?", "options": ["It is the largest island chain", "It is the only landlocked country in Southeast Asia", "It sits entirely in the Southern Hemisphere", "It has no rivers"], "answer": 1, "explanation": "Laos shares borders with five neighbors and uses the Mekong River as its lifeline instead of a coastline."},
+    {"q": "What is the population of Laos according to 2025 World Bank data?", "options": ["About 787,000", "About 7.87 million", "About 28 million", "About 78 million"], "answer": 1, "explanation": "World Bank 2025 data reports 7,873,046 residents."},
+    {"q": "What are the thousands of giant carved sandstone vessels in Xiengkhouang, Laos, called?", "options": ["The Terracotta Pots", "The Plain of Jars", "Nan Madol", "The Valley of Bowls"], "answer": 1, "explanation": "Inscribed on the UNESCO World Heritage List in 2019, these Iron Age jars remain linked to ancient burial practices."},
+    {"q": "What milestone did the Soviet spacecraft Luna 1 achieve after launching on 2 January 1959?", "options": ["First crewed Moon landing", "First spacecraft to escape Earth's gravity and enter solar orbit", "First rover on Mars", "First space telescope"], "answer": 1, "explanation": "Missing a lunar impact by ~6,000 km, Luna 1 became the first human-made object to orbit the Sun and measured the solar wind."}
+  ],
+  "tryIt": {
+    "title": "Spot One 'Li' Habit & One 'Silver Rule' Pause",
+    "time": "10 minutes (plus observation during your day)",
+    "materials": "Notebook & pen",
+    "prompt": "Confucius viewed ethics as a daily craft, not an abstract theory. Test his distinction between ren and li on an ordinary day.",
+    "steps": [
+      "List three tiny everyday rituals (li) you already practice—such as saying 'excuse me,' putting away dishes, or holding a door.",
+      "Pick one ritual you sometimes do purely on autopilot, and notice how adding genuine attentiveness (ren) changes how it feels.",
+      "Write down one phrase you recently used carelessly and apply the 'Rectification of Names': does the word accurately match reality?"
+    ]
+  },
+  "reflect": "Do you agree with Confucius that a healthy society depends more on shared everyday habits and moral example than on laws and punishments? Where do we still need strong laws?"
+}

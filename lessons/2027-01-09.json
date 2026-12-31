@@ -1,0 +1,201 @@
+{
+  "date": "2027-01-09",
+  "day": 10,
+  "country": {
+    "cca2": "FR",
+    "lede": "From chalk-white Atlantic cliffs and Alpine glaciers to the Louvre, Enlightenment cafes, and global diplomacy, France has shaped modern art, science, cuisine, and political thought.",
+    "facts": [
+      ["Capital", "Paris"],
+      ["Population", "68,997,455", "2025 · World Bank"],
+      ["Area", "551,695 km²", "metropolitan France (643,801 w/ overseas)"],
+      ["Language", "French (official); regional: Breton, Occitan, Basque, Alsatian"],
+      ["Currency", "Euro (EUR)"],
+      ["Republic", "1789 Revolution / 1958 Fifth Republic", "semi-presidential"],
+      ["UNESCO Sites", "50+ inscribed sites", "among the highest globally"]
+    ],
+    "note": "France spans 12 time zones—more than any other country on Earth—because its sovereign overseas departments and territories stretch across the Caribbean, South America, Indian Ocean, and South Pacific.",
+    "photo": {
+      "title": "Mont-Saint-Michel, Normandy, France",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/960px-Mont-Saint-Michel_vu_du_ciel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Mont-Saint-Michel_vu_du_ciel.jpg",
+      "caption": "Aerial view of Mont-Saint-Michel rising out of Normandy's vast tidal bay. Some of Europe's highest tides sweep rapidly around the medieval abbey island.",
+      "author": "Amaustan",
+      "license": "CC BY-SA 4.0",
+      "alt": "Aerial view of medieval stone abbey crowning a rocky tidal island off northern France"
+    },
+    "glossary": [
+      ["Enlightenment", "An 18th-century intellectual movement championing reason, scientific inquiry, press freedom, and human rights—with French thinkers like Voltaire, Rousseau, and Diderot at its center."],
+      ["Declaration of the Rights of Man", "The 1789 French revolutionary charter declaring citizens born free and equal in rights."],
+      ["Laïcité", "France's constitutional principle of secularism keeping state institutions strictly neutral regarding religion."],
+      ["Francophonie", "The worldwide community of over 300 million French speakers across Europe, Africa, the Americas, and Oceania."]
+    ],
+    "sections": [
+      {
+        "h": "The Hexagon and Twelve Time Zones",
+        "p": [
+          "Metropolitan France is affectionately called l'Hexagone for its six-sided silhouette linking the English Channel, Atlantic Ocean, Pyrenees, Mediterranean Sea, Alps, and Rhine. Few European nations pack such dramatic variety: Normandy apple orchards, Loire châteaux, sun-baked lavender plateaus in Provence, the volcanic Massif Central, and Mont Blanc (4,805 m), Western Europe's highest peak. Beyond Europe, overseas regions such as Guadeloupe, Martinique, French Guiana (home to Europe's spaceport at Kourou), Réunion, and French Polynesia give France twelve time zones and a vast maritime footprint."
+        ]
+      },
+      {
+        "h": "From Lascaux to Revolution and the World Stage",
+        "p": [
+          "We already met France's deep prehistoric roots on Day 1 at Lascaux and Chauvet. Across medieval centuries, French builders pioneered soaring Gothic cathedrals like Chartres and Notre-Dame de Paris. In 1789, the French Revolution toppled absolute monarchy and issued the Declaration of the Rights of Man and of the Citizen—broadcasting ideals of liberty, equality, and fraternity worldwide, though quickly tangled in terror, war, and Napoleon's empire. Later, French colonialism imposed heavy extraction across West and North Africa and Southeast Asia, leaving complex legacies still debated today."
+        ]
+      },
+      {
+        "h": "Science, Ideas, and Everyday Life",
+        "p": [
+          "Today, France stands as one of the world's largest economies, relying heavily on low-carbon nuclear power, aerospace engineering (Airbus), high-speed TGV rail, pharmaceuticals, and global tourism. French thinkers—from René Descartes and Blaise Pascal to Marie Curie (double Nobel laureate), Simone de Beauvoir, and Albert Camus—shaped how modern people argue about knowledge, freedom, and meaning. Everyday culture prizes lingering meals, public libraries, regional cheeses and breads, cinema (invented by the Lumière brothers in Lyon), and the quiet art of flânerie—unhurried walking and noticing."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: France Population (2025)", "https://data.worldbank.org/country/FR"],
+      ["Britannica: France", "https://www.britannica.com/place/France"],
+      ["UNESCO: Mont-Saint-Michel and its Bay", "https://whc.unesco.org/en/list/80/"]
+    ]
+  },
+  "main": {
+    "title": "What Is Philosophy? Asking Questions That Never Expire",
+    "lede": "Science tells us how water boils and how galaxies expand. Philosophy steps one layer deeper and asks: how do we know anything is real, what counts as a fair society, and how should we spend a short human life?",
+    "note": "The Greek word 'philosophia' literally means 'love of wisdom' (philos = loving, sophia = wisdom)—not 'owning all the answers,' but refusing to stop asking honest questions.",
+    "glossary": [
+      ["Epistemology", "The branch of philosophy studying knowledge itself: what we can know, what justifies a belief, and why we get fooled."],
+      ["Metaphysics", "The study of fundamental reality: time, mind, free will, causality, and what exists."],
+      ["Ethics (Moral Philosophy)", "Investigating right and wrong, duty, virtue, justice, and how we ought to treat one another."],
+      ["Logic", "The systematic study of valid reasoning and spotting errors (fallacies) in arguments."],
+      ["Aesthetics", "The philosophy of beauty, art, taste, and why a painting or melody moves us."],
+      ["Thought experiment", "An imagined scenario used to test a moral or logical intuition when a real-world lab experiment is impossible."]
+    ],
+    "sections": [
+      {
+        "h": "The Subject That Refuses to Sit Still",
+        "p": [
+          "Every other academic discipline began as a child of philosophy. Aristotle wrote about biology, physics, drama, and politics inside the same philosophical library. Isaac Newton called his groundbreaking book on gravity 'Mathematical Principles of Natural Philosophy.' Whenever a big human puzzle develops reliable measuring tools and repeatable experiments, it graduates into a science—astronomy, physics, chemistry, psychology, economics. What remains inside philosophy's workshop are the stubborn foundational questions that no microscope or calculator can settle alone."
+        ]
+      },
+      {
+        "h": "Five Rooms Inside the House of Philosophy",
+        "p": [
+          "Think of philosophy as a spacious old library with five major reading rooms. Metaphysics asks what really exists—do numbers exist independently of our minds, is free will genuine, and are you the exact same person you were ten years ago? Epistemology asks how we know what we claim to know—how do we separate trustworthy evidence from wishful thinking or social media rumors? Ethics asks how to live and treat others fairly—should we judge actions by their consequences, our duties, or our character? Logic trains the toolkit of clear thinking itself—checking whether a conclusion genuinely follows from its premises. And Aesthetics explores beauty, meaning, and why a poem or sunset stops us in our tracks."
+        ]
+      },
+      {
+        "h": "Global Origins—Not Just Athens",
+        "p": [
+          "Old European textbooks falsely claimed philosophy began suddenly with Thales in Greek Ionia around 585 BCE (who famously argued that all matter ultimately derives from water, seeking natural rather than mythic explanations). In truth, humanity's 'Axial Age' (c. 800–200 BCE) sparked independent philosophical revolutions almost simultaneously across the globe. In India, authors of the Upanishads probed the nature of self, consciousness, and illusion while the Buddha analyzed suffering and impermanence. In China, Confucius examined ethics and governance while Laozi reflected on harmony with nature. In Greece, Socrates wandered Athenian marketplaces testing assumptions with relentless curiosity. Across centuries, African, Islamic, Jewish, Indigenous, and East Asian thinkers expanded that shared conversation—and we will meet voices from every tradition across this year."
+        ]
+      },
+      {
+        "h": "Why Learn Philosophy in a Noisy Digital Age?",
+        "p": [
+          "Skeptics love joking that philosophy bakes no bread. Yet you cannot step outside philosophy—you can only do it thoughtfully or carelessly. Every time someone insists 'that's unfair,' 'science proves it,' 'freedom matters most,' or 'AI is conscious,' they are standing squarely inside ethics, epistemology, or metaphysics. Practicing philosophy builds intellectual immunity: you learn to spot false dilemmas, separate a loud claim from a good reason, steelman views you disagree with, and sit calmly with uncertainty instead of grabbing the quickest angry headline. As Bertrand Russell put it, the value of philosophy lies partly in freeing us from 'the tyranny of custom' and keeping our sense of wonder alive."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "ce",
+      "log": false,
+      "caption": "Fig. 2 — Independent sparks of philosophical inquiry across the ancient world.",
+      "items": [
+        ["Early Upanishads composed in South Asia", -700, "≈800–500 BCE"],
+        ["Thales of Miletus seeks natural explanations", -585, "≈624–545 BCE"],
+        ["Confucius teaches ethics in Lu, China", -500, "551–479 BCE"],
+        ["Socrates questions assumptions in Athens", -420, "470–399 BCE"],
+        ["Descartes writes 'I think, therefore I am'", 1637, "1637 CE"]
+      ]
+    },
+    "sources": [
+      ["Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/"],
+      ["Internet Encyclopedia of Philosophy", "https://iep.utm.edu/"],
+      ["Project Gutenberg: The Problems of Philosophy (Bertrand Russell)", "https://www.gutenberg.org/ebooks/5827"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "The School of Athens — Raphael (1509–1511)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/960px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+      "caption": "Raphael's Renaissance fresco in the Vatican depicting Plato (pointing skyward toward ideal forms) walking beside Aristotle (gesturing earthward toward observation)—symbolizing two enduring paths of inquiry.",
+      "author": "Raphael",
+      "license": "Public domain"
+    },
+    {
+      "title": "Thales of Miletus (Roman Copy Bust)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Arte_romana%2C_testa_di_talete_di_mileto%2C_II_sec..JPG/960px-Arte_romana%2C_testa_di_talete_di_mileto%2C_II_sec..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Arte_romana,_testa_di_talete_di_mileto,_II_sec..JPG",
+      "caption": "Roman marble bust of Thales of Miletus (c. 624–545 BCE), celebrated for seeking natural, rational explanations for earthquakes and eclipses instead of attributing them solely to gods.",
+      "author": "Sailko",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "onthisday": {
+    "year": 1960,
+    "title": "Construction begins on Egypt's Aswan High Dam",
+    "text": "On 9 January 1960, Egypt launched construction of the monumental Aswan High Dam across the Nile River to control devastating annual floods, store irrigation water, and generate electricity for a growing nation. Because the vast new Lake Nasser reservoir threatened to drown priceless Nubian temples—including the colossal rock-cut sanctuaries of Abu Simbel—UNESCO coordinated an unprecedented global rescue mission, slicing entire temples into giant stone blocks and reassembling them on higher ground above the rising water.",
+    "sources": [
+      ["UNESCO: Nubian Monuments from Abu Simbel to Philae", "https://whc.unesco.org/en/list/88/"],
+      ["Britannica: Aswan High Dam", "https://www.britannica.com/topic/Aswan-High-Dam"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "What is Philosophy?: Crash Course Philosophy #1",
+      "creator": "CrashCourse",
+      "youtubeId": "1A_CAkYt3GY",
+      "url": "https://www.youtube.com/watch?v=1A_CAkYt3GY",
+      "watchFor": "Map Hank Green's three core branches (metaphysics, epistemology, value theory) onto one real disagreement you heard in the news this week."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Etymology", "front": "Philosophia", "back": "Ancient Greek for 'love of wisdom' (philos + sophia)—curious questioning rather than claiming to know everything."},
+    {"tag": "Branch", "front": "Epistemology", "back": "Study of knowledge itself: how do we know what is true, and what makes a belief justified?"},
+    {"tag": "Branch", "front": "Metaphysics", "back": "Study of fundamental reality—time, mind, free will, identity, and what exists."},
+    {"tag": "Branch", "front": "Ethics", "back": "Study of right and wrong, virtue, justice, and how we ought to treat one another."},
+    {"tag": "Branch", "front": "Logic", "back": "Study of valid reasoning, evidence, and spotting flawed arguments (fallacies)."},
+    {"tag": "Concept", "front": "Axial Age (c. 800–200 BCE)", "back": "Era of simultaneous philosophical flowering in India (Upanishads, Buddha), China (Confucius, Laozi), and Greece (Socrates)."},
+    {"tag": "Country Fact", "front": "France's 12 time zones", "back": "More than any other nation, due to sovereign overseas departments and territories across every major ocean."},
+    {"tag": "On This Day", "front": "9 January 1960", "back": "Aswan High Dam construction began on the Nile, prompting UNESCO's historic rescue and relocation of Abu Simbel."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these philosophical and historical milestones from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Early Upanishads explore self and reality in India", "date": "≈800–500 BCE", "note": "Part of the global Axial Age."},
+      {"label": "Thales of Miletus predicts an eclipse / seeks natural causes", "date": "≈585 BCE", "note": "Bridge between myth and early science."},
+      {"label": "Raphael paints 'The School of Athens' in the Vatican", "date": "1509–1511 CE", "note": "Plato and Aristotle in vibrant dialogue."},
+      {"label": "French Revolution issues Declaration of the Rights of Man", "date": "1789 CE", "note": "Pivotal Enlightenment political charter."},
+      {"label": "Construction begins on Egypt's Aswan High Dam", "date": "9 January 1960", "note": "Triggered UNESCO's Abu Simbel rescue."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "FR", "prompt": "Find today's country: France (Western Europe, between Spain, Italy, Germany, and Belgium).", "note": "Home to Mont-Saint-Michel, Lascaux, and Paris."},
+    {"code": "GR", "prompt": "Find Greece, home to Socrates, Plato, and Aristotle.", "note": "Southeastern Europe at the crossroads of the Aegean."},
+    {"code": "IN", "prompt": "Find India, where the Upanishads and Buddhist philosophy took shape during the Axial Age.", "note": "South Asian subcontinent."},
+    {"code": "EG", "prompt": "Find Egypt, where construction of the Aswan High Dam began on 9 January 1960.", "note": "Saved Abu Simbel through UNESCO teamwork."}
+  ],
+  "quiz": [
+    {"q": "What does the Greek word 'philosophia' literally translate to?", "options": ["Master of laws", "Love of wisdom", "Study of rocks", "Art of war"], "answer": 1, "explanation": "Philos (love) + sophia (wisdom) emphasizes active curiosity rather than owning all answers."},
+    {"q": "Which branch of philosophy asks 'How do we know what we think we know?'", "options": ["Aesthetics", "Epistemology", "Botany", "Rhetoric"], "answer": 1, "explanation": "Epistemology examines evidence, justification, truth, and why humans sometimes fall for bad reasoning."},
+    {"q": "Why does Raphael's 'School of Athens' show Plato pointing upward and Aristotle gesturing flat toward the ground?", "options": ["They lost a coin", "Plato emphasized timeless ideal forms; Aristotle emphasized observing the physical world", "It was a weather forecast", "To balance the ceiling arch"], "answer": 1, "explanation": "The gestures famously capture two complementary approaches to understanding reality."},
+    {"q": "What is the 'Axial Age' (c. 800–200 BCE)?", "options": ["An Ice Age", "A period when foundational philosophies flourished independently in India, China, Greece, and the Near East", "The invention of the wheel", "The rise of railroads"], "answer": 1, "explanation": "Philosophy did NOT start solely in Greece—it emerged worldwide."},
+    {"q": "Which branch of philosophy investigates valid arguments and logical fallacies?", "options": ["Logic", "Metaphysics", "Geology", "History"], "answer": 0, "explanation": "Logic builds clear standards for whether conclusions actually follow from premises."},
+    {"q": "What did Isaac Newton call physics in his 1687 masterwork?", "options": ["Natural Philosophy", "Digital Logic", "Social Ethics", "Pure Magic"], "answer": 0, "explanation": "Modern sciences branched out gradually from philosophy's foundational workshop."},
+    {"q": "Why does France span 12 time zones—more than any other nation?", "options": ["It covers all of Eurasia", "Its sovereign overseas departments and territories stretch around the globe", "It ignores daylight saving time", "It owns Antarctica"], "answer": 1, "explanation": "Places like French Guiana, Réunion, Guadeloupe, and French Polynesia spread across every ocean."},
+    {"q": "What is the population of France (World Bank, 2025)?", "options": ["28 million", "48 million", "68,997,455", "118 million"], "answer": 2, "explanation": "World Bank 2025 data reports 68,997,455."},
+    {"q": "What famous monuments did UNESCO save in an international rescue campaign after Aswan High Dam construction began on 9 January 1960?", "options": ["The Parthenon", "The Nubian temples including Abu Simbel", "The Great Wall", "Stonehenge"], "answer": 1, "explanation": "Engineers sliced the cliffside temples into giant blocks and reassembled them high above Lake Nasser."},
+    {"q": "Which 1789 French document declared citizens born free and equal in rights?", "options": ["Magna Carta", "Declaration of the Rights of Man and of the Citizen", "The Analects", "Treaty of Westphalia"], "answer": 1, "explanation": "A landmark Enlightenment charter shaping global human-rights thought."}
+  ],
+  "tryIt": {
+    "title": "Classify Three Everyday Questions",
+    "time": "10 minutes",
+    "materials": "Notebook & pen",
+    "prompt": "Practice sorting real life into philosophy's five rooms.",
+    "steps": [
+      "Think of three questions you've asked or heard debated recently (about fairness, trust, technology, art, or news).",
+      "Assign each to its room: Metaphysics, Epistemology, Ethics, Logic, or Aesthetics.",
+      "Pick one and write the strongest possible argument FOR the opposite side of your own gut opinion ('steelmanning')."
+    ]
+  },
+  "reflect": "Bertrand Russell wrote that philosophy helps free us from the unexamined 'tyranny of custom.' What is one everyday habit or assumption in our culture that you think deserves a closer philosophical question?"
+}

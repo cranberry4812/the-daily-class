@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">The Daily Class</string>
+    <string name="widget_desc">Shows today\'s Day N of 365, Country of the day, subject, and topic. Tap to open today\'s lesson.</string>
+</resources>

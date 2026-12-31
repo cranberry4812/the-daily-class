@@ -1,0 +1,209 @@
+{
+  "date": "2027-01-10",
+  "day": 11,
+  "country": {
+    "cca2": "AM",
+    "lede": "Cradled in the high volcanic plateaus of the South Caucasus, Armenia preserves one of the world's oldest alphabets, ancient cliffside monasteries, and deep highland resilience.",
+    "facts": [
+      ["Capital", "Yerevan", "the 'Pink City' (volcanic tuff)"],
+      ["Population", "3,086,600", "2025 · World Bank"],
+      ["Area", "29,743 km²", "CIA World Factbook"],
+      ["Language", "Armenian (unique 39-letter alphabet, c. 405 CE)"],
+      ["Currency", "Armenian dram (AMD)"],
+      ["Independence", "21 September 1991", "from Soviet Union"],
+      ["Historic first", "301 CE", "first state to adopt Christianity officially"]
+    ],
+    "note": "In 2008, archaeologists working inside Armenia's Areni-1 cave complex unearthed the world's oldest known leather shoe (~5,500 years old) alongside a remarkably preserved 6,100-year-old winemaking facility.",
+    "photo": {
+      "title": "Khor Virap Monastery and Mount Ararat",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Monasterio_Khor_Virap%2C_Armenia%2C_2016-10-01%2C_DD_25.jpg/960px-Monasterio_Khor_Virap%2C_Armenia%2C_2016-10-01%2C_DD_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Monasterio_Khor_Virap,_Armenia,_2016-10-01,_DD_25.jpg",
+      "caption": "Khor Virap monastery stands in Armenia's Ararat plain beneath the snow-capped volcanic peak of Mount Ararat (just across the closed border in modern Turkey).",
+      "author": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "alt": "Stone medieval Armenian monastery with conical domes before a towering snow-covered mountain"
+    },
+    "glossary": [
+      ["Tuff", "A porous pinkish volcanic rock used to build Yerevan's warm-toned architecture—earning it the nickname 'Pink City.'"],
+      ["Khachkar", "Intricately carved Armenian stone cross-stele recognized by UNESCO as a masterpiece of medieval craftsmanship."],
+      ["Armenian alphabet", "Unique script created around 405 CE by scholar Mesrop Mashtots to preserve Armenian literature and faith."],
+      ["Diaspora", "A large global community of people living outside their ancestral homeland; millions of Armenians live across the world."]
+    ],
+    "sections": [
+      {
+        "h": "Volcanic Highlands of the South Caucasus",
+        "p": [
+          "Tucked between Georgia, Azerbaijan, Iran, and Turkey, landlocked Armenia sits almost entirely above 1,000 meters in elevation. Ancient volcanic eruptions sculpted sweeping basalt gorges, fertile orchard valleys, and turquoise Lake Sevan—one of Eurasia's highest large freshwater lakes. Capital Yerevan, founded in 782 BCE as the Urartian fortress of Erebuni (making it older than Rome!), glows rose-orange at sunset thanks to local volcanic tuff stone."
+        ]
+      },
+      {
+        "h": "Ancient Firsts and Enduring Identity",
+        "p": [
+          "Few countries carry such layered antiquity. In 301 CE, Armenia became the first nation to adopt Christianity as its official state religion, building stone basilicas and mountain monasteries like Geghard, Tatev, and Haghpat. Around 405 CE, scholar Mesrop Mashtots devised the distinctive Armenian alphabet—helping preserve poetry, history, and sacred music even when empires conquered Armenian territory. Sadly, in 1915 during World War I, the Ottoman Empire perpetrated the Armenian Genocide, killing roughly 1.5 million Armenians and driving survivors into a worldwide diaspora stretching from Lebanon and France to Argentina and California."
+        ]
+      },
+      {
+        "h": "Independent Armenia Today",
+        "p": [
+          "After seventy years as a Soviet republic, Armenia regained independence on 21 September 1991. Modern Armenia faces difficult regional borders and security tensions, yet invests heavily in chess (a mandatory elementary school subject!), engineering, software innovation, and reviving its ancient winemaking heritage. Listening to the haunting wooden double-reed duduk—UNESCO-listed—gives an instant feel for Armenia's mountain soul."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Armenia Population (2025)", "https://data.worldbank.org/country/AM"],
+      ["Britannica: Armenia", "https://www.britannica.com/place/Armenia"],
+      ["UNESCO: Armenian Cross-Stones Art (Khachkars)", "https://ich.unesco.org/en/RL/armenian-cross-stones-art-symbolism-and-craftsmanship-of-khachkars-00434"]
+    ]
+  },
+  "main": {
+    "title": "Çatalhöyük and the First Towns",
+    "lede": "Nine thousand years ago on a central Turkish plain, thousands of people lived wall-to-wall in mud-brick houses with NO streets, NO front doors, NO palace—and buried their grandparents right beneath their sleeping platforms.",
+    "note": "Çatalhöyük (pronounced 'cha-tahl-hoo-yook') flourished for more than 1,100 years (c. 7400–6200 BCE) without a single clear sign of a king's palace, central temple, or sharp class divide—challenging easy assumptions about early cities.",
+    "glossary": [
+      ["Tell / höyük", "An artificial mound formed over centuries as mud-brick houses collapse and new houses are rebuilt right on top of older rubble."],
+      ["Egalitarian", "A society with relatively little inequality in wealth, power, or status across households—strongly suggested at Çatalhöyük."],
+      ["Obsidian", "Razor-sharp black volcanic glass traded from nearby Anatolian volcanoes for mirrors, blades, and prestige goods."],
+      ["Rooftop living", "Because houses shared outer walls with zero streets, residents entered every home through a roof hatch down a wooden ladder."]
+    ],
+    "sections": [
+      {
+        "h": "A Honeycomb Without Streets",
+        "p": [
+          "Close your eyes and picture a town. Instantly you imagine streets, sidewalks, front doors, maybe a town square or a mayor's hall. Now erase every single street. That is Çatalhöyük, a remarkable Neolithic mega-settlement on the flat Konya Plain of central Anatolia (modern Turkey), inhabited roughly between 7400 and 6200 BCE by an estimated 3,000 to 8,000 people.",
+          "Houses made of sun-dried mud brick and timber posts packed together like cells in a beehive. There were no alleys between them and no front doors at ground level. Instead, rooftops served as the town's public highway! Neighbors walked across roofs to visit, dry herbs, weave baskets, and gossip—then climbed down a wooden ladder through a smoke-vent hatch in the ceiling right beside the hearth oven."
+        ]
+      },
+      {
+        "h": "Living Right Above the Ancestors",
+        "p": [
+          "Inside, rooms stayed remarkably tidy, freshly plastered again and again in gleaming white clay—sometimes over 100 thin plaster coats! Yet beneath those spotless painted floors lay something astonishing to modern visitors: the dead. Families buried loved ones curled inside shallow pits directly beneath the raised plaster platforms where living relatives slept. Occasionally, skulls were carefully lifted out, plastered over with new features, and passed down as cherished heirlooms—binding household identity across generations right inside the living room."
+        ]
+      },
+      {
+        "h": "Wall Art, Obsidian Mirrors, and Rethinking the 'Mother Goddess'",
+        "p": [
+          "When archaeologist James Mellaart first excavated Çatalhöyük in the 1960s, he uncovered astonishing wall murals: geometric patterns, headless humans surrounded by vultures, wild bulls, hunting scenes, and one celebrated clay figurine of a seated, full-bodied woman flanked by leopards. Early books quickly labeled the town a matriarchal temple city devoted to a single Mother Goddess.",
+          "Later decades of careful, slow excavation led by Stanford archaeologist Ian Hodder painted a far richer, subtler portrait. Every house looks remarkably similar in size and hearth design—there is NO monumental palace, NO royal treasury, and NO giant central shrine! Bones and tooth analyses show men and women ate nearly identical diets and performed comparable everyday work. Rather than a top-down kingdom ruled by priests or kings, Çatalhöyük looks like a fiercely horizontal neighborhood community held together by shared rituals, household autonomy, and trade in gleaming black obsidian mirrors."
+        ]
+      },
+      {
+        "h": "Why Did It Eventually Disperse?",
+        "p": [
+          "Living cheek-by-jowl with thousands of neighbors brought real stress: smoke trapped inside low mud rooms (leaving heavy soot inside ancient ribs!), overcrowding, waste disposal challenges, and walking longer miles to reach wheat fields and pastures as population grew. Around 6200–6000 BCE—coinciding partly with a cooler, drier climate pulse—residents gradually moved outward into smaller, more dispersed farming villages. Yet Çatalhöyük remains a priceless reminder: human ingenuity explored wildly creative ways of living together long before palaces, taxes, or city walls appeared."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "ce",
+      "log": false,
+      "caption": "Fig. 2 — Çatalhöyük in context across Neolithic and modern history.",
+      "items": [
+        ["Çatalhöyük first settled on Konya Plain", -7400, "≈7400 BCE"],
+        ["Peak population (~3,000–8,000 residents)", -6500, "≈6800–6300 BCE"],
+        ["Gradual shift to smaller dispersed villages", -6000, "≈6000 BCE"],
+        ["London's Metropolitan Railway opens", 1863, "10 Jan 1863 CE"],
+        ["UNESCO names Çatalhöyük a World Heritage Site", 2012, "2012 CE"]
+      ]
+    },
+    "sources": [
+      ["UNESCO: Neolithic Site of Çatalhöyük", "https://whc.unesco.org/en/list/1405/"],
+      ["Britannica: Çatalhöyük", "https://www.britannica.com/place/Catalhuyuk"],
+      ["Stanford / Çatalhöyük Research Project", "https://www.catalhoyuk.com/"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Excavated Houses at Çatalhöyük, Turkey",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_08.jpg/960px-%C3%87atalh%C3%B6y%C3%BCk%2C_7400_BC%2C_Konya%2C_Turkey_-_UNESCO_World_Heritage_Site%2C_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk,_7400_BC,_Konya,_Turkey_-_UNESCO_World_Heritage_Site,_08.jpg",
+      "caption": "Closely packed mud-brick foundations at Çatalhöyük—no streets or alleys separated neighboring households.",
+      "author": "Murat Özsoy 1958",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "Seated Woman of Çatalhöyük (Clay Figurine)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/%C3%87atalh%C3%B6y%C3%BCk_oturan_ilah%C9%99_fiqurunun_%C3%B6nd%C9%99n_g%C3%B6r%C3%BCn%C3%BC%C5%9F%C3%BC.jpg/960px-%C3%87atalh%C3%B6y%C3%BCk_oturan_ilah%C9%99_fiqurunun_%C3%B6nd%C9%99n_g%C3%B6r%C3%BCn%C3%BC%C5%9F%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:%C3%87atalh%C3%B6y%C3%BCk_oturan_ilah%C9%99_fiqurunun_%C3%B6nd%C9%99n_g%C3%B6r%C3%BCn%C3%BC%C5%9F%C3%BC.jpg",
+      "caption": "Famous baked-clay figurine flanked by felines (Museum of Anatolian Civilizations, Ankara). Once quickly dubbed a 'Mother Goddess,' modern scholars interpret it more cautiously as honoring elderhood or fertility.",
+      "author": "Sefer azeri",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "onthisday": {
+    "year": 1863,
+    "title": "London opens the world's first underground railway",
+    "text": "On 10 January 1863, the Metropolitan Railway opened between Paddington (Bishop's Road) and Farringdon Street in London—launching the world's first urban underground subway system. Built using 'cut-and-cover' trenches dug down beneath city streets and then brick-arched and repaved overhead, the early trains ran on steam locomotives burning coal and coke. Despite thick sulfurous smoke drifting into carriages, Londoners embraced the 6-kilometer line instantly: roughly 9.5 million passengers rode it in its very first year, inventing modern rapid transit.",
+    "sources": [
+      ["Britannica: How the Metropolitan Railway became the first subway", "https://www.britannica.com/topic/How-did-the-Metropolitan-Railway-in-London-become-the-first-subway-system"],
+      ["London Transport Museum: The world's first underground railway", "https://www.ltmuseum.co.uk/collections/stories/transport/worlds-first-underground-railway"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "Çatalhöyük: a 9,000 year old town — Ian Hodder (Stanford University)",
+      "creator": "Università di Catania / Ian Hodder",
+      "youtubeId": "vmFKBf5OVoI",
+      "url": "https://www.youtube.com/watch?v=vmFKBf5OVoI",
+      "watchFor": "Listen directly to the project's lead archaeologist explain how houses doubled as shrines, cemeteries, and workshops—with no palaces in sight."
+    },
+    {
+      "kind": "Video",
+      "title": "Ian Hodder lecture: The Curious Case of Çatalhöyük",
+      "creator": "Anglo-Turkish Society",
+      "youtubeId": "p6Kj7U5n0sE",
+      "url": "https://www.youtube.com/watch?v=p6Kj7U5n0sE",
+      "watchFor": "Notice why modern excavations revised older claims about a single 'Mother Goddess' religion."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Architecture", "front": "How did residents enter houses at Çatalhöyük?", "back": "Through roof hatches and wooden ladders—because zero streets or ground-level front doors existed."},
+    {"tag": "Custom", "front": "Burials at Çatalhöyük", "back": "Deceased family members were buried beneath the raised plaster sleeping platforms inside their own houses."},
+    {"tag": "Social Structure", "front": "Why Çatalhöyük surprises historians", "back": "For 1,100+ years, it held thousands of residents with NO palace, NO giant central temple, and remarkably equal households."},
+    {"tag": "Trade Good", "front": "Obsidian", "back": "Gleaming black volcanic glass used for razor-sharp tools and polished mirrors, traded across Anatolia."},
+    {"tag": "Country Fact", "front": "Armenia's 301 CE milestone", "back": "First state in history to adopt Christianity as its official religion."},
+    {"tag": "Country Fact", "front": "Khachkar", "back": "Intricately carved Armenian stone cross-stele, recognized by UNESCO."},
+    {"tag": "Country Fact", "front": "Areni-1 cave discovery (Armenia)", "back": "Preserved the world's oldest known leather shoe (~5,500 yrs old) and a 6,100-year-old winemaking facility."},
+    {"tag": "On This Day", "front": "10 January 1863", "back": "London's Metropolitan Railway opened—the world's first underground railway, carrying 9.5 million riders in year one."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these urban milestones from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Çatalhöyük founded with rooftop-access mud houses", "date": "≈7400 BCE", "note": "Flourished for over a millennium without streets."},
+      {"label": "Areni-1 leather shoe left inside Armenian cave", "date": "≈3500 BCE", "note": "World's oldest known leather shoe."},
+      {"label": "Fortress of Erebuni (modern Yerevan) founded", "date": "782 BCE", "note": "Older than the traditional founding of Rome."},
+      {"label": "Armenia adopts Christianity officially", "date": "301 CE", "note": "First state to do so."},
+      {"label": "London opens Metropolitan Railway (first subway)", "date": "10 January 1863", "note": "Steam trains ran through cut-and-cover tunnels."},
+      {"label": "Çatalhöyük inscribed as UNESCO World Heritage Site", "date": "2012 CE", "note": "Konya Plain, Turkey."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "AM", "prompt": "Find today's country: Armenia (South Caucasus, landlocked between Georgia, Azerbaijan, Iran, and Turkey).", "note": "Capital Yerevan lies near the shadow of Mount Ararat."},
+    {"code": "TR", "prompt": "Find Turkey, home to Çatalhöyük on the central Konya Plain.", "note": "Excavated since the 1960s."},
+    {"code": "GB", "prompt": "Find the United Kingdom, where the world's first underground railway opened in London on 10 January 1863.", "note": "Ran between Paddington and Farringdon."}
+  ],
+  "quiz": [
+    {"q": "How did residents of Çatalhöyük move between homes?", "options": ["Wide paved boulevards", "Across flat connected rooftops and down wooden ladders through ceiling hatches", "Underground subway tunnels", "By riverboat canals"], "answer": 1, "explanation": "Because houses shared walls with zero streets, rooftops formed the town's public walkway."},
+    {"q": "Where did families in Çatalhöyük bury their dead?", "options": ["In a distant desert pyramid", "Beneath the raised plaster sleeping platforms inside their own houses", "Inside obsidian volcanoes", "At sea"], "answer": 1, "explanation": "Ancestors remained literally part of daily household memory beneath freshly whitewashed floors."},
+    {"q": "What major feature is surprisingly ABSENT at Çatalhöyük?", "options": ["Clay pottery", "Palaces, royal tombs, or huge centralized temples", "Ovens and hearths", "Wall murals"], "answer": 1, "explanation": "Houses look remarkably uniform in scale and diet, suggesting an unusually egalitarian early town."},
+    {"q": "Which razor-sharp volcanic material did Çatalhöyük residents polish into mirrors and trade widely?", "options": ["Obsidian", "Steel", "Marble", "Flint glass"], "answer": 0, "explanation": "Nearby Anatolian volcanoes supplied prized black obsidian."},
+    {"q": "Why did Çatalhöyük's population gradually disperse around 6200–6000 BCE?", "options": ["A nuclear blast", "Crowding, soot, longer walks to fields, and a drier climate pulse encouraged smaller villages", "A massive flood destroyed everything instantly", "Conquest by Rome"], "answer": 1, "explanation": "Living so densely had real costs; smaller dispersed farming communities became more practical."},
+    {"q": "Why is Yerevan, Armenia's capital, nicknamed the 'Pink City'?", "options": ["All roofs are painted pink", "Its historic buildings are crafted from warm rose-toned volcanic tuff stone", "Pink cherry blossoms year-round", "Pink neon signs"], "answer": 1, "explanation": "Local volcanic tuff glows warm pink and rose in sunlight."},
+    {"q": "What historic distinction did Armenia achieve in 301 CE?", "options": ["First printed newspaper", "First country to adopt Christianity as its official state religion", "First democracy", "First university"], "answer": 1, "explanation": "King Tiridates III declared Christianity the official religion in 301 CE."},
+    {"q": "What is the population of Armenia (World Bank, 2025)?", "options": ["308,000", "3,086,600", "13 million", "30 million"], "answer": 1, "explanation": "World Bank 2025 data lists 3,086,600 residents."},
+    {"q": "What happened in London on 10 January 1863?", "options": ["Big Ben collapsed", "The Metropolitan Railway opened—the world's first underground railway", "The first airplane flew", "The Thames dried up"], "answer": 1, "explanation": "Running 6 km via steam locomotives, it carried 9.5 million passengers in year one."},
+    {"q": "Which building technique dug shallow trenches beneath London streets, vaulted them in brick, and restored the roadway above?", "options": ["Deep boring machine", "Cut-and-cover", "Suspension cables", "Floating caissons"], "answer": 1, "explanation": "Early underground transit relied on cut-and-cover trenches before deep tube shields emerged."}
+  ],
+  "tryIt": {
+    "title": "Sketch a Streetless Town",
+    "time": "10 minutes",
+    "materials": "Paper & pen",
+    "prompt": "Imagine redesigning one block of your neighborhood using Çatalhöyük's rules: shared walls, rooftop gardens, and ladder hatches.",
+    "steps": [
+      "Draw 6 neighboring rectangles packed flush together—zero streets between them.",
+      "Mark shared rooftop walkways, skylights/hatches, solar panels, and small communal gardens on top.",
+      "List two unexpected benefits (e.g., quietness, shade, closeness) and two real drawbacks (e.g., privacy, moving furniture, ventilation) compared to modern streets."
+    ]
+  },
+  "reflect": "For over a thousand years, thousands of people lived side by side at Çatalhöyük without palaces or kings. What keeps modern neighborhoods fair and peaceful when they grow too large for everyone to know each other's names?"
+}

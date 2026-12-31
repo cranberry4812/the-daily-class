@@ -1,0 +1,218 @@
+{
+  "date": "2027-01-07",
+  "day": 8,
+  "country": {
+    "cca2": "HN",
+    "lede": "Home to the sculptural Maya city of Copán, misty cloud forests, and the world's second-largest barrier reef system, Honduras connects Caribbean reefs to highland coffee valleys.",
+    "facts": [
+      ["Capital", "Tegucigalpa"],
+      ["Population", "11,005,850", "2025 · World Bank"],
+      ["Area", "112,492 km²", "CIA World Factbook"],
+      ["Languages", "Spanish (official); Garifuna, Lenca, Miskito, English (Bay Islands)"],
+      ["Currency", "Honduran lempira (HNL)"],
+      ["Independence", "15 September 1821", "from Spain"],
+      ["Heritage", "Copán & Río Plátano", "2 UNESCO World Heritage Sites"]
+    ],
+    "note": "Honduras's Bay Islands (Roatán, Utila, Guanaja) sit along the Mesoamerican Barrier Reef—the largest coral reef system in the Western Hemisphere—making them a sanctuary for whale sharks and sea turtles.",
+    "photo": {
+      "title": "Copán Maya Sculpture, Honduras",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Copan_sculpture.jpg/960px-Copan_sculpture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Copan_sculpture.jpg",
+      "caption": "Intricately carved volcanic-tuff relief at the Maya archaeological site of Copán in western Honduras—celebrated for its high-relief portrait stelae and the longest known Maya hieroglyphic text.",
+      "author": "Adalberto Hernandez Vega",
+      "license": "CC BY 2.0",
+      "alt": "Detailed ancient Maya carved stone sculpture at Copán in Honduras"
+    },
+    "glossary": [
+      ["Hieroglyphic Stairway", "A monumental 63-step staircase at Copán carved with over 1,250 Maya glyphs—the longest known Maya inscription."],
+      ["Garifuna", "An Afro-Indigenous Caribbean people descended from West/Central African and Carib/Arawak ancestors living along Honduras's northern coast."],
+      ["Lenca", "The largest Indigenous group in Honduras, preserving distinct highland farming, pottery, and civic traditions."],
+      ["Mesoamerican Barrier Reef", "A ~1,000-km coral reef stretching from Mexico's Yucatán through Belize and Guatemala down to Honduras's Bay Islands."]
+    ],
+    "sections": [
+      {
+        "h": "Between Two Coasts and Mountain Pines",
+        "p": [
+          "Honduras lies near the center of the Central American isthmus, bordering Guatemala, El Salvador, and Nicaragua. Most of its interior is deeply mountainous—pine-clad ridges dropping into fertile valleys where cities like Tegucigalpa and industrial hub San Pedro Sula sit. To the north runs a long Caribbean coastline bordered by tropical beaches, wetlands, and the Bay Islands along the Mesoamerican Barrier Reef; in the east, the vast Río Plátano Biosphere Reserve shelters jaguars, scarlet macaws (the national bird), and Indigenous communities inside Central America's largest intact tropical rainforest."
+        ]
+      },
+      {
+        "h": "Copán: Athens of the Maya World",
+        "p": [
+          "Long before European arrival, western Honduras cradled Copán—one of the crowning artistic achievements of Classic Maya civilization (flourishing roughly 400–800 CE). Unlike flatter cities elsewhere, Copán's sculptors carved greenish volcanic tuff almost completely in the round, creating deeply shadowed portraits of rulers alongside the extraordinary Hieroglyphic Stairway: over 1,250 stone glyphs recording four centuries of dynastic history. Spanish ships reached the coast in 1502 (naming the deep waters 'Honduras,' meaning 'depths'), and colonial silver mining briefly shaped the highlands before independence from Spain on 15 September 1821."
+        ]
+      },
+      {
+        "h": "Modern Honduras and Living Cultures",
+        "p": [
+          "During the early 20th century, massive banana plantations operated by foreign companies deeply influenced Honduras's politics and infrastructure—giving rise to the term 'banana republic.' Over recent decades, Honduras has worked to strengthen democratic institutions, tackle inequality and climate-driven hurricanes, and support its rich multicultural heritage: vibrant Garifuna punta drumming and cassava-bread traditions along the Caribbean coast, Lenca black-and-terracotta pottery in the highlands, and specialty mountain coffee exported worldwide."
+        ]
+      }
+    ],
+    "sources": [
+      ["World Bank Open Data: Honduras Population (2025)", "https://data.worldbank.org/country/HN"],
+      ["UNESCO: Maya Site of Copán", "https://whc.unesco.org/en/list/129/"],
+      ["Britannica: Honduras", "https://www.britannica.com/place/Honduras"]
+    ]
+  },
+  "main": {
+    "title": "Ancient Egyptian Art: Built for Eternity",
+    "lede": "Egyptian art did not look 'stiff' because artists lacked skill. Every sideways shoulder, unchanging royal face, and gold mask was precision-engineered to last forever—and keep the cosmos in balance.",
+    "note": "In ancient Egyptian, there was no separate word for 'art' as pure decoration. A carved statue or tomb painting was a functional machine: a vessel for the deceased's spirit (ka) to live inside, breathe, eat, and endure eternally.",
+    "glossary": [
+      ["Canon of proportions", "A strict mathematical grid dividing the standing human body into standardized units (typically 18 squares from hairline to soles) so figures stayed timeless and harmonious."],
+      ["Composite view", "Showing each body part from its clearest angle at once—profile head and feet, frontal eye and shoulders—to depict the whole person unmistakably."],
+      ["Hierarchical scale", "Making the most important figure (pharaoh or god) dramatically larger than ordinary attendants or enemies."],
+      ["Ma'at", "The foundational Egyptian principle of cosmic truth, order, justice, and harmony upheld by kings and expressed in art."],
+      ["Amarna period", "A brief, revolutionary era under Pharaoh Akhenaten and Queen Nefertiti (c. 1353–1336 BCE) that broke strict conventions in favor of curving, intimate family scenes."],
+      ["Ka", "A person's vital life-force spirit, which needed a durable statue or painted body in the tomb to inhabit after death."]
+    ],
+    "sections": [
+      {
+        "h": "Art That Was Never Meant to Be Admired by Tourists",
+        "p": [
+          "Walk into a museum's Egyptian wing today and bright spotlights illuminate serene limestone kings and glittering coffins. Pause and remember an astonishing fact: most of those masterpieces were meant to stay sealed in total darkness forever. Ancient Egyptian tombs were not quiet memorials; they were resurrection engines. Because a person's vital spirit (ka) needed a recognizable physical home after death, sculptors crafted statues out of extraordinarily hard stone—granite, diorite, greywacke—so they would survive untouched for millennia. If a painting was locked underground behind brick walls, it still worked for eternity."
+        ]
+      },
+      {
+        "h": "The Secret Grammar: Composite View and the Grid",
+        "p": [
+          "Why does an Egyptian wall painting show a face in profile, yet an eye staring straight at you, shoulders facing forward, and both feet pointing sideways? Modern eyes sometimes mistake that for clumsiness. In truth, it is brilliant conceptual clarity called composite view (or twisted aspective). Rather than capturing one fleeting camera angle that hides half a body behind a shoulder, Egyptian artists snapped a grid over the plaster wall and drew every vital part of a human being from its single most unmistakable angle. That exact grid—the canon of proportions—meant a workshop could carve identical monumental harmony across thousands of miles and nearly three thousand years, upholding ma'at (cosmic order and stability).",
+          "Add hierarchical scale—drawing the pharaoh towering over smaller courtiers, servants, and offerings—and a viewer could read rank, duty, and harmony at a single glance. Even the pigments carried meaning: dark blue-black symbolized the fertile Nile silt and rebirth; gold stood for the imperishable flesh of the gods; green evoked new crops and Osiris; and fiery red warned of desert chaos."
+        ]
+      },
+      {
+        "h": "From the Narmer Palette to the Old Kingdom",
+        "p": [
+          "Right at the dawn of unified Egypt (c. 3100–3000 BCE), the carved siltstone Narmer Palette already establishes the entire visual playbook: King Narmer wears the crowns of Upper and Lower Egypt, towers in hierarchical scale above defeated foes, and stands framed by protective divine emblems. During the Old Kingdom (c. 2686–2181 BCE), builders raised the monumental stone pyramids at Giza alongside serene, timeless seated statues like Pharaoh Khafre carved from gleaming dark anorthosite gneiss—a falcon god Horus wrapping protective wings gently behind the king's neck. Notice how little negative space breaks the stone block: arms hug the torso, ensuring a thumb or elbow won't snap off in ten thousand years."
+        ]
+      },
+      {
+        "h": "Hatshepsut and the Amarna Revolution",
+        "p": [
+          "Egyptian stability was never mindless stagnation. In the New Kingdom (c. 1550–1069 BCE), the female pharaoh Hatshepsut commissioned a soaring terraced mortuary temple tucked straight into the limestone cliffs of Deir el-Bahri—harmonizing clean horizontal colonnades with raw desert rock. Even bolder was Pharaoh Akhenaten (c. 1353–1336 BCE), who briefly shifted state worship toward a single sun disc (the Aten) and moved his capital to Amarna. Almost overnight, royal art exploded out of stiff perfection: elongated faces, relaxed curving bellies, and tender scenes of Akhenaten and Queen Nefertiti cuddling their daughters beneath sunlit rays. The painted limestone Bust of Nefertiti—sculpted by master artist Thutmose with inlaid crystal eyes—remains one of antiquity's most magnetic portraits. After Akhenaten's death, priests restored traditional order and traditional forms, culminating in the astonishing gold funerary mask of his young son, Tutankhamun (discovered by Howard Carter in 1922), weighing roughly 10 kilograms of hammered gold inlaid with lapis lazuli, carnelian, and turquoise glass."
+        ]
+      },
+      {
+        "h": "Three Thousand Years of Visual Discipline",
+        "p": [
+          "Step back and measure that achievement. Between the Narmer Palette and the late Ptolemaic temples lies more time than separates us from Homer—yet an observer can recognize Egyptian visual language in half a second. Far from being rigid for lack of imagination, Egypt's artists invented one of humanity's most resilient symbolic systems: a visual language engineered to outlast empires, comfort the grieving, and steady a chaotic world."
+        ]
+      }
+    ],
+    "timeline": {
+      "mode": "ce",
+      "log": false,
+      "caption": "Fig. 2 — Major milestones across 3,000 years of ancient Egyptian art.",
+      "items": [
+        ["Narmer Palette carved (unification)", -3050, "≈3100–3000 BCE"],
+        ["Great Pyramids & Khafre statue, Giza", -2550, "≈2580–2520 BCE"],
+        ["Hatshepsut's temple at Deir el-Bahri", -1470, "≈1479–1458 BCE"],
+        ["Amarna revolution & Nefertiti Bust", -1345, "≈1353–1336 BCE"],
+        ["Tutankhamun's gold funerary mask", -1323, "≈1323 BCE"]
+      ]
+    },
+    "sources": [
+      ["The Metropolitan Museum of Art: Egyptian Art Essays", "https://www.metmuseum.org/essays/egyptian-art"],
+      ["Smarthistory: Ancient Egypt", "https://smarthistory.org/ancient-egypt-an-introduction/"],
+      ["Britannica: Egyptian Art and Architecture", "https://www.britannica.com/art/Egyptian-art"]
+    ]
+  },
+  "gallery": [
+    {
+      "title": "Funerary Mask of Tutankhamun",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg/960px-CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg",
+      "caption": "Gold, lapis lazuli, quartz, obsidian, and colored glass funerary mask of the 18th-dynasty pharaoh Tutankhamun (c. 1323 BCE), crafted to transform the young king into an imperishable divine image.",
+      "author": "Roland Unger",
+      "license": "Public domain"
+    },
+    {
+      "title": "Bust of Queen Nefertiti (c. 1345 BCE)",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Nofretete_Neues_Museum.jpg/960px-Nofretete_Neues_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Nofretete_Neues_Museum.jpg",
+      "caption": "Painted stucco-coated limestone bust attributed to the royal sculptor Thutmose from the Amarna workshop, displaying extraordinary naturalism and balanced elegance (Neues Museum, Berlin).",
+      "author": "Philip Pikart",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "onthisday": {
+    "year": 1610,
+    "title": "Galileo observes the moons of Jupiter",
+    "text": "On the night of 7 January 1610, looking through his improved homemade refracting telescope from Padua, Galileo Galilei sketched three tiny bright points aligned right beside Jupiter. Over the next several nights—and spotting a fourth light soon after—he realized those 'stars' were moving WITH Jupiter, orbiting the giant planet rather than Earth. Today known as the Galilean moons (Io, Europa, Ganymede, and Callisto), they were the first natural satellites ever seen circling another world, shattering the ancient belief that every celestial object had to orbit Earth.",
+    "sources": [
+      ["NASA Science: Galilean Moons of Jupiter", "https://science.nasa.gov/jupiter/jupiter-moons/"],
+      ["Griffith Observatory: Galileo's Telescope", "https://griffithobservatory.lacity.gov/exhibits/wilder-hall-of-the-eye/extending-the-eye/"]
+    ]
+  },
+  "media": [
+    {
+      "kind": "Video",
+      "title": "Mortuary Temple of Hatshepsut and Large Kneeling Statue, New Kingdom, Egypt",
+      "creator": "Smarthistory",
+      "youtubeId": "pZOUV_rTyj0",
+      "url": "https://www.youtube.com/watch?v=pZOUV_rTyj0",
+      "watchFor": "Listen to how the kneeling granite statue expresses timeless divine authority rather than a passing human moment."
+    },
+    {
+      "kind": "Video",
+      "title": "HISTORY OF ARCHITECTURE IN SKETCHES — Ancient Egypt",
+      "creator": "Grim Dream",
+      "youtubeId": "scpWMRpRwIo",
+      "url": "https://www.youtube.com/watch?v=scpWMRpRwIo",
+      "watchFor": "Trace how monumental Egyptian architecture evolves from mastabas and step pyramids to soaring temple pylons."
+    }
+  ],
+  "flashcards": [
+    {"tag": "Convention", "front": "Composite view", "back": "Drawing each part of the body from its clearest angle at once (profile head/legs, frontal eye/shoulders)."},
+    {"tag": "Principle", "front": "Ma'at", "back": "Cosmic order, truth, justice, and harmony—the ideal ancient Egyptian art was designed to protect."},
+    {"tag": "Tool", "front": "Canon of proportions", "back": "Standardized wall grid keeping Egyptian human figures balanced and recognizable across nearly 3,000 years."},
+    {"tag": "Concept", "front": "Ka", "back": "A person's vital life-force spirit; durable stone statues served as its eternal resting vessel inside tombs."},
+    {"tag": "Period", "front": "Amarna period", "back": "Brief era under Akhenaten and Nefertiti (c. 1353–1336 BCE) featuring relaxed, intimate, naturalistic royal portraits."},
+    {"tag": "Masterpiece", "front": "Narmer Palette", "back": "Carved siltstone ceremonial palette (c. 3100–3000 BCE) establishing Egypt's iconic visual grammar of royal unification."},
+    {"tag": "Country Fact", "front": "Copán (Honduras)", "back": "UNESCO Maya city famed for deep volcanic-tuff portraits and the 1,250+ glyph Hieroglyphic Stairway."},
+    {"tag": "Country Fact", "front": "Garifuna people", "back": "Afro-Indigenous Caribbean community living along Honduras's north coast, celebrated for punta music and cassava traditions."},
+    {"tag": "On This Day", "front": "7 January 1610", "back": "Galileo first observed Jupiter's moons (Io, Europa, Ganymede, Callisto), proving not everything orbits Earth."}
+  ],
+  "timelineQuiz": {
+    "prompt": "Order these artworks and discoveries from earliest (top) to latest (bottom):",
+    "events": [
+      {"label": "Narmer Palette carved at Egypt's unification", "date": "≈3100–3000 BCE", "note": "Uses composite view and hierarchical scale."},
+      {"label": "Great Pyramids and statue of Khafre built at Giza", "date": "≈2580–2520 BCE", "note": "Old Kingdom enduring stone geometry."},
+      {"label": "Sculptor Thutmose models the Bust of Nefertiti", "date": "≈1345 BCE", "note": "Amarna era naturalism."},
+      {"label": "Maya sculptors carve Copán's Hieroglyphic Stairway", "date": "≈755 CE", "note": "Longest known Maya inscription, in western Honduras."},
+      {"label": "Galileo first spots moons orbiting Jupiter", "date": "7 January 1610", "note": "Observed from Padua with a homemade telescope."},
+      {"label": "Howard Carter opens Tutankhamun's burial chamber", "date": "1922 CE", "note": "Revealed the gold funerary mask intact."}
+    ]
+  },
+  "mapQuiz": [
+    {"code": "HN", "prompt": "Find today's country: Honduras (between Guatemala, El Salvador, and Nicaragua).", "note": "Home to Copán and the Bay Islands along the Mesoamerican reef."},
+    {"code": "EG", "prompt": "Find Egypt, whose Nile valley nurtured 3,000 years of eternal tomb and temple art.", "note": "Northeast corner of Africa."},
+    {"code": "DE", "prompt": "Find Germany, where the famous Bust of Nefertiti is currently displayed in Berlin's Neues Museum.", "note": "Excavated in 1912 at Amarna by a German archaeological mission."},
+    {"code": "IT", "prompt": "Find Italy, where Galileo first observed Jupiter's moons from Padua on 7 January 1610.", "note": "Padua lies just west of Venice."}
+  ],
+  "quiz": [
+    {"q": "Why did ancient Egyptian artists depict shoulders frontally while drawing heads and feet in profile?", "options": ["They never looked at real humans", "Composite view presents each body part from its clearest, most recognizable angle", "It saved paint", "Law banned drawing eyes from the side"], "answer": 1, "explanation": "Composite view maximized clarity and completeness for eternity rather than imitating a fleeting snapshot."},
+    {"q": "What was the primary purpose of most ancient Egyptian tomb statues and murals?", "options": ["Public art museum exhibitions", "To serve as a durable eternal vessel for the deceased's spirit (ka)", "To decorate tourist hotels", "To advertise sculptors' names"], "answer": 1, "explanation": "Most masterpieces were sealed in total darkness inside tombs to sustain the afterlife and cosmic harmony."},
+    {"q": "What is 'hierarchical scale'?", "options": ["Sorting brushes by size", "Making the most important person (like a pharaoh) physically larger than attendants", "Drawing buildings from above", "Measuring pyramids in cubits"], "answer": 1, "explanation": "Size communicates social and cosmic rank immediately in Egyptian relief sculpture."},
+    {"q": "Which brief New Kingdom era broke strict royal conventions in favor of curving, intimate family scenes?", "options": ["The Old Kingdom", "The Amarna period (under Akhenaten and Nefertiti)", "The Ptolemaic era", "The Narmer period"], "answer": 1, "explanation": "Akhenaten's religious revolution at Amarna reshaped royal portraiture for roughly two decades."},
+    {"q": "Which ancient work marks the dawn of unified Egypt and already displays composite view and hierarchical scale?", "options": ["Tutankhamun's mask", "The Narmer Palette", "The Warka Vase", "The Bust of Nefertiti"], "answer": 1, "explanation": "Carved c. 3100–3000 BCE, the Narmer Palette established Egypt's visual grammar for three millennia."},
+    {"q": "What cosmic principle did Egyptian art seek to uphold?", "options": ["Chaos", "Ma'at (truth, balance, and order)", "Hubris", "Irony"], "answer": 1, "explanation": "Harmony and timeless stability embodied ma'at across temples, tombs, and kingship."},
+    {"q": "What makes the Maya archaeological site of Copán in Honduras world-famous?", "options": ["It contains giant metal ships", "High-relief portraits and the longest known Maya hieroglyphic stairway inscription", "It is carved from ice", "It sits underwater"], "answer": 1, "explanation": "Over 1,250 volcanic-tuff glyphs line Copán's Hieroglyphic Stairway."},
+    {"q": "What is the population of Honduras (World Bank, 2025)?", "options": ["1.1 million", "5.5 million", "11,005,850", "41 million"], "answer": 2, "explanation": "World Bank 2025 data reports 11,005,850 residents."},
+    {"q": "Which ocean reef runs alongside Honduras's Bay Islands?", "options": ["Great Barrier Reef", "Mesoamerican Barrier Reef", "Red Sea Reef", "Coral Triangle"], "answer": 1, "explanation": "It is the largest coral reef system in the Western Hemisphere."},
+    {"q": "What did Galileo's observation of Jupiter's moons on 7 January 1610 overturn?", "options": ["The existence of the Sun", "The belief that every celestial object orbits Earth", "The invention of the compass", "The size of Saturn's rings"], "answer": 1, "explanation": "Seeing four natural satellites orbit Jupiter directly contradicted strict geocentric astronomy."}
+  ],
+  "tryIt": {
+    "title": "Draw an Egyptian Grid Portrait",
+    "time": "10–15 minutes",
+    "materials": "Graph paper (or lightly ruled paper) and a pencil",
+    "prompt": "Discover how calm and disciplined the Egyptian canon of proportions feels compared to freehand sketching.",
+    "steps": [
+      "Draw a faint grid of 18 horizontal rows (unit 1 = hairline, unit 18 = soles of the feet).",
+      "Sketch a standing figure in strict composite view: head in side profile, eye drawn frontally inside the profile face, broad shoulders square to the viewer, hips turning gently, and both feet pointing sideways.",
+      "Place one small everyday object—a book, cup, or tool—in the figure's hand from its clearest profile angle, just like offering bearers in Nile tombs."
+    ]
+  },
+  "reflect": "Modern cameras chase one split-second angle and discard everything else. Egyptian artists chased permanence and completeness instead. When you look at photos on your phone today, what gets left out?"
+}

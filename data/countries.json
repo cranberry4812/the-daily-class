@@ -1,0 +1,4055 @@
+{
+  "DJ": {
+    "name": "Djibouti",
+    "official": "Republic of Djibouti",
+    "cap": "Djibouti",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "262",
+    "ll": [
+      11.5,
+      43
+    ],
+    "area": 23200,
+    "lang": [
+      "Arabic",
+      "French"
+    ],
+    "cur": [
+      "Djiboutian franc"
+    ],
+    "ll2": false
+  },
+  "BE": {
+    "name": "Belgium",
+    "official": "Kingdom of Belgium",
+    "cap": "Brussels",
+    "reg": "Europe",
+    "sub": "Western Europe",
+    "id": "056",
+    "ll": [
+      50.83333333,
+      4
+    ],
+    "area": 30528,
+    "lang": [
+      "German",
+      "French",
+      "Dutch"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "SI": {
+    "name": "Slovenia",
+    "official": "Republic of Slovenia",
+    "cap": "Ljubljana",
+    "reg": "Europe",
+    "sub": "Central Europe",
+    "id": "705",
+    "ll": [
+      46.11666666,
+      14.81666666
+    ],
+    "area": 20273,
+    "lang": [
+      "Slovene"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "FM": {
+    "name": "Micronesia",
+    "official": "Federated States of Micronesia",
+    "cap": "Palikir",
+    "reg": "Oceania",
+    "sub": "Micronesia",
+    "id": "583",
+    "ll": [
+      6.91666666,
+      158.25
+    ],
+    "area": 702,
+    "lang": [
+      "English"
+    ],
+    "cur": [],
+    "ll2": false
+  },
+  "GE": {
+    "name": "Georgia",
+    "official": "Georgia",
+    "cap": "Tbilisi",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "268",
+    "ll": [
+      42,
+      43.5
+    ],
+    "area": 69700,
+    "lang": [
+      "Georgian"
+    ],
+    "cur": [
+      "lari"
+    ],
+    "ll2": false
+  },
+  "SO": {
+    "name": "Somalia",
+    "official": "Federal Republic of Somalia",
+    "cap": "Mogadishu",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "706",
+    "ll": [
+      10,
+      49
+    ],
+    "area": 637657,
+    "lang": [
+      "Arabic",
+      "Somali"
+    ],
+    "cur": [
+      "Somali shilling"
+    ],
+    "ll2": false
+  },
+  "BG": {
+    "name": "Bulgaria",
+    "official": "Republic of Bulgaria",
+    "cap": "Sofia",
+    "reg": "Europe",
+    "sub": "Southeast Europe",
+    "id": "100",
+    "ll": [
+      43,
+      25
+    ],
+    "area": 110879,
+    "lang": [
+      "Bulgarian"
+    ],
+    "cur": [
+      "Bulgarian lev"
+    ],
+    "ll2": false
+  },
+  "MH": {
+    "name": "Marshall Islands",
+    "official": "Republic of the Marshall Islands",
+    "cap": "Majuro",
+    "reg": "Oceania",
+    "sub": "Micronesia",
+    "id": "584",
+    "ll": [
+      9,
+      168
+    ],
+    "area": 181,
+    "lang": [
+      "English",
+      "Marshallese"
+    ],
+    "cur": [
+      "United States dollar"
+    ],
+    "ll2": false
+  },
+  "TJ": {
+    "name": "Tajikistan",
+    "official": "Republic of Tajikistan",
+    "cap": "Dushanbe",
+    "reg": "Asia",
+    "sub": "Central Asia",
+    "id": "762",
+    "ll": [
+      39,
+      71
+    ],
+    "area": 143100,
+    "lang": [
+      "Russian",
+      "Tajik"
+    ],
+    "cur": [
+      "Tajikistani somoni"
+    ],
+    "ll2": true
+  },
+  "PH": {
+    "name": "Philippines",
+    "official": "Republic of the Philippines",
+    "cap": "Manila",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "608",
+    "ll": [
+      13,
+      122
+    ],
+    "area": 342353,
+    "lang": [
+      "English",
+      "Filipino"
+    ],
+    "cur": [
+      "Philippine peso"
+    ],
+    "ll2": false
+  },
+  "CH": {
+    "name": "Switzerland",
+    "official": "Swiss Confederation",
+    "cap": "Bern",
+    "reg": "Europe",
+    "sub": "Western Europe",
+    "id": "756",
+    "ll": [
+      47,
+      8
+    ],
+    "area": 41284,
+    "lang": [
+      "French",
+      "Swiss German",
+      "Italian",
+      "Romansh"
+    ],
+    "cur": [
+      "Swiss franc"
+    ],
+    "ll2": true
+  },
+  "AG": {
+    "name": "Antigua and Barbuda",
+    "official": "Antigua and Barbuda",
+    "cap": "Saint John's",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "028",
+    "ll": [
+      17.05,
+      -61.8
+    ],
+    "area": 442,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Eastern Caribbean dollar"
+    ],
+    "ll2": false
+  },
+  "JP": {
+    "name": "Japan",
+    "official": "Japan",
+    "cap": "Tokyo",
+    "reg": "Asia",
+    "sub": "Eastern Asia",
+    "id": "392",
+    "ll": [
+      36,
+      138
+    ],
+    "area": 377930,
+    "lang": [
+      "Japanese"
+    ],
+    "cur": [
+      "Japanese yen"
+    ],
+    "ll2": false
+  },
+  "GW": {
+    "name": "Guinea-Bissau",
+    "official": "Republic of Guinea-Bissau",
+    "cap": "Bissau",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "624",
+    "ll": [
+      12,
+      -15
+    ],
+    "area": 36125,
+    "lang": [
+      "Portuguese",
+      "Upper Guinea Creole"
+    ],
+    "cur": [
+      "West African CFA franc"
+    ],
+    "ll2": false
+  },
+  "NA": {
+    "name": "Namibia",
+    "official": "Republic of Namibia",
+    "cap": "Windhoek",
+    "reg": "Africa",
+    "sub": "Southern Africa",
+    "id": "516",
+    "ll": [
+      -22,
+      17
+    ],
+    "area": 825615,
+    "lang": [
+      "Afrikaans",
+      "German",
+      "English",
+      "Herero",
+      "Khoekhoe",
+      "Kwangali",
+      "Lozi",
+      "Ndonga",
+      "Tswana"
+    ],
+    "cur": [
+      "Namibian dollar",
+      "South African rand"
+    ],
+    "ll2": false
+  },
+  "NE": {
+    "name": "Niger",
+    "official": "Republic of Niger",
+    "cap": "Niamey",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "562",
+    "ll": [
+      16,
+      8
+    ],
+    "area": 1267000,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "West African CFA franc"
+    ],
+    "ll2": true
+  },
+  "PL": {
+    "name": "Poland",
+    "official": "Republic of Poland",
+    "cap": "Warsaw",
+    "reg": "Europe",
+    "sub": "Central Europe",
+    "id": "616",
+    "ll": [
+      52,
+      20
+    ],
+    "area": 312679,
+    "lang": [
+      "Polish"
+    ],
+    "cur": [
+      "Polish złoty"
+    ],
+    "ll2": false
+  },
+  "CZ": {
+    "name": "Czechia",
+    "official": "Czech Republic",
+    "cap": "Prague",
+    "reg": "Europe",
+    "sub": "Central Europe",
+    "id": "203",
+    "ll": [
+      49.75,
+      15.5
+    ],
+    "area": 78865,
+    "lang": [
+      "Czech",
+      "Slovak"
+    ],
+    "cur": [
+      "Czech koruna"
+    ],
+    "ll2": true
+  },
+  "ET": {
+    "name": "Ethiopia",
+    "official": "Federal Democratic Republic of Ethiopia",
+    "cap": "Addis Ababa",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "231",
+    "ll": [
+      8,
+      38
+    ],
+    "area": 1104300,
+    "lang": [
+      "Amharic"
+    ],
+    "cur": [
+      "Ethiopian birr"
+    ],
+    "ll2": true
+  },
+  "CD": {
+    "name": "DR Congo",
+    "official": "Democratic Republic of the Congo",
+    "cap": "Kinshasa",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "180",
+    "ll": [
+      0,
+      25
+    ],
+    "area": 2344858,
+    "lang": [
+      "French",
+      "Kikongo",
+      "Lingala",
+      "Tshiluba",
+      "Swahili"
+    ],
+    "cur": [
+      "Congolese franc"
+    ],
+    "ll2": false
+  },
+  "AM": {
+    "name": "Armenia",
+    "official": "Republic of Armenia",
+    "cap": "Yerevan",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "051",
+    "ll": [
+      40,
+      45
+    ],
+    "area": 29743,
+    "lang": [
+      "Armenian"
+    ],
+    "cur": [
+      "Armenian dram"
+    ],
+    "ll2": true
+  },
+  "MT": {
+    "name": "Malta",
+    "official": "Republic of Malta",
+    "cap": "Valletta",
+    "reg": "Europe",
+    "sub": "Southern Europe",
+    "id": "470",
+    "ll": [
+      35.83333333,
+      14.58333333
+    ],
+    "area": 316,
+    "lang": [
+      "English",
+      "Maltese"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "AZ": {
+    "name": "Azerbaijan",
+    "official": "Republic of Azerbaijan",
+    "cap": "Baku",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "031",
+    "ll": [
+      40.5,
+      47.5
+    ],
+    "area": 86600,
+    "lang": [
+      "Azerbaijani",
+      "Russian"
+    ],
+    "cur": [
+      "Azerbaijani manat"
+    ],
+    "ll2": true
+  },
+  "US": {
+    "name": "United States",
+    "official": "United States of America",
+    "cap": "Washington D.C.",
+    "reg": "Americas",
+    "sub": "North America",
+    "id": "840",
+    "ll": [
+      38,
+      -97
+    ],
+    "area": 9372610,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "United States dollar"
+    ],
+    "ll2": false
+  },
+  "ST": {
+    "name": "São Tomé and Príncipe",
+    "official": "Democratic Republic of São Tomé and Príncipe",
+    "cap": "São Tomé",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "678",
+    "ll": [
+      1,
+      7
+    ],
+    "area": 964,
+    "lang": [
+      "Portuguese"
+    ],
+    "cur": [
+      "São Tomé and Príncipe dobra"
+    ],
+    "ll2": false
+  },
+  "LU": {
+    "name": "Luxembourg",
+    "official": "Grand Duchy of Luxembourg",
+    "cap": "Luxembourg",
+    "reg": "Europe",
+    "sub": "Western Europe",
+    "id": "442",
+    "ll": [
+      49.75,
+      6.16666666
+    ],
+    "area": 2586,
+    "lang": [
+      "German",
+      "French",
+      "Luxembourgish"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": true
+  },
+  "SS": {
+    "name": "South Sudan",
+    "official": "Republic of South Sudan",
+    "cap": "Juba",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "728",
+    "ll": [
+      7,
+      30
+    ],
+    "area": 619745,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "South Sudanese pound"
+    ],
+    "ll2": true
+  },
+  "TG": {
+    "name": "Togo",
+    "official": "Togolese Republic",
+    "cap": "Lomé",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "768",
+    "ll": [
+      8,
+      1.16666666
+    ],
+    "area": 56785,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "West African CFA franc"
+    ],
+    "ll2": false
+  },
+  "SR": {
+    "name": "Suriname",
+    "official": "Republic of Suriname",
+    "cap": "Paramaribo",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "740",
+    "ll": [
+      4,
+      -56
+    ],
+    "area": 163820,
+    "lang": [
+      "Dutch"
+    ],
+    "cur": [
+      "Surinamese dollar"
+    ],
+    "ll2": false
+  },
+  "LT": {
+    "name": "Lithuania",
+    "official": "Republic of Lithuania",
+    "cap": "Vilnius",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "440",
+    "ll": [
+      56,
+      24
+    ],
+    "area": 65300,
+    "lang": [
+      "Lithuanian"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "SD": {
+    "name": "Sudan",
+    "official": "Republic of the Sudan",
+    "cap": "Khartoum",
+    "reg": "Africa",
+    "sub": "Northern Africa",
+    "id": "729",
+    "ll": [
+      15,
+      30
+    ],
+    "area": 1886068,
+    "lang": [
+      "Arabic",
+      "English"
+    ],
+    "cur": [
+      "Sudanese pound"
+    ],
+    "ll2": false
+  },
+  "MA": {
+    "name": "Morocco",
+    "official": "Kingdom of Morocco",
+    "cap": "Rabat",
+    "reg": "Africa",
+    "sub": "Northern Africa",
+    "id": "504",
+    "ll": [
+      32,
+      -5
+    ],
+    "area": 446550,
+    "lang": [
+      "Arabic",
+      "Berber"
+    ],
+    "cur": [
+      "Moroccan dirham"
+    ],
+    "ll2": false
+  },
+  "SE": {
+    "name": "Sweden",
+    "official": "Kingdom of Sweden",
+    "cap": "Stockholm",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "752",
+    "ll": [
+      62,
+      15
+    ],
+    "area": 450295,
+    "lang": [
+      "Swedish"
+    ],
+    "cur": [
+      "Swedish krona"
+    ],
+    "ll2": false
+  },
+  "BZ": {
+    "name": "Belize",
+    "official": "Belize",
+    "cap": "Belmopan",
+    "reg": "Americas",
+    "sub": "Central America",
+    "id": "084",
+    "ll": [
+      17.25,
+      -88.75
+    ],
+    "area": 22966,
+    "lang": [
+      "Belizean Creole",
+      "English",
+      "Spanish"
+    ],
+    "cur": [
+      "Belize dollar"
+    ],
+    "ll2": false
+  },
+  "DK": {
+    "name": "Denmark",
+    "official": "Kingdom of Denmark",
+    "cap": "Copenhagen",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "208",
+    "ll": [
+      56,
+      10
+    ],
+    "area": 43094,
+    "lang": [
+      "Danish"
+    ],
+    "cur": [
+      "Danish krone"
+    ],
+    "ll2": false
+  },
+  "OM": {
+    "name": "Oman",
+    "official": "Sultanate of Oman",
+    "cap": "Muscat",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "512",
+    "ll": [
+      21,
+      57
+    ],
+    "area": 309500,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Omani rial"
+    ],
+    "ll2": false
+  },
+  "AE": {
+    "name": "United Arab Emirates",
+    "official": "United Arab Emirates",
+    "cap": "Abu Dhabi",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "784",
+    "ll": [
+      24,
+      54
+    ],
+    "area": 83600,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "United Arab Emirates dirham"
+    ],
+    "ll2": false
+  },
+  "HU": {
+    "name": "Hungary",
+    "official": "Hungary",
+    "cap": "Budapest",
+    "reg": "Europe",
+    "sub": "Central Europe",
+    "id": "348",
+    "ll": [
+      47,
+      20
+    ],
+    "area": 93028,
+    "lang": [
+      "Hungarian"
+    ],
+    "cur": [
+      "Hungarian forint"
+    ],
+    "ll2": true
+  },
+  "SL": {
+    "name": "Sierra Leone",
+    "official": "Republic of Sierra Leone",
+    "cap": "Freetown",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "694",
+    "ll": [
+      8.5,
+      -11.5
+    ],
+    "area": 71740,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Sierra Leonean leone"
+    ],
+    "ll2": false
+  },
+  "FR": {
+    "name": "France",
+    "official": "French Republic",
+    "cap": "Paris",
+    "reg": "Europe",
+    "sub": "Western Europe",
+    "id": "250",
+    "ll": [
+      46,
+      2
+    ],
+    "area": 551695,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "DZ": {
+    "name": "Algeria",
+    "official": "People's Democratic Republic of Algeria",
+    "cap": "Algiers",
+    "reg": "Africa",
+    "sub": "Northern Africa",
+    "id": "012",
+    "ll": [
+      28,
+      3
+    ],
+    "area": 2381741,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Algerian dinar"
+    ],
+    "ll2": false
+  },
+  "BS": {
+    "name": "Bahamas",
+    "official": "Commonwealth of the Bahamas",
+    "cap": "Nassau",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "044",
+    "ll": [
+      24.25,
+      -76
+    ],
+    "area": 13943,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Bahamian dollar",
+      "United States dollar"
+    ],
+    "ll2": false
+  },
+  "AO": {
+    "name": "Angola",
+    "official": "Republic of Angola",
+    "cap": "Luanda",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "024",
+    "ll": [
+      -12.5,
+      18.5
+    ],
+    "area": 1246700,
+    "lang": [
+      "Portuguese"
+    ],
+    "cur": [
+      "Angolan kwanza"
+    ],
+    "ll2": false
+  },
+  "GH": {
+    "name": "Ghana",
+    "official": "Republic of Ghana",
+    "cap": "Accra",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "288",
+    "ll": [
+      8,
+      -2
+    ],
+    "area": 238533,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Ghanaian cedi"
+    ],
+    "ll2": false
+  },
+  "NL": {
+    "name": "Netherlands",
+    "official": "Kingdom of the Netherlands",
+    "cap": "Amsterdam",
+    "reg": "Europe",
+    "sub": "Western Europe",
+    "id": "528",
+    "ll": [
+      52.5,
+      5.75
+    ],
+    "area": 41850,
+    "lang": [
+      "Dutch"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "CO": {
+    "name": "Colombia",
+    "official": "Republic of Colombia",
+    "cap": "Bogotá",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "170",
+    "ll": [
+      4,
+      -72
+    ],
+    "area": 1141748,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Colombian peso"
+    ],
+    "ll2": false
+  },
+  "UZ": {
+    "name": "Uzbekistan",
+    "official": "Republic of Uzbekistan",
+    "cap": "Tashkent",
+    "reg": "Asia",
+    "sub": "Central Asia",
+    "id": "860",
+    "ll": [
+      41,
+      64
+    ],
+    "area": 447400,
+    "lang": [
+      "Russian",
+      "Uzbek"
+    ],
+    "cur": [
+      "Uzbekistani soʻm"
+    ],
+    "ll2": true
+  },
+  "MC": {
+    "name": "Monaco",
+    "official": "Principality of Monaco",
+    "cap": "Monaco",
+    "reg": "Europe",
+    "sub": "Western Europe",
+    "id": "492",
+    "ll": [
+      43.73333333,
+      7.4
+    ],
+    "area": 2.02,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "DM": {
+    "name": "Dominica",
+    "official": "Commonwealth of Dominica",
+    "cap": "Roseau",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "212",
+    "ll": [
+      15.41666666,
+      -61.33333333
+    ],
+    "area": 751,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Eastern Caribbean dollar"
+    ],
+    "ll2": false
+  },
+  "GN": {
+    "name": "Guinea",
+    "official": "Republic of Guinea",
+    "cap": "Conakry",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "324",
+    "ll": [
+      11,
+      -10
+    ],
+    "area": 245857,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "Guinean franc"
+    ],
+    "ll2": false
+  },
+  "NG": {
+    "name": "Nigeria",
+    "official": "Federal Republic of Nigeria",
+    "cap": "Abuja",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "566",
+    "ll": [
+      10,
+      8
+    ],
+    "area": 923768,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Nigerian naira"
+    ],
+    "ll2": false
+  },
+  "IL": {
+    "name": "Israel",
+    "official": "State of Israel",
+    "cap": "Jerusalem",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "376",
+    "ll": [
+      31.47,
+      35.13
+    ],
+    "area": 20770,
+    "lang": [
+      "Arabic",
+      "Hebrew"
+    ],
+    "cur": [
+      "Israeli new shekel"
+    ],
+    "ll2": false
+  },
+  "IT": {
+    "name": "Italy",
+    "official": "Italian Republic",
+    "cap": "Rome",
+    "reg": "Europe",
+    "sub": "Southern Europe",
+    "id": "380",
+    "ll": [
+      42.83333333,
+      12.83333333
+    ],
+    "area": 301336,
+    "lang": [
+      "Italian"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "LI": {
+    "name": "Liechtenstein",
+    "official": "Principality of Liechtenstein",
+    "cap": "Vaduz",
+    "reg": "Europe",
+    "sub": "Western Europe",
+    "id": "438",
+    "ll": [
+      47.26666666,
+      9.53333333
+    ],
+    "area": 160,
+    "lang": [
+      "German"
+    ],
+    "cur": [
+      "Swiss franc"
+    ],
+    "ll2": true
+  },
+  "NP": {
+    "name": "Nepal",
+    "official": "Federal Democratic Republic of Nepal",
+    "cap": "Kathmandu",
+    "reg": "Asia",
+    "sub": "Southern Asia",
+    "id": "524",
+    "ll": [
+      28,
+      84
+    ],
+    "area": 147181,
+    "lang": [
+      "Nepali"
+    ],
+    "cur": [
+      "Nepalese rupee"
+    ],
+    "ll2": true
+  },
+  "KI": {
+    "name": "Kiribati",
+    "official": "Independent and Sovereign Republic of Kiribati",
+    "cap": "South Tarawa",
+    "reg": "Oceania",
+    "sub": "Micronesia",
+    "id": "296",
+    "ll": [
+      1.41666666,
+      173
+    ],
+    "area": 811,
+    "lang": [
+      "English",
+      "Gilbertese"
+    ],
+    "cur": [
+      "Australian dollar",
+      "Kiribati dollar"
+    ],
+    "ll2": false
+  },
+  "CN": {
+    "name": "China",
+    "official": "People's Republic of China",
+    "cap": "Beijing",
+    "reg": "Asia",
+    "sub": "Eastern Asia",
+    "id": "156",
+    "ll": [
+      35,
+      105
+    ],
+    "area": 9706961,
+    "lang": [
+      "Chinese"
+    ],
+    "cur": [
+      "Chinese yuan"
+    ],
+    "ll2": false
+  },
+  "TO": {
+    "name": "Tonga",
+    "official": "Kingdom of Tonga",
+    "cap": "Nuku'alofa",
+    "reg": "Oceania",
+    "sub": "Polynesia",
+    "id": "776",
+    "ll": [
+      -20,
+      -175
+    ],
+    "area": 747,
+    "lang": [
+      "English",
+      "Tongan"
+    ],
+    "cur": [
+      "Tongan paʻanga"
+    ],
+    "ll2": false
+  },
+  "MN": {
+    "name": "Mongolia",
+    "official": "Mongolia",
+    "cap": "Ulan Bator",
+    "reg": "Asia",
+    "sub": "Eastern Asia",
+    "id": "496",
+    "ll": [
+      46,
+      105
+    ],
+    "area": 1564110,
+    "lang": [
+      "Mongolian"
+    ],
+    "cur": [
+      "Mongolian tögrög"
+    ],
+    "ll2": true
+  },
+  "ID": {
+    "name": "Indonesia",
+    "official": "Republic of Indonesia",
+    "cap": "Jakarta",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "360",
+    "ll": [
+      -5,
+      120
+    ],
+    "area": 1904569,
+    "lang": [
+      "Indonesian"
+    ],
+    "cur": [
+      "Indonesian rupiah"
+    ],
+    "ll2": false
+  },
+  "ZM": {
+    "name": "Zambia",
+    "official": "Republic of Zambia",
+    "cap": "Lusaka",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "894",
+    "ll": [
+      -15,
+      30
+    ],
+    "area": 752612,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Zambian kwacha"
+    ],
+    "ll2": true
+  },
+  "BW": {
+    "name": "Botswana",
+    "official": "Republic of Botswana",
+    "cap": "Gaborone",
+    "reg": "Africa",
+    "sub": "Southern Africa",
+    "id": "072",
+    "ll": [
+      -22,
+      24
+    ],
+    "area": 582000,
+    "lang": [
+      "English",
+      "Tswana"
+    ],
+    "cur": [
+      "Botswana pula"
+    ],
+    "ll2": true
+  },
+  "PW": {
+    "name": "Palau",
+    "official": "Republic of Palau",
+    "cap": "Ngerulmud",
+    "reg": "Oceania",
+    "sub": "Micronesia",
+    "id": "585",
+    "ll": [
+      7.5,
+      134.5
+    ],
+    "area": 459,
+    "lang": [
+      "English",
+      "Palauan"
+    ],
+    "cur": [
+      "United States dollar"
+    ],
+    "ll2": false
+  },
+  "SA": {
+    "name": "Saudi Arabia",
+    "official": "Kingdom of Saudi Arabia",
+    "cap": "Riyadh",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "682",
+    "ll": [
+      25,
+      45
+    ],
+    "area": 2149690,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Saudi riyal"
+    ],
+    "ll2": false
+  },
+  "KE": {
+    "name": "Kenya",
+    "official": "Republic of Kenya",
+    "cap": "Nairobi",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "404",
+    "ll": [
+      1,
+      38
+    ],
+    "area": 580367,
+    "lang": [
+      "English",
+      "Swahili"
+    ],
+    "cur": [
+      "Kenyan shilling"
+    ],
+    "ll2": false
+  },
+  "VA": {
+    "name": "Vatican City",
+    "official": "Vatican City State",
+    "cap": "Vatican City",
+    "reg": "Europe",
+    "sub": "Southern Europe",
+    "id": "336",
+    "ll": [
+      41.9,
+      12.45
+    ],
+    "area": 0.44,
+    "lang": [
+      "Italian",
+      "Latin"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": true
+  },
+  "TD": {
+    "name": "Chad",
+    "official": "Republic of Chad",
+    "cap": "N'Djamena",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "148",
+    "ll": [
+      15,
+      19
+    ],
+    "area": 1284000,
+    "lang": [
+      "Arabic",
+      "French"
+    ],
+    "cur": [
+      "Central African CFA franc"
+    ],
+    "ll2": true
+  },
+  "BJ": {
+    "name": "Benin",
+    "official": "Republic of Benin",
+    "cap": "Porto-Novo",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "204",
+    "ll": [
+      9.5,
+      2.25
+    ],
+    "area": 112622,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "West African CFA franc"
+    ],
+    "ll2": false
+  },
+  "AD": {
+    "name": "Andorra",
+    "official": "Principality of Andorra",
+    "cap": "Andorra la Vella",
+    "reg": "Europe",
+    "sub": "Southern Europe",
+    "id": "020",
+    "ll": [
+      42.5,
+      1.5
+    ],
+    "area": 468,
+    "lang": [
+      "Catalan"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": true
+  },
+  "MX": {
+    "name": "Mexico",
+    "official": "United Mexican States",
+    "cap": "Mexico City",
+    "reg": "Americas",
+    "sub": "North America",
+    "id": "484",
+    "ll": [
+      23,
+      -102
+    ],
+    "area": 1964375,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Mexican peso"
+    ],
+    "ll2": false
+  },
+  "RS": {
+    "name": "Serbia",
+    "official": "Republic of Serbia",
+    "cap": "Belgrade",
+    "reg": "Europe",
+    "sub": "Southeast Europe",
+    "id": "688",
+    "ll": [
+      44,
+      21
+    ],
+    "area": 88361,
+    "lang": [
+      "Serbian"
+    ],
+    "cur": [
+      "Serbian dinar"
+    ],
+    "ll2": true
+  },
+  "GB": {
+    "name": "United Kingdom",
+    "official": "United Kingdom of Great Britain and Northern Ireland",
+    "cap": "London",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "826",
+    "ll": [
+      54,
+      -2
+    ],
+    "area": 242900,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "British pound"
+    ],
+    "ll2": false
+  },
+  "AR": {
+    "name": "Argentina",
+    "official": "Argentine Republic",
+    "cap": "Buenos Aires",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "032",
+    "ll": [
+      -34,
+      -64
+    ],
+    "area": 2780400,
+    "lang": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "cur": [
+      "Argentine peso"
+    ],
+    "ll2": false
+  },
+  "RO": {
+    "name": "Romania",
+    "official": "Romania",
+    "cap": "Bucharest",
+    "reg": "Europe",
+    "sub": "Southeast Europe",
+    "id": "642",
+    "ll": [
+      46,
+      25
+    ],
+    "area": 238391,
+    "lang": [
+      "Romanian"
+    ],
+    "cur": [
+      "Romanian leu"
+    ],
+    "ll2": false
+  },
+  "KW": {
+    "name": "Kuwait",
+    "official": "State of Kuwait",
+    "cap": "Kuwait City",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "414",
+    "ll": [
+      29.5,
+      45.75
+    ],
+    "area": 17818,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Kuwaiti dinar"
+    ],
+    "ll2": false
+  },
+  "BT": {
+    "name": "Bhutan",
+    "official": "Kingdom of Bhutan",
+    "cap": "Thimphu",
+    "reg": "Asia",
+    "sub": "Southern Asia",
+    "id": "064",
+    "ll": [
+      27.5,
+      90.5
+    ],
+    "area": 38394,
+    "lang": [
+      "Dzongkha"
+    ],
+    "cur": [
+      "Bhutanese ngultrum",
+      "Indian rupee"
+    ],
+    "ll2": true
+  },
+  "TT": {
+    "name": "Trinidad and Tobago",
+    "official": "Republic of Trinidad and Tobago",
+    "cap": "Port of Spain",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "780",
+    "ll": [
+      11,
+      -61
+    ],
+    "area": 5130,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Trinidad and Tobago dollar"
+    ],
+    "ll2": false
+  },
+  "VU": {
+    "name": "Vanuatu",
+    "official": "Republic of Vanuatu",
+    "cap": "Port Vila",
+    "reg": "Oceania",
+    "sub": "Melanesia",
+    "id": "548",
+    "ll": [
+      -16,
+      167
+    ],
+    "area": 12189,
+    "lang": [
+      "Bislama",
+      "English",
+      "French"
+    ],
+    "cur": [
+      "Vanuatu vatu"
+    ],
+    "ll2": false
+  },
+  "CG": {
+    "name": "Republic of the Congo",
+    "official": "Republic of the Congo",
+    "cap": "Brazzaville",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "178",
+    "ll": [
+      -1,
+      15
+    ],
+    "area": 342000,
+    "lang": [
+      "French",
+      "Kikongo",
+      "Lingala"
+    ],
+    "cur": [
+      "Central African CFA franc"
+    ],
+    "ll2": false
+  },
+  "HR": {
+    "name": "Croatia",
+    "official": "Republic of Croatia",
+    "cap": "Zagreb",
+    "reg": "Europe",
+    "sub": "Southeast Europe",
+    "id": "191",
+    "ll": [
+      45.16666666,
+      15.5
+    ],
+    "area": 56594,
+    "lang": [
+      "Croatian"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "PK": {
+    "name": "Pakistan",
+    "official": "Islamic Republic of Pakistan",
+    "cap": "Islamabad",
+    "reg": "Asia",
+    "sub": "Southern Asia",
+    "id": "586",
+    "ll": [
+      30,
+      70
+    ],
+    "area": 881912,
+    "lang": [
+      "English",
+      "Urdu"
+    ],
+    "cur": [
+      "Pakistani rupee"
+    ],
+    "ll2": false
+  },
+  "MD": {
+    "name": "Moldova",
+    "official": "Republic of Moldova",
+    "cap": "Chișinău",
+    "reg": "Europe",
+    "sub": "Eastern Europe",
+    "id": "498",
+    "ll": [
+      47,
+      29
+    ],
+    "area": 33846,
+    "lang": [
+      "Moldavian"
+    ],
+    "cur": [
+      "Moldovan leu"
+    ],
+    "ll2": true
+  },
+  "GM": {
+    "name": "Gambia",
+    "official": "Republic of the Gambia",
+    "cap": "Banjul",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "270",
+    "ll": [
+      13.46666666,
+      -16.56666666
+    ],
+    "area": 10689,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "dalasi"
+    ],
+    "ll2": false
+  },
+  "LC": {
+    "name": "Saint Lucia",
+    "official": "Saint Lucia",
+    "cap": "Castries",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "662",
+    "ll": [
+      13.88333333,
+      -60.96666666
+    ],
+    "area": 616,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Eastern Caribbean dollar"
+    ],
+    "ll2": false
+  },
+  "ES": {
+    "name": "Spain",
+    "official": "Kingdom of Spain",
+    "cap": "Madrid",
+    "reg": "Europe",
+    "sub": "Southern Europe",
+    "id": "724",
+    "ll": [
+      40,
+      -4
+    ],
+    "area": 505992,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "IE": {
+    "name": "Ireland",
+    "official": "Republic of Ireland",
+    "cap": "Dublin",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "372",
+    "ll": [
+      53,
+      -8
+    ],
+    "area": 70273,
+    "lang": [
+      "English",
+      "Irish"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "MY": {
+    "name": "Malaysia",
+    "official": "Malaysia",
+    "cap": "Kuala Lumpur",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "458",
+    "ll": [
+      2.5,
+      112.5
+    ],
+    "area": 330803,
+    "lang": [
+      "English",
+      "Malay"
+    ],
+    "cur": [
+      "Malaysian ringgit"
+    ],
+    "ll2": false
+  },
+  "ML": {
+    "name": "Mali",
+    "official": "Republic of Mali",
+    "cap": "Bamako",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "466",
+    "ll": [
+      17,
+      -4
+    ],
+    "area": 1240192,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "West African CFA franc"
+    ],
+    "ll2": true
+  },
+  "CR": {
+    "name": "Costa Rica",
+    "official": "Republic of Costa Rica",
+    "cap": "San José",
+    "reg": "Americas",
+    "sub": "Central America",
+    "id": "188",
+    "ll": [
+      10,
+      -84
+    ],
+    "area": 51100,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Costa Rican colón"
+    ],
+    "ll2": false
+  },
+  "ER": {
+    "name": "Eritrea",
+    "official": "State of Eritrea",
+    "cap": "Asmara",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "232",
+    "ll": [
+      15,
+      39
+    ],
+    "area": 117600,
+    "lang": [
+      "Arabic",
+      "English",
+      "Tigrinya"
+    ],
+    "cur": [
+      "Eritrean nakfa"
+    ],
+    "ll2": false
+  },
+  "BB": {
+    "name": "Barbados",
+    "official": "Barbados",
+    "cap": "Bridgetown",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "052",
+    "ll": [
+      13.16666666,
+      -59.53333333
+    ],
+    "area": 430,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Barbadian dollar"
+    ],
+    "ll2": false
+  },
+  "PA": {
+    "name": "Panama",
+    "official": "Republic of Panama",
+    "cap": "Panama City",
+    "reg": "Americas",
+    "sub": "Central America",
+    "id": "591",
+    "ll": [
+      9,
+      -80
+    ],
+    "area": 75417,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Panamanian balboa",
+      "United States dollar"
+    ],
+    "ll2": false
+  },
+  "BO": {
+    "name": "Bolivia",
+    "official": "Plurinational State of Bolivia",
+    "cap": "Sucre",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "068",
+    "ll": [
+      -17,
+      -65
+    ],
+    "area": 1098581,
+    "lang": [
+      "Aymara",
+      "Guaraní",
+      "Quechua",
+      "Spanish"
+    ],
+    "cur": [
+      "Bolivian boliviano"
+    ],
+    "ll2": true
+  },
+  "TV": {
+    "name": "Tuvalu",
+    "official": "Tuvalu",
+    "cap": "Funafuti",
+    "reg": "Oceania",
+    "sub": "Polynesia",
+    "id": "798",
+    "ll": [
+      -8,
+      178
+    ],
+    "area": 26,
+    "lang": [
+      "English",
+      "Tuvaluan"
+    ],
+    "cur": [
+      "Australian dollar",
+      "Tuvaluan dollar"
+    ],
+    "ll2": false
+  },
+  "IS": {
+    "name": "Iceland",
+    "official": "Iceland",
+    "cap": "Reykjavik",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "352",
+    "ll": [
+      65,
+      -18
+    ],
+    "area": 103000,
+    "lang": [
+      "Icelandic"
+    ],
+    "cur": [
+      "Icelandic króna"
+    ],
+    "ll2": false
+  },
+  "EE": {
+    "name": "Estonia",
+    "official": "Republic of Estonia",
+    "cap": "Tallinn",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "233",
+    "ll": [
+      59,
+      26
+    ],
+    "area": 45227,
+    "lang": [
+      "Estonian"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "TL": {
+    "name": "Timor-Leste",
+    "official": "Democratic Republic of Timor-Leste",
+    "cap": "Dili",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "626",
+    "ll": [
+      -8.83333333,
+      125.91666666
+    ],
+    "area": 14874,
+    "lang": [
+      "Portuguese",
+      "Tetum"
+    ],
+    "cur": [
+      "United States dollar"
+    ],
+    "ll2": false
+  },
+  "BI": {
+    "name": "Burundi",
+    "official": "Republic of Burundi",
+    "cap": "Gitega",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "108",
+    "ll": [
+      -3.5,
+      30
+    ],
+    "area": 27834,
+    "lang": [
+      "French",
+      "Kirundi"
+    ],
+    "cur": [
+      "Burundian franc"
+    ],
+    "ll2": true
+  },
+  "ZW": {
+    "name": "Zimbabwe",
+    "official": "Republic of Zimbabwe",
+    "cap": "Harare",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "716",
+    "ll": [
+      -20,
+      30
+    ],
+    "area": 390757,
+    "lang": [
+      "Chibarwe",
+      "English",
+      "Kalanga",
+      "Khoisan",
+      "Ndau",
+      "Northern Ndebele",
+      "Chewa",
+      "Shona",
+      "Sotho",
+      "Tonga",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zimbabwean Sign Language"
+    ],
+    "cur": [
+      "Botswana pula",
+      "Chinese yuan",
+      "Euro",
+      "British pound",
+      "Indian rupee",
+      "Japanese yen",
+      "United States dollar",
+      "South African rand",
+      "Zimbabwean bonds"
+    ],
+    "ll2": true
+  },
+  "RW": {
+    "name": "Rwanda",
+    "official": "Republic of Rwanda",
+    "cap": "Kigali",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "646",
+    "ll": [
+      -2,
+      30
+    ],
+    "area": 26338,
+    "lang": [
+      "English",
+      "French",
+      "Kinyarwanda"
+    ],
+    "cur": [
+      "Rwandan franc"
+    ],
+    "ll2": true
+  },
+  "TM": {
+    "name": "Turkmenistan",
+    "official": "Turkmenistan",
+    "cap": "Ashgabat",
+    "reg": "Asia",
+    "sub": "Central Asia",
+    "id": "795",
+    "ll": [
+      40,
+      60
+    ],
+    "area": 488100,
+    "lang": [
+      "Russian",
+      "Turkmen"
+    ],
+    "cur": [
+      "Turkmenistan manat"
+    ],
+    "ll2": true
+  },
+  "CA": {
+    "name": "Canada",
+    "official": "Canada",
+    "cap": "Ottawa",
+    "reg": "Americas",
+    "sub": "North America",
+    "id": "124",
+    "ll": [
+      60,
+      -95
+    ],
+    "area": 9984670,
+    "lang": [
+      "English",
+      "French"
+    ],
+    "cur": [
+      "Canadian dollar"
+    ],
+    "ll2": false
+  },
+  "CL": {
+    "name": "Chile",
+    "official": "Republic of Chile",
+    "cap": "Santiago",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "152",
+    "ll": [
+      -30,
+      -71
+    ],
+    "area": 756102,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Chilean peso"
+    ],
+    "ll2": false
+  },
+  "LS": {
+    "name": "Lesotho",
+    "official": "Kingdom of Lesotho",
+    "cap": "Maseru",
+    "reg": "Africa",
+    "sub": "Southern Africa",
+    "id": "426",
+    "ll": [
+      -29.5,
+      28.5
+    ],
+    "area": 30355,
+    "lang": [
+      "English",
+      "Sotho"
+    ],
+    "cur": [
+      "Lesotho loti",
+      "South African rand"
+    ],
+    "ll2": true
+  },
+  "HN": {
+    "name": "Honduras",
+    "official": "Republic of Honduras",
+    "cap": "Tegucigalpa",
+    "reg": "Americas",
+    "sub": "Central America",
+    "id": "340",
+    "ll": [
+      15,
+      -86.5
+    ],
+    "area": 112492,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Honduran lempira"
+    ],
+    "ll2": false
+  },
+  "SC": {
+    "name": "Seychelles",
+    "official": "Republic of Seychelles",
+    "cap": "Victoria",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "690",
+    "ll": [
+      -4.58333333,
+      55.66666666
+    ],
+    "area": 452,
+    "lang": [
+      "Seychellois Creole",
+      "English",
+      "French"
+    ],
+    "cur": [
+      "Seychellois rupee"
+    ],
+    "ll2": false
+  },
+  "IQ": {
+    "name": "Iraq",
+    "official": "Republic of Iraq",
+    "cap": "Baghdad",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "368",
+    "ll": [
+      33,
+      44
+    ],
+    "area": 438317,
+    "lang": [
+      "Arabic",
+      "Aramaic",
+      "Sorani"
+    ],
+    "cur": [
+      "Iraqi dinar"
+    ],
+    "ll2": false
+  },
+  "KN": {
+    "name": "Saint Kitts and Nevis",
+    "official": "Federation of Saint Christopher and Nevis",
+    "cap": "Basseterre",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "659",
+    "ll": [
+      17.33333333,
+      -62.75
+    ],
+    "area": 261,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Eastern Caribbean dollar"
+    ],
+    "ll2": false
+  },
+  "UG": {
+    "name": "Uganda",
+    "official": "Republic of Uganda",
+    "cap": "Kampala",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "800",
+    "ll": [
+      1,
+      32
+    ],
+    "area": 241550,
+    "lang": [
+      "English",
+      "Swahili"
+    ],
+    "cur": [
+      "Ugandan shilling"
+    ],
+    "ll2": true
+  },
+  "NZ": {
+    "name": "New Zealand",
+    "official": "New Zealand",
+    "cap": "Wellington",
+    "reg": "Oceania",
+    "sub": "Australia and New Zealand",
+    "id": "554",
+    "ll": [
+      -41,
+      174
+    ],
+    "area": 270467,
+    "lang": [
+      "English",
+      "Māori",
+      "New Zealand Sign Language"
+    ],
+    "cur": [
+      "New Zealand dollar"
+    ],
+    "ll2": false
+  },
+  "MW": {
+    "name": "Malawi",
+    "official": "Republic of Malawi",
+    "cap": "Lilongwe",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "454",
+    "ll": [
+      -13.5,
+      34
+    ],
+    "area": 118484,
+    "lang": [
+      "English",
+      "Chewa"
+    ],
+    "cur": [
+      "Malawian kwacha"
+    ],
+    "ll2": true
+  },
+  "PS": {
+    "name": "Palestine",
+    "official": "State of Palestine",
+    "cap": "Ramallah",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "275",
+    "ll": [
+      31.9,
+      35.2
+    ],
+    "area": 6220,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Egyptian pound",
+      "Israeli new shekel",
+      "Jordanian dinar"
+    ],
+    "ll2": false
+  },
+  "CU": {
+    "name": "Cuba",
+    "official": "Republic of Cuba",
+    "cap": "Havana",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "192",
+    "ll": [
+      21.5,
+      -80
+    ],
+    "area": 109884,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Cuban convertible peso",
+      "Cuban peso"
+    ],
+    "ll2": false
+  },
+  "GD": {
+    "name": "Grenada",
+    "official": "Grenada",
+    "cap": "St. George's",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "308",
+    "ll": [
+      12.11666666,
+      -61.66666666
+    ],
+    "area": 344,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Eastern Caribbean dollar"
+    ],
+    "ll2": false
+  },
+  "AU": {
+    "name": "Australia",
+    "official": "Commonwealth of Australia",
+    "cap": "Canberra",
+    "reg": "Oceania",
+    "sub": "Australia and New Zealand",
+    "id": "036",
+    "ll": [
+      -27,
+      133
+    ],
+    "area": 7692024,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Australian dollar"
+    ],
+    "ll2": false
+  },
+  "MV": {
+    "name": "Maldives",
+    "official": "Republic of the Maldives",
+    "cap": "Malé",
+    "reg": "Asia",
+    "sub": "Southern Asia",
+    "id": "462",
+    "ll": [
+      3.25,
+      73
+    ],
+    "area": 300,
+    "lang": [
+      "Maldivian"
+    ],
+    "cur": [
+      "Maldivian rufiyaa"
+    ],
+    "ll2": false
+  },
+  "BF": {
+    "name": "Burkina Faso",
+    "official": "Burkina Faso",
+    "cap": "Ouagadougou",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "854",
+    "ll": [
+      13,
+      -2
+    ],
+    "area": 272967,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "West African CFA franc"
+    ],
+    "ll2": true
+  },
+  "BD": {
+    "name": "Bangladesh",
+    "official": "People's Republic of Bangladesh",
+    "cap": "Dhaka",
+    "reg": "Asia",
+    "sub": "Southern Asia",
+    "id": "050",
+    "ll": [
+      24,
+      90
+    ],
+    "area": 147570,
+    "lang": [
+      "Bengali"
+    ],
+    "cur": [
+      "Bangladeshi taka"
+    ],
+    "ll2": false
+  },
+  "KR": {
+    "name": "South Korea",
+    "official": "Republic of Korea",
+    "cap": "Seoul",
+    "reg": "Asia",
+    "sub": "Eastern Asia",
+    "id": "410",
+    "ll": [
+      37,
+      127.5
+    ],
+    "area": 100210,
+    "lang": [
+      "Korean"
+    ],
+    "cur": [
+      "South Korean won"
+    ],
+    "ll2": false
+  },
+  "VN": {
+    "name": "Vietnam",
+    "official": "Socialist Republic of Vietnam",
+    "cap": "Hanoi",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "704",
+    "ll": [
+      16.16666666,
+      107.83333333
+    ],
+    "area": 331212,
+    "lang": [
+      "Vietnamese"
+    ],
+    "cur": [
+      "Vietnamese đồng"
+    ],
+    "ll2": false
+  },
+  "SZ": {
+    "name": "Eswatini",
+    "official": "Kingdom of Eswatini",
+    "cap": "Lobamba",
+    "reg": "Africa",
+    "sub": "Southern Africa",
+    "id": "748",
+    "ll": [
+      -26.5,
+      31.5
+    ],
+    "area": 17364,
+    "lang": [
+      "English",
+      "Swazi"
+    ],
+    "cur": [
+      "Swazi lilangeni",
+      "South African rand"
+    ],
+    "ll2": true
+  },
+  "SB": {
+    "name": "Solomon Islands",
+    "official": "Solomon Islands",
+    "cap": "Honiara",
+    "reg": "Oceania",
+    "sub": "Melanesia",
+    "id": "090",
+    "ll": [
+      -8,
+      159
+    ],
+    "area": 28896,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Solomon Islands dollar"
+    ],
+    "ll2": false
+  },
+  "KP": {
+    "name": "North Korea",
+    "official": "Democratic People's Republic of Korea",
+    "cap": "Pyongyang",
+    "reg": "Asia",
+    "sub": "Eastern Asia",
+    "id": "408",
+    "ll": [
+      40,
+      127
+    ],
+    "area": 120538,
+    "lang": [
+      "Korean"
+    ],
+    "cur": [
+      "North Korean won"
+    ],
+    "ll2": false
+  },
+  "DO": {
+    "name": "Dominican Republic",
+    "official": "Dominican Republic",
+    "cap": "Santo Domingo",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "214",
+    "ll": [
+      19,
+      -70.66666666
+    ],
+    "area": 48671,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Dominican peso"
+    ],
+    "ll2": false
+  },
+  "KZ": {
+    "name": "Kazakhstan",
+    "official": "Republic of Kazakhstan",
+    "cap": "Astana",
+    "reg": "Asia",
+    "sub": "Central Asia",
+    "id": "398",
+    "ll": [
+      48,
+      68
+    ],
+    "area": 2724900,
+    "lang": [
+      "Kazakh",
+      "Russian"
+    ],
+    "cur": [
+      "Kazakhstani tenge"
+    ],
+    "ll2": true
+  },
+  "BR": {
+    "name": "Brazil",
+    "official": "Federative Republic of Brazil",
+    "cap": "Brasília",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "076",
+    "ll": [
+      -10,
+      -55
+    ],
+    "area": 8515767,
+    "lang": [
+      "Portuguese"
+    ],
+    "cur": [
+      "Brazilian real"
+    ],
+    "ll2": false
+  },
+  "TN": {
+    "name": "Tunisia",
+    "official": "Tunisian Republic",
+    "cap": "Tunis",
+    "reg": "Africa",
+    "sub": "Northern Africa",
+    "id": "788",
+    "ll": [
+      34,
+      9
+    ],
+    "area": 163610,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Tunisian dinar"
+    ],
+    "ll2": false
+  },
+  "NR": {
+    "name": "Nauru",
+    "official": "Republic of Nauru",
+    "cap": "Yaren",
+    "reg": "Oceania",
+    "sub": "Micronesia",
+    "id": "520",
+    "ll": [
+      -0.53333333,
+      166.91666666
+    ],
+    "area": 21,
+    "lang": [
+      "English",
+      "Nauru"
+    ],
+    "cur": [
+      "Australian dollar"
+    ],
+    "ll2": false
+  },
+  "EC": {
+    "name": "Ecuador",
+    "official": "Republic of Ecuador",
+    "cap": "Quito",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "218",
+    "ll": [
+      -2,
+      -77.5
+    ],
+    "area": 276841,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "United States dollar"
+    ],
+    "ll2": false
+  },
+  "LK": {
+    "name": "Sri Lanka",
+    "official": "Democratic Socialist Republic of Sri Lanka",
+    "cap": "Colombo",
+    "reg": "Asia",
+    "sub": "Southern Asia",
+    "id": "144",
+    "ll": [
+      7,
+      81
+    ],
+    "area": 65610,
+    "lang": [
+      "Sinhala",
+      "Tamil"
+    ],
+    "cur": [
+      "Sri Lankan rupee"
+    ],
+    "ll2": false
+  },
+  "AF": {
+    "name": "Afghanistan",
+    "official": "Islamic Republic of Afghanistan",
+    "cap": "Kabul",
+    "reg": "Asia",
+    "sub": "Southern Asia",
+    "id": "004",
+    "ll": [
+      33,
+      65
+    ],
+    "area": 652230,
+    "lang": [
+      "Dari",
+      "Pashto",
+      "Turkmen"
+    ],
+    "cur": [
+      "Afghan afghani"
+    ],
+    "ll2": true
+  },
+  "MZ": {
+    "name": "Mozambique",
+    "official": "Republic of Mozambique",
+    "cap": "Maputo",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "508",
+    "ll": [
+      -18.25,
+      35
+    ],
+    "area": 801590,
+    "lang": [
+      "Portuguese"
+    ],
+    "cur": [
+      "Mozambican metical"
+    ],
+    "ll2": false
+  },
+  "UA": {
+    "name": "Ukraine",
+    "official": "Ukraine",
+    "cap": "Kyiv",
+    "reg": "Europe",
+    "sub": "Eastern Europe",
+    "id": "804",
+    "ll": [
+      49,
+      32
+    ],
+    "area": 603500,
+    "lang": [
+      "Ukrainian"
+    ],
+    "cur": [
+      "Ukrainian hryvnia"
+    ],
+    "ll2": false
+  },
+  "TR": {
+    "name": "Türkiye",
+    "official": "Republic of Türkiye",
+    "cap": "Ankara",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "792",
+    "ll": [
+      39,
+      35
+    ],
+    "area": 783562,
+    "lang": [
+      "Turkish"
+    ],
+    "cur": [
+      "Turkish lira"
+    ],
+    "ll2": false
+  },
+  "MM": {
+    "name": "Myanmar",
+    "official": "Republic of the Union of Myanmar",
+    "cap": "Naypyidaw",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "104",
+    "ll": [
+      22,
+      98
+    ],
+    "area": 676578,
+    "lang": [
+      "Burmese"
+    ],
+    "cur": [
+      "Burmese kyat"
+    ],
+    "ll2": false
+  },
+  "GQ": {
+    "name": "Equatorial Guinea",
+    "official": "Republic of Equatorial Guinea",
+    "cap": "Malabo",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "226",
+    "ll": [
+      2,
+      10
+    ],
+    "area": 28051,
+    "lang": [
+      "French",
+      "Portuguese",
+      "Spanish"
+    ],
+    "cur": [
+      "Central African CFA franc"
+    ],
+    "ll2": false
+  },
+  "SN": {
+    "name": "Senegal",
+    "official": "Republic of Senegal",
+    "cap": "Dakar",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "686",
+    "ll": [
+      14,
+      -14
+    ],
+    "area": 196722,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "West African CFA franc"
+    ],
+    "ll2": false
+  },
+  "ME": {
+    "name": "Montenegro",
+    "official": "Montenegro",
+    "cap": "Podgorica",
+    "reg": "Europe",
+    "sub": "Southeast Europe",
+    "id": "499",
+    "ll": [
+      42.5,
+      19.3
+    ],
+    "area": 13812,
+    "lang": [
+      "Montenegrin"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "LR": {
+    "name": "Liberia",
+    "official": "Republic of Liberia",
+    "cap": "Monrovia",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "430",
+    "ll": [
+      6.5,
+      -9.5
+    ],
+    "area": 111369,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Liberian dollar"
+    ],
+    "ll2": false
+  },
+  "KH": {
+    "name": "Cambodia",
+    "official": "Kingdom of Cambodia",
+    "cap": "Phnom Penh",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "116",
+    "ll": [
+      13,
+      105
+    ],
+    "area": 181035,
+    "lang": [
+      "Khmer"
+    ],
+    "cur": [
+      "Cambodian riel",
+      "United States dollar"
+    ],
+    "ll2": false
+  },
+  "RU": {
+    "name": "Russia",
+    "official": "Russian Federation",
+    "cap": "Moscow",
+    "reg": "Europe",
+    "sub": "Eastern Europe",
+    "id": "643",
+    "ll": [
+      60,
+      100
+    ],
+    "area": 17098242,
+    "lang": [
+      "Russian"
+    ],
+    "cur": [
+      "Russian ruble"
+    ],
+    "ll2": false
+  },
+  "GR": {
+    "name": "Greece",
+    "official": "Hellenic Republic",
+    "cap": "Athens",
+    "reg": "Europe",
+    "sub": "Southern Europe",
+    "id": "300",
+    "ll": [
+      39,
+      22
+    ],
+    "area": 131990,
+    "lang": [
+      "Greek"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "GT": {
+    "name": "Guatemala",
+    "official": "Republic of Guatemala",
+    "cap": "Guatemala City",
+    "reg": "Americas",
+    "sub": "Central America",
+    "id": "320",
+    "ll": [
+      15.5,
+      -90.25
+    ],
+    "area": 108889,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Guatemalan quetzal"
+    ],
+    "ll2": false
+  },
+  "BN": {
+    "name": "Brunei",
+    "official": "Nation of Brunei, Abode of Peace",
+    "cap": "Bandar Seri Begawan",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "096",
+    "ll": [
+      4.5,
+      114.66666666
+    ],
+    "area": 5765,
+    "lang": [
+      "Malay"
+    ],
+    "cur": [
+      "Brunei dollar",
+      "Singapore dollar"
+    ],
+    "ll2": false
+  },
+  "BY": {
+    "name": "Belarus",
+    "official": "Republic of Belarus",
+    "cap": "Minsk",
+    "reg": "Europe",
+    "sub": "Eastern Europe",
+    "id": "112",
+    "ll": [
+      53,
+      28
+    ],
+    "area": 207600,
+    "lang": [
+      "Belarusian",
+      "Russian"
+    ],
+    "cur": [
+      "Belarusian ruble"
+    ],
+    "ll2": true
+  },
+  "FI": {
+    "name": "Finland",
+    "official": "Republic of Finland",
+    "cap": "Helsinki",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "246",
+    "ll": [
+      64,
+      26
+    ],
+    "area": 338424,
+    "lang": [
+      "Finnish",
+      "Swedish"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "JM": {
+    "name": "Jamaica",
+    "official": "Jamaica",
+    "cap": "Kingston",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "388",
+    "ll": [
+      18.25,
+      -77.5
+    ],
+    "area": 10991,
+    "lang": [
+      "English",
+      "Jamaican Patois"
+    ],
+    "cur": [
+      "Jamaican dollar"
+    ],
+    "ll2": false
+  },
+  "SK": {
+    "name": "Slovakia",
+    "official": "Slovak Republic",
+    "cap": "Bratislava",
+    "reg": "Europe",
+    "sub": "Central Europe",
+    "id": "703",
+    "ll": [
+      48.66666666,
+      19.5
+    ],
+    "area": 49037,
+    "lang": [
+      "Slovak"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": true
+  },
+  "SG": {
+    "name": "Singapore",
+    "official": "Republic of Singapore",
+    "cap": "Singapore",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "702",
+    "ll": [
+      1.36666666,
+      103.8
+    ],
+    "area": 710,
+    "lang": [
+      "English",
+      "Malay",
+      "Tamil",
+      "Chinese"
+    ],
+    "cur": [
+      "Singapore dollar"
+    ],
+    "ll2": false
+  },
+  "SV": {
+    "name": "El Salvador",
+    "official": "Republic of El Salvador",
+    "cap": "San Salvador",
+    "reg": "Americas",
+    "sub": "Central America",
+    "id": "222",
+    "ll": [
+      13.83333333,
+      -88.91666666
+    ],
+    "area": 21041,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "United States dollar"
+    ],
+    "ll2": false
+  },
+  "MR": {
+    "name": "Mauritania",
+    "official": "Islamic Republic of Mauritania",
+    "cap": "Nouakchott",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "478",
+    "ll": [
+      20,
+      -12
+    ],
+    "area": 1030700,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Mauritanian ouguiya"
+    ],
+    "ll2": false
+  },
+  "GY": {
+    "name": "Guyana",
+    "official": "Co-operative Republic of Guyana",
+    "cap": "Georgetown",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "328",
+    "ll": [
+      5,
+      -59
+    ],
+    "area": 214969,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Guyanese dollar"
+    ],
+    "ll2": false
+  },
+  "EG": {
+    "name": "Egypt",
+    "official": "Arab Republic of Egypt",
+    "cap": "Cairo",
+    "reg": "Africa",
+    "sub": "Northern Africa",
+    "id": "818",
+    "ll": [
+      27,
+      30
+    ],
+    "area": 1002450,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Egyptian pound"
+    ],
+    "ll2": false
+  },
+  "KG": {
+    "name": "Kyrgyzstan",
+    "official": "Kyrgyz Republic",
+    "cap": "Bishkek",
+    "reg": "Asia",
+    "sub": "Central Asia",
+    "id": "417",
+    "ll": [
+      41,
+      75
+    ],
+    "area": 199951,
+    "lang": [
+      "Kyrgyz",
+      "Russian"
+    ],
+    "cur": [
+      "Kyrgyzstani som"
+    ],
+    "ll2": true
+  },
+  "DE": {
+    "name": "Germany",
+    "official": "Federal Republic of Germany",
+    "cap": "Berlin",
+    "reg": "Europe",
+    "sub": "Western Europe",
+    "id": "276",
+    "ll": [
+      51,
+      9
+    ],
+    "area": 357114,
+    "lang": [
+      "German"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "UY": {
+    "name": "Uruguay",
+    "official": "Oriental Republic of Uruguay",
+    "cap": "Montevideo",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "858",
+    "ll": [
+      -33,
+      -56
+    ],
+    "area": 181034,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Uruguayan peso"
+    ],
+    "ll2": false
+  },
+  "LB": {
+    "name": "Lebanon",
+    "official": "Lebanese Republic",
+    "cap": "Beirut",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "422",
+    "ll": [
+      33.83333333,
+      35.83333333
+    ],
+    "area": 10452,
+    "lang": [
+      "Arabic",
+      "French"
+    ],
+    "cur": [
+      "Lebanese pound"
+    ],
+    "ll2": false
+  },
+  "CM": {
+    "name": "Cameroon",
+    "official": "Republic of Cameroon",
+    "cap": "Yaoundé",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "120",
+    "ll": [
+      6,
+      12
+    ],
+    "area": 475442,
+    "lang": [
+      "English",
+      "French"
+    ],
+    "cur": [
+      "Central African CFA franc"
+    ],
+    "ll2": false
+  },
+  "QA": {
+    "name": "Qatar",
+    "official": "State of Qatar",
+    "cap": "Doha",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "634",
+    "ll": [
+      25.5,
+      51.25
+    ],
+    "area": 11586,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Qatari riyal"
+    ],
+    "ll2": false
+  },
+  "WS": {
+    "name": "Samoa",
+    "official": "Independent State of Samoa",
+    "cap": "Apia",
+    "reg": "Oceania",
+    "sub": "Polynesia",
+    "id": "882",
+    "ll": [
+      -13.58333333,
+      -172.33333333
+    ],
+    "area": 2842,
+    "lang": [
+      "English",
+      "Samoan"
+    ],
+    "cur": [
+      "Samoan tālā"
+    ],
+    "ll2": false
+  },
+  "LY": {
+    "name": "Libya",
+    "official": "State of Libya",
+    "cap": "Tripoli",
+    "reg": "Africa",
+    "sub": "Northern Africa",
+    "id": "434",
+    "ll": [
+      25,
+      17
+    ],
+    "area": 1759540,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Libyan dinar"
+    ],
+    "ll2": false
+  },
+  "CF": {
+    "name": "Central African Republic",
+    "official": "Central African Republic",
+    "cap": "Bangui",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "140",
+    "ll": [
+      7,
+      21
+    ],
+    "area": 622984,
+    "lang": [
+      "French",
+      "Sango"
+    ],
+    "cur": [
+      "Central African CFA franc"
+    ],
+    "ll2": true
+  },
+  "MG": {
+    "name": "Madagascar",
+    "official": "Republic of Madagascar",
+    "cap": "Antananarivo",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "450",
+    "ll": [
+      -20,
+      47
+    ],
+    "area": 587041,
+    "lang": [
+      "French",
+      "Malagasy"
+    ],
+    "cur": [
+      "Malagasy ariary"
+    ],
+    "ll2": false
+  },
+  "HT": {
+    "name": "Haiti",
+    "official": "Republic of Haiti",
+    "cap": "Port-au-Prince",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "332",
+    "ll": [
+      19,
+      -72.41666666
+    ],
+    "area": 27750,
+    "lang": [
+      "French",
+      "Haitian Creole"
+    ],
+    "cur": [
+      "Haitian gourde"
+    ],
+    "ll2": false
+  },
+  "PE": {
+    "name": "Peru",
+    "official": "Republic of Peru",
+    "cap": "Lima",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "604",
+    "ll": [
+      -10,
+      -76
+    ],
+    "area": 1285216,
+    "lang": [
+      "Aymara",
+      "Quechua",
+      "Spanish"
+    ],
+    "cur": [
+      "Peruvian sol"
+    ],
+    "ll2": false
+  },
+  "MK": {
+    "name": "North Macedonia",
+    "official": "Republic of North Macedonia",
+    "cap": "Skopje",
+    "reg": "Europe",
+    "sub": "Southeast Europe",
+    "id": "807",
+    "ll": [
+      41.83333333,
+      22
+    ],
+    "area": 25713,
+    "lang": [
+      "Macedonian"
+    ],
+    "cur": [
+      "denar"
+    ],
+    "ll2": true
+  },
+  "FJ": {
+    "name": "Fiji",
+    "official": "Republic of Fiji",
+    "cap": "Suva",
+    "reg": "Oceania",
+    "sub": "Melanesia",
+    "id": "242",
+    "ll": [
+      -18,
+      175
+    ],
+    "area": 18272,
+    "lang": [
+      "English",
+      "Fijian",
+      "Fiji Hindi"
+    ],
+    "cur": [
+      "Fijian dollar"
+    ],
+    "ll2": false
+  },
+  "LV": {
+    "name": "Latvia",
+    "official": "Republic of Latvia",
+    "cap": "Riga",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "428",
+    "ll": [
+      57,
+      25
+    ],
+    "area": 64559,
+    "lang": [
+      "Latvian"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "NI": {
+    "name": "Nicaragua",
+    "official": "Republic of Nicaragua",
+    "cap": "Managua",
+    "reg": "Americas",
+    "sub": "Central America",
+    "id": "558",
+    "ll": [
+      13,
+      -85
+    ],
+    "area": 130373,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Nicaraguan córdoba"
+    ],
+    "ll2": false
+  },
+  "LA": {
+    "name": "Laos",
+    "official": "Lao People's Democratic Republic",
+    "cap": "Vientiane",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "418",
+    "ll": [
+      18,
+      105
+    ],
+    "area": 236800,
+    "lang": [
+      "Lao"
+    ],
+    "cur": [
+      "Lao kip"
+    ],
+    "ll2": true
+  },
+  "TH": {
+    "name": "Thailand",
+    "official": "Kingdom of Thailand",
+    "cap": "Bangkok",
+    "reg": "Asia",
+    "sub": "South-Eastern Asia",
+    "id": "764",
+    "ll": [
+      15,
+      100
+    ],
+    "area": 513120,
+    "lang": [
+      "Thai"
+    ],
+    "cur": [
+      "Thai baht"
+    ],
+    "ll2": false
+  },
+  "ZA": {
+    "name": "South Africa",
+    "official": "Republic of South Africa",
+    "cap": "Pretoria",
+    "reg": "Africa",
+    "sub": "Southern Africa",
+    "id": "710",
+    "ll": [
+      -29,
+      24
+    ],
+    "area": 1221037,
+    "lang": [
+      "Afrikaans",
+      "English",
+      "Southern Ndebele",
+      "Northern Sotho",
+      "Southern Sotho",
+      "Swazi",
+      "Tswana",
+      "Tsonga",
+      "Venda",
+      "Xhosa",
+      "Zulu"
+    ],
+    "cur": [
+      "South African rand"
+    ],
+    "ll2": false
+  },
+  "TZ": {
+    "name": "Tanzania",
+    "official": "United Republic of Tanzania",
+    "cap": "Dodoma",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "834",
+    "ll": [
+      -6,
+      35
+    ],
+    "area": 945087,
+    "lang": [
+      "English",
+      "Swahili"
+    ],
+    "cur": [
+      "Tanzanian shilling"
+    ],
+    "ll2": false
+  },
+  "BH": {
+    "name": "Bahrain",
+    "official": "Kingdom of Bahrain",
+    "cap": "Manama",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "048",
+    "ll": [
+      26,
+      50.55
+    ],
+    "area": 765,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Bahraini dinar"
+    ],
+    "ll2": false
+  },
+  "PY": {
+    "name": "Paraguay",
+    "official": "Republic of Paraguay",
+    "cap": "Asunción",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "600",
+    "ll": [
+      -23,
+      -58
+    ],
+    "area": 406752,
+    "lang": [
+      "Guaraní",
+      "Spanish"
+    ],
+    "cur": [
+      "Paraguayan guaraní"
+    ],
+    "ll2": true
+  },
+  "BA": {
+    "name": "Bosnia and Herzegovina",
+    "official": "Bosnia and Herzegovina",
+    "cap": "Sarajevo",
+    "reg": "Europe",
+    "sub": "Southeast Europe",
+    "id": "070",
+    "ll": [
+      44,
+      18
+    ],
+    "area": 51209,
+    "lang": [
+      "Bosnian",
+      "Croatian",
+      "Serbian"
+    ],
+    "cur": [
+      "Bosnia and Herzegovina convertible mark"
+    ],
+    "ll2": false
+  },
+  "CV": {
+    "name": "Cape Verde",
+    "official": "Republic of Cabo Verde",
+    "cap": "Praia",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "132",
+    "ll": [
+      16,
+      -24
+    ],
+    "area": 4033,
+    "lang": [
+      "Portuguese"
+    ],
+    "cur": [
+      "Cape Verdean escudo"
+    ],
+    "ll2": false
+  },
+  "KM": {
+    "name": "Comoros",
+    "official": "Union of the Comoros",
+    "cap": "Moroni",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "174",
+    "ll": [
+      -12.16666666,
+      44.25
+    ],
+    "area": 1862,
+    "lang": [
+      "Arabic",
+      "French",
+      "Comorian"
+    ],
+    "cur": [
+      "Comorian franc"
+    ],
+    "ll2": false
+  },
+  "SY": {
+    "name": "Syria",
+    "official": "Syrian Arab Republic",
+    "cap": "Damascus",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "760",
+    "ll": [
+      35,
+      38
+    ],
+    "area": 185180,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Syrian pound"
+    ],
+    "ll2": false
+  },
+  "JO": {
+    "name": "Jordan",
+    "official": "Hashemite Kingdom of Jordan",
+    "cap": "Amman",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "400",
+    "ll": [
+      31,
+      36
+    ],
+    "area": 89342,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Jordanian dinar"
+    ],
+    "ll2": false
+  },
+  "AT": {
+    "name": "Austria",
+    "official": "Republic of Austria",
+    "cap": "Vienna",
+    "reg": "Europe",
+    "sub": "Central Europe",
+    "id": "040",
+    "ll": [
+      47.33333333,
+      13.33333333
+    ],
+    "area": 83871,
+    "lang": [
+      "Austro-Bavarian German"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": true
+  },
+  "PT": {
+    "name": "Portugal",
+    "official": "Portuguese Republic",
+    "cap": "Lisbon",
+    "reg": "Europe",
+    "sub": "Southern Europe",
+    "id": "620",
+    "ll": [
+      39.5,
+      -8
+    ],
+    "area": 92090,
+    "lang": [
+      "Portuguese"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  },
+  "MU": {
+    "name": "Mauritius",
+    "official": "Republic of Mauritius",
+    "cap": "Port Louis",
+    "reg": "Africa",
+    "sub": "Eastern Africa",
+    "id": "480",
+    "ll": [
+      -20.28333333,
+      57.55
+    ],
+    "area": 2040,
+    "lang": [
+      "English",
+      "French",
+      "Mauritian Creole"
+    ],
+    "cur": [
+      "Mauritian rupee"
+    ],
+    "ll2": false
+  },
+  "IN": {
+    "name": "India",
+    "official": "Republic of India",
+    "cap": "New Delhi",
+    "reg": "Asia",
+    "sub": "Southern Asia",
+    "id": "356",
+    "ll": [
+      20,
+      77
+    ],
+    "area": 3287590,
+    "lang": [
+      "English",
+      "Hindi",
+      "Tamil"
+    ],
+    "cur": [
+      "Indian rupee"
+    ],
+    "ll2": false
+  },
+  "YE": {
+    "name": "Yemen",
+    "official": "Republic of Yemen",
+    "cap": "Sana'a",
+    "reg": "Asia",
+    "sub": "Western Asia",
+    "id": "887",
+    "ll": [
+      15,
+      48
+    ],
+    "area": 527968,
+    "lang": [
+      "Arabic"
+    ],
+    "cur": [
+      "Yemeni rial"
+    ],
+    "ll2": false
+  },
+  "VE": {
+    "name": "Venezuela",
+    "official": "Bolivarian Republic of Venezuela",
+    "cap": "Caracas",
+    "reg": "Americas",
+    "sub": "South America",
+    "id": "862",
+    "ll": [
+      8,
+      -66
+    ],
+    "area": 916445,
+    "lang": [
+      "Spanish"
+    ],
+    "cur": [
+      "Venezuelan bolívar soberano"
+    ],
+    "ll2": false
+  },
+  "PG": {
+    "name": "Papua New Guinea",
+    "official": "Independent State of Papua New Guinea",
+    "cap": "Port Moresby",
+    "reg": "Oceania",
+    "sub": "Melanesia",
+    "id": "598",
+    "ll": [
+      -6,
+      147
+    ],
+    "area": 462840,
+    "lang": [
+      "English",
+      "Hiri Motu",
+      "Tok Pisin"
+    ],
+    "cur": [
+      "Papua New Guinean kina"
+    ],
+    "ll2": false
+  },
+  "GA": {
+    "name": "Gabon",
+    "official": "Gabonese Republic",
+    "cap": "Libreville",
+    "reg": "Africa",
+    "sub": "Middle Africa",
+    "id": "266",
+    "ll": [
+      -1,
+      11.75
+    ],
+    "area": 267668,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "Central African CFA franc"
+    ],
+    "ll2": false
+  },
+  "NO": {
+    "name": "Norway",
+    "official": "Kingdom of Norway",
+    "cap": "Oslo",
+    "reg": "Europe",
+    "sub": "Northern Europe",
+    "id": "578",
+    "ll": [
+      62,
+      10
+    ],
+    "area": 323802,
+    "lang": [
+      "Norwegian Nynorsk",
+      "Norwegian Bokmål",
+      "Sami"
+    ],
+    "cur": [
+      "Norwegian krone"
+    ],
+    "ll2": false
+  },
+  "CI": {
+    "name": "Ivory Coast",
+    "official": "Republic of Côte d'Ivoire",
+    "cap": "Yamoussoukro",
+    "reg": "Africa",
+    "sub": "Western Africa",
+    "id": "384",
+    "ll": [
+      8,
+      -5
+    ],
+    "area": 322463,
+    "lang": [
+      "French"
+    ],
+    "cur": [
+      "West African CFA franc"
+    ],
+    "ll2": false
+  },
+  "VC": {
+    "name": "Saint Vincent and the Grenadines",
+    "official": "Saint Vincent and the Grenadines",
+    "cap": "Kingstown",
+    "reg": "Americas",
+    "sub": "Caribbean",
+    "id": "670",
+    "ll": [
+      13.25,
+      -61.2
+    ],
+    "area": 389,
+    "lang": [
+      "English"
+    ],
+    "cur": [
+      "Eastern Caribbean dollar"
+    ],
+    "ll2": false
+  },
+  "AL": {
+    "name": "Albania",
+    "official": "Republic of Albania",
+    "cap": "Tirana",
+    "reg": "Europe",
+    "sub": "Southeast Europe",
+    "id": "008",
+    "ll": [
+      41,
+      20
+    ],
+    "area": 28748,
+    "lang": [
+      "Albanian"
+    ],
+    "cur": [
+      "Albanian lek"
+    ],
+    "ll2": false
+  },
+  "IR": {
+    "name": "Iran",
+    "official": "Islamic Republic of Iran",
+    "cap": "Tehran",
+    "reg": "Asia",
+    "sub": "Southern Asia",
+    "id": "364",
+    "ll": [
+      32,
+      53
+    ],
+    "area": 1648195,
+    "lang": [
+      "Persian (Farsi)"
+    ],
+    "cur": [
+      "Iranian rial"
+    ],
+    "ll2": false
+  },
+  "SM": {
+    "name": "San Marino",
+    "official": "Most Serene Republic of San Marino",
+    "cap": "City of San Marino",
+    "reg": "Europe",
+    "sub": "Southern Europe",
+    "id": "674",
+    "ll": [
+      43.76666666,
+      12.41666666
+    ],
+    "area": 61,
+    "lang": [
+      "Italian"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": true
+  },
+  "CY": {
+    "name": "Cyprus",
+    "official": "Republic of Cyprus",
+    "cap": "Nicosia",
+    "reg": "Europe",
+    "sub": "Southern Europe",
+    "id": "196",
+    "ll": [
+      35,
+      33
+    ],
+    "area": 9251,
+    "lang": [
+      "Greek",
+      "Turkish"
+    ],
+    "cur": [
+      "Euro"
+    ],
+    "ll2": false
+  }
+}
