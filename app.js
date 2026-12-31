@@ -1,4 +1,4 @@
-/* The Daily Class — Interactive Textbook Application */
+/* The Daily Class — Interactive Textbook Application (v2 UX) */
 (() => {
   'use strict';
 
@@ -20,6 +20,7 @@
   let lessonCache = {};
   let worldFeats = null;
   let cur = null;
+  let activeGlossaryMap = {};
 
   let done = store.get('dc-done', {});
   let rate = store.get('dc-rate', 1);
@@ -29,19 +30,41 @@
   let remEnabled = store.get('dc-rem-on', false);
   let deferredInstall = null;
 
+  // Globe interactive state
+  let globeRot = [0, 0];
+  let globeZoomed = false;
+  let globeDrag = null;
+
+  // Calendar filter state
+  let calQuery = '';
+  let calSubj = 'all';
+
+  // Speech state
   const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
   let activeSpeechBtn = null;
+  let speechPaused = false;
 
-  /* ---------- Theme & Reading Size ---------- */
+  // Section observer
+  let secObserver = null;
+
+  /* ---------- Preferences & Layout Measurements ---------- */
+  function syncBarHeight() {
+    const bar = $('.bar');
+    if (bar) document.documentElement.style.setProperty('--bar-h', `${Math.ceil(bar.getBoundingClientRect().height)}px`);
+  }
+
   function applyPrefs() {
     if (themePref === 'auto') document.documentElement.removeAttribute('data-theme');
     else document.documentElement.setAttribute('data-theme', themePref);
     if (sizePref === 'normal') document.documentElement.removeAttribute('data-size');
     else document.documentElement.setAttribute('data-size', sizePref);
-    const ts = $('#themeSel'), ss = $('#sizeSel'), rt = $('#remTime');
+    const ts = $('#themeSel'), ss = $('#sizeSel'), rt = $('#remTime'), tss = $('#ttsSpeedSel');
     if (ts) ts.value = themePref;
     if (ss) ss.value = sizePref;
     if (rt) rt.value = remTime;
+    if (tss) tss.value = String(rate);
+    $$('[data-set-theme]').forEach(b => b.classList.toggle('active', b.dataset.setTheme === themePref));
+    $$('[data-set-size]').forEach(b => b.classList.toggle('active', b.dataset.setSize === sizePref));
     updateNotifUI();
   }
 
@@ -74,27 +97,41 @@
   }
   function lessonWordCount(L) {
     if (!L) return 0;
-    let txt = [];
+    const txt = [];
     const pushBlocks = arr => (arr || []).forEach(b => {
       if (typeof b === 'string') txt.push(b);
       else if (b) { if (b.h) txt.push(b.h); (b.p || []).forEach(p => txt.push(p)); }
     });
-    if (L.country) { txt.push(L.country.lede); pushBlocks(L.country.sections || L.country.body); }
-    if (L.main) { txt.push(L.main.lede); pushBlocks(L.main.sections || L.main.body); }
-    if (L.onthisday) { txt.push(L.onthisday.title, L.onthisday.text); }
-    if (L.tryIt) { txt.push(L.tryIt.title, L.tryIt.prompt, ...(L.tryIt.steps || [])); }
+    if (L.country) {
+      txt.push(L.country.lede);
+      pushBlocks(L.country.sections || L.country.body);
+      (L.country.glossary || []).forEach(g => txt.push(g[0], g[1]));
+    }
+    if (L.main) {
+      txt.push(L.main.lede);
+      pushBlocks(L.main.sections || L.main.body);
+      (L.main.glossary || []).forEach(g => txt.push(g[0], g[1]));
+    }
+    if (L.onthisday) txt.push(L.onthisday.title, L.onthisday.text);
+    (L.media || []).forEach(m => { if (m.watchFor) txt.push(m.watchFor); });
+    if (L.tryIt) txt.push(L.tryIt.title, L.tryIt.prompt, ...(L.tryIt.steps || []));
     return countWords(txt.join(' '));
   }
 
-  /* ---------- Speech Synthesis ---------- */
+  /* ---------- Floating Read-Aloud Speech ---------- */
   function stopSpeech() {
     if (!canSpeak) return;
     try { speechSynthesis.cancel(); } catch {}
+    speechPaused = false;
     if (activeSpeechBtn) {
       activeSpeechBtn.classList.remove('speaking');
       activeSpeechBtn.textContent = '▶ Listen';
       activeSpeechBtn = null;
     }
+    const bar = $('#ttsBar');
+    if (bar) bar.hidden = true;
+    const pb = $('#ttsPauseBtn');
+    if (pb) pb.textContent = '❚❚ Pause';
   }
   function speakEl(id, btn) {
     if (!canSpeak) return;
@@ -108,15 +145,19 @@
     u.rate = rate;
     u.lang = 'en-US';
     u.onend = u.onerror = () => {
-      if (activeSpeechBtn === btn) {
-        btn.classList.remove('speaking');
-        btn.textContent = '▶ Listen';
-        activeSpeechBtn = null;
-      }
+      if (activeSpeechBtn === btn) stopSpeech();
     };
     activeSpeechBtn = btn;
+    speechPaused = false;
     btn.classList.add('speaking');
     btn.textContent = '❚❚ Playing…';
+    const labelMap = { countryTxt: 'Reading Country', mainTxt: 'Reading Lesson', otdTxt: 'On This Day' };
+    const lbl = $('#ttsLabel');
+    if (lbl) lbl.textContent = labelMap[id] || 'Reading aloud';
+    const bar = $('#ttsBar');
+    if (bar) bar.hidden = false;
+    const pb = $('#ttsPauseBtn');
+    if (pb) pb.textContent = '❚❚ Pause';
     try { speechSynthesis.speak(u); } catch { stopSpeech(); }
   }
   const speechBar = id => canSpeak
@@ -140,7 +181,17 @@
     });
   }
 
-  /* ---------- Orthographic Globe ---------- */
+  /* ---------- Interactive Orthographic Globe ---------- */
+  function centerGlobeOn(code) {
+    const c = COUNTRIES[code];
+    if (!c) return;
+    const [lat, lon] = c.ll;
+    globeRot = [-lon, -lat];
+    globeZoomed = false;
+    const zb = $('#globeZoomBtn');
+    if (zb) { zb.setAttribute('aria-pressed', 'false'); zb.textContent = 'Zoom in'; }
+    drawGlobe(code);
+  }
   function drawGlobe(code) {
     const box = $('#globe');
     const cap = $('#globeCap');
@@ -150,12 +201,18 @@
     const H0 = box.clientHeight || 380;
     const S = Math.min(W0, H0);
     const [lat, lon] = c.ll;
-    const proj = d3.geoOrthographic().scale(S / 2 - 10).translate([W0 / 2, H0 / 2]).rotate([-lon, -lat]).clipAngle(90);
+    const scaleFactor = globeZoomed ? 1.85 : 1;
+    const proj = d3.geoOrthographic()
+      .scale((S / 2 - 10) * scaleFactor)
+      .translate([W0 / 2, H0 / 2])
+      .rotate(globeRot)
+      .clipAngle(90);
     const path = d3.geoPath(proj);
     const grat = d3.geoGraticule10();
 
     let s = `<svg viewBox="0 0 ${W0} ${H0}" aria-hidden="true">
       <defs>
+        <clipPath id="globeClip"><circle cx="${W0 / 2}" cy="${H0 / 2}" r="${S / 2 - 4}"/></clipPath>
         <radialGradient id="gShade" cx="35%" cy="30%">
           <stop offset="0" stop-color="#ffffff" stop-opacity=".26"/>
           <stop offset=".58" stop-color="#ffffff" stop-opacity="0"/>
@@ -163,8 +220,9 @@
         </radialGradient>
       </defs>
       <ellipse cx="${W0 / 2}" cy="${H0 / 2 + S / 2 - 6}" rx="${S * .31}" ry="${S * .028}" fill="#000" opacity=".22"/>
-      <path d="${path({ type: 'Sphere' })}" fill="var(--sea)" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>
-      <path d="${path(grat)}" fill="none" stroke="rgba(255,255,255,.15)" stroke-width=".8"/>`;
+      <g clip-path="url(#globeClip)">
+        <path d="${path({ type: 'Sphere' })}" fill="var(--sea)" stroke="rgba(255,255,255,.5)" stroke-width="1.5"/>
+        <path d="${path(grat)}" fill="none" stroke="rgba(255,255,255,.15)" stroke-width=".8"/>`;
 
     let area = 0;
     if (worldFeats) {
@@ -176,8 +234,10 @@
         s += `<path d="${p}" fill="${me ? '#e4472b' : 'var(--land)'}" stroke="${me ? '#fff' : 'rgba(13,30,90,.35)'}" stroke-width="${me ? 1.5 : .45}"/>`;
       }
     }
-    const pt = proj([lon, lat]);
-    const isSmall = area < 160;
+    // Check if target is on the visible hemisphere
+    const dist = d3.geoDistance([lon, lat], [-globeRot[0], -globeRot[1]]);
+    const pt = dist < Math.PI / 2 ? proj([lon, lat]) : null;
+    const isSmall = area < 160 * scaleFactor;
     if (pt && isSmall) {
       s += `<circle cx="${pt[0]}" cy="${pt[1]}" r="16" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/>
             <circle cx="${pt[0]}" cy="${pt[1]}" r="16" fill="none" stroke="#e4472b" stroke-width="3"/>
@@ -194,9 +254,30 @@
         <text x="${lx}" y="${ly + 3}" text-anchor="middle" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="13.5" fill="#161a23">${label}</text>
       </g>`;
     }
-    box.innerHTML = fixSvg(s + '</svg>');
-    box.setAttribute('aria-label', `Globe centered on ${c.name}`);
-    if (cap) cap.textContent = `Fig. 1 · ${c.name} (${lat.toFixed(1)}°, ${lon.toFixed(1)}°) — ${c.sub || c.reg}`;
+    s += `</g><circle cx="${W0 / 2}" cy="${H0 / 2}" r="${S / 2 - 10}" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/></svg>`;
+    box.innerHTML = fixSvg(s);
+    box.setAttribute('aria-label', `Interactive globe centered on ${c.name}. Drag to rotate.`);
+    if (cap) cap.textContent = `Fig. 1 · ${c.name} (${lat.toFixed(1)}°, ${lon.toFixed(1)}°) — drag globe to spin`;
+  }
+
+  function bindGlobeDrag() {
+    const box = $('#globe');
+    if (!box) return;
+    box.addEventListener('pointerdown', e => {
+      globeDrag = { x: e.clientX, y: e.clientY, r: [...globeRot] };
+      box.setPointerCapture(e.pointerId);
+    });
+    box.addEventListener('pointermove', e => {
+      if (!globeDrag || !cur || !byDate[cur]) return;
+      const sens = globeZoomed ? 0.22 : 0.4;
+      const dx = e.clientX - globeDrag.x;
+      const dy = e.clientY - globeDrag.y;
+      globeRot = [globeDrag.r[0] + dx * sens, Math.max(-85, Math.min(85, globeDrag.r[1] - dy * sens))];
+      drawGlobe(byDate[cur].c);
+    });
+    const end = () => { globeDrag = null; };
+    box.addEventListener('pointerup', end);
+    box.addEventListener('pointercancel', end);
   }
 
   /* ---------- Timeline Figure ---------- */
@@ -220,18 +301,16 @@
     if (!fig || !Array.isArray(fig.items) || !fig.items.length || !window.d3) return '';
     const vals = fig.items.map(d => Number(d[1]));
     const mode = fig.mode || 'ce';
-    let sc;
-    if (fig.log) sc = d3.scaleLog().domain([Math.max(1e-6, d3.min(vals)), d3.max(vals)]).range([3, 97]);
-    else sc = d3.scaleLinear().domain(d3.extent(vals)).range([3, 97]);
+    const sc = fig.log
+      ? d3.scaleLog().domain([Math.max(1e-6, d3.min(vals)), d3.max(vals)]).range([3, 97])
+      : d3.scaleLinear().domain(d3.extent(vals)).range([3, 97]);
     const invert = mode === 'bp';
     const pos = v => invert ? 100 - sc(v) : sc(v);
     let ticks = '';
     if (fig.log) {
       const lo = Math.ceil(Math.log10(Math.max(1e-6, d3.min(vals))));
       const hi = Math.floor(Math.log10(d3.max(vals)));
-      for (let k = lo; k <= hi; k++) {
-        ticks += `<span class="tl-tick" style="left:${pos(10 ** k)}%"></span>`;
-      }
+      for (let k = lo; k <= hi; k++) ticks += `<span class="tl-tick" style="left:${pos(10 ** k)}%"></span>`;
     }
     return `
       <figure class="plate">
@@ -252,14 +331,34 @@
       </figure>`;
   }
 
-  /* ---------- Render Helpers ---------- */
-  function renderBlocks(blocks) {
+  /* ---------- Inline Glossary Term Highlighter (XSS-safe) ---------- */
+  function escapeRegex(s) {
+    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+  function highlightTerms(escapedText, glossaryList, seenSet) {
+    if (!glossaryList || !glossaryList.length) return escapedText;
+    let out = escapedText;
+    for (const [term, def] of glossaryList) {
+      const base = term.split('(')[0].split('/')[0].trim();
+      if (base.length < 3 || seenSet.has(base.toLowerCase())) continue;
+      const re = new RegExp(`\\b(${escapeRegex(esc(base))})\\b`, 'i');
+      if (re.test(out)) {
+        seenSet.add(base.toLowerCase());
+        activeGlossaryMap[base.toLowerCase()] = { term, def };
+        out = out.replace(re, `<button type="button" class="term-ref" data-term="${esc(base.toLowerCase())}">$1</button>`);
+      }
+    }
+    return out;
+  }
+
+  function renderBlocks(blocks, glossaryList = []) {
     if (!Array.isArray(blocks)) return '';
+    const seen = new Set();
     return blocks.map(b => {
-      if (typeof b === 'string') return `<p>${esc(b)}</p>`;
+      if (typeof b === 'string') return `<p>${highlightTerms(esc(b), glossaryList, seen)}</p>`;
       let out = '';
       if (b.h) out += `<h3>${esc(b.h)}</h3>`;
-      (b.p || []).forEach(p => { out += `<p>${esc(p)}</p>`; });
+      (b.p || []).forEach(p => { out += `<p>${highlightTerms(esc(p), glossaryList, seen)}</p>`; });
       return out;
     }).join('');
   }
@@ -315,6 +414,7 @@
         ${m.watchFor ? `<div class="watch-for"><b>What to ${hasAudio || kind === 'Audio' || kind === 'Podcast' ? 'listen' : 'watch'} for:</b> ${esc(m.watchFor)}</div>` : ''}
         <div class="media-foot">
           <a href="${esc(m.url || (hasYT ? 'https://www.youtube.com/watch?v=' + m.youtubeId : '#'))}" target="_blank" rel="noopener">Open on original site ↗</a>
+          ${hasYT ? `<span class="vid-hint"> · Plays inline</span>` : ''}
         </div>
       </div>
     </article>`;
@@ -330,10 +430,41 @@
     'Philosophy & Ideas': t => [['Stanford Encyclopedia', 'https://plato.stanford.edu/search/searcher.py?query=' + qEnc(t)], ['Internet Encyclopedia of Philosophy', 'https://iep.utm.edu/?s=' + qEnc(t)], ['Crash Course Philosophy', 'https://www.youtube.com/results?search_query=' + qEnc('Crash Course Philosophy ' + t)]]
   };
 
-  /* ---------- Interactive Activities ---------- */
+  /* ---------- Interactive Activities (with Persistence) ---------- */
   let fcState = { list: [], idx: 0, flipped: false, mastered: new Set() };
   let dndState = { items: [], checked: false };
   let mapqState = { qs: [], idx: 0, score: 0, answered: false };
+
+  function updateFinishChecklist() {
+    const box = $('#finChecks');
+    const L = lessonCache[cur];
+    if (!box || !L) return;
+    const fcTotal = (L.flashcards || []).length;
+    const fcDone = store.get('dc-fc-' + cur, []).length >= fcTotal && fcTotal > 0;
+    const tlDone = !!store.get('dc-tl-done-' + cur, false);
+    const mqBest = store.get('dc-map-score-' + cur, null);
+    const mqDone = mqBest !== null;
+    const qBest = store.get('dc-qbest-' + cur, null);
+    const qDone = qBest !== null;
+    const tiyDone = !!store.get('dc-tiy-' + cur, false);
+    const nbDone = countWords(store.get('dc-nb-' + cur, '')) > 0;
+
+    if (fcDone) markTabDone('tab-flash');
+    if (tlDone) markTabDone('tab-timeline');
+    if (mqDone) markTabDone('tab-map');
+    if (qDone) markTabDone('tab-quiz');
+    if (tiyDone) markTabDone('tab-tiy');
+
+    const pills = [
+      ['Flashcards', fcDone],
+      ['Timeline', tlDone],
+      [mqDone ? `Map ${mqBest}/${(L.mapQuiz || []).length}` : 'Map Quiz', mqDone],
+      [qDone ? `Quiz ${qBest}/${(L.quiz || []).length}` : '10-Q Quiz', qDone],
+      ['Exercise', tiyDone],
+      ['Notebook', nbDone]
+    ];
+    box.innerHTML = pills.map(([lbl, ok]) => `<span class="fin-pill${ok ? ' ok' : ''}">${ok ? '✓ ' : ''}${esc(lbl)}</span>`).join('');
+  }
 
   function mountFlashcards(cards) {
     if (!cards || !cards.length) return;
@@ -349,7 +480,7 @@
     box.innerHTML = `
       <div class="fc-wrap">
         <div class="fc-stage">
-          <div class="fc-card${fcState.flipped ? ' flipped' : ''}" id="fcCard" role="button" tabindex="0" aria-label="Flashcard. Press Enter or click to flip.">
+          <div class="fc-card${fcState.flipped ? ' flipped' : ''}" id="fcCard" role="button" tabindex="0" aria-label="Flashcard. Press Space or click to flip.">
             <div class="fc-face fc-front">
               <span class="fc-tag">${esc(card.tag || 'Term')}</span>
               <span class="fc-counter">${fcState.idx + 1} / ${fcState.list.length}</span>
@@ -387,12 +518,12 @@
   function mountTimelineActivity(tl) {
     if (!tl || !Array.isArray(tl.events) || !tl.events.length) return;
     const correct = tl.events.map((e, i) => ({ ...e, order: i }));
-    let shuffled = shuffleArr(correct);
-    // Guarantee not already solved
-    if (shuffled.every((e, i) => e.order === i) && shuffled.length > 1) {
-      [shuffled[0], shuffled[1]] = [shuffled[1], shuffled[0]];
+    const solvedBefore = !!store.get('dc-tl-done-' + cur, false);
+    let items = solvedBefore ? correct : shuffleArr(correct);
+    if (!solvedBefore && items.every((e, i) => e.order === i) && items.length > 1) {
+      [items[0], items[1]] = [items[1], items[0]];
     }
-    dndState = { items: shuffled, checked: false, prompt: tl.prompt || 'Arrange these events from earliest (top) to latest (bottom).' };
+    dndState = { items, checked: solvedBefore, prompt: tl.prompt || 'Arrange these events from earliest (top) to latest (bottom).' };
     paintDnd();
   }
   function paintDnd() {
@@ -430,16 +561,16 @@
       if (fb) fb.textContent = right === dndState.items.length
         ? `Perfect! All ${right} events are in chronological order.`
         : `${right} of ${dndState.items.length} events are in the exact right position. Green = correct, red = try moving.`;
-      if (right === dndState.items.length) markTabDone('tab-timeline');
+      if (right === dndState.items.length) {
+        store.set('dc-tl-done-' + cur, true);
+        markTabDone('tab-timeline');
+        updateFinishChecklist();
+      }
     }
 
-    // Bind HTML5 drag and drop
     let dragIdx = null;
     $$('#dndList .dnd-item').forEach(li => {
-      li.addEventListener('dragstart', () => {
-        dragIdx = Number(li.dataset.dndIdx);
-        li.classList.add('dragging');
-      });
+      li.addEventListener('dragstart', () => { dragIdx = Number(li.dataset.dndIdx); li.classList.add('dragging'); });
       li.addEventListener('dragend', () => li.classList.remove('dragging'));
       li.addEventListener('dragover', e => { e.preventDefault(); li.classList.add('over'); });
       li.addEventListener('dragleave', () => li.classList.remove('over'));
@@ -467,7 +598,10 @@
     const box = $('#mapqArea');
     if (!box || !mapqState.qs.length) return;
     if (mapqState.idx >= mapqState.qs.length) {
+      const prev = store.get('dc-map-score-' + cur, 0);
+      if (prev === null || mapqState.score > prev) store.set('dc-map-score-' + cur, mapqState.score);
       markTabDone('tab-map');
+      updateFinishChecklist();
       box.innerHTML = `<div class="mapq-box">
         <h4>Map quiz complete!</h4>
         <p class="mapq-score">You found ${mapqState.score} of ${mapqState.qs.length} places on the first click.</p>
@@ -500,8 +634,6 @@
     }
     const W = wrap.clientWidth || 780;
     const H = Math.round(W / 2);
-    // Focus projection gently around target's region if zoom requested, else full world
-    const [tLat, tLon] = target ? target.ll : [0, 0];
     const proj = d3.geoNaturalEarth1().fitExtent([[10, 10], [W - 10, H - 10]], { type: 'Sphere' });
     const path = d3.geoPath(proj);
     const idToCode = {};
@@ -518,11 +650,9 @@
       .attr('data-cc', d => idToCode[String(d.id)] || '')
       .on('click', function(ev, d) {
         if (mapqState.answered) return;
-        const clickedCC = idToCode[String(d.id)];
-        handleMapAnswer(clickedCC, d, this);
+        handleMapAnswer(idToCode[String(d.id)], this);
       });
 
-    // If target is tiny (island/microstate), draw subtle clickable target pin options from all quiz codes + nearby decoy pins so it's actually clickable!
     const targetFeat = worldFeats.find(f => String(f.id) === String(target?.id));
     if (!targetFeat || path.area(targetFeat) < 35) {
       const candidates = [...new Set([q.code, ...(q.pins || [])])].filter(c => COUNTRIES[c]);
@@ -538,12 +668,12 @@
           .attr('data-pin', cc)
           .on('click', function() {
             if (mapqState.answered) return;
-            handleMapAnswer(cc, null, this);
+            handleMapAnswer(cc, this);
           });
       });
     }
 
-    function handleMapAnswer(clickedCC, feat, el) {
+    function handleMapAnswer(clickedCC, el) {
       mapqState.answered = true;
       const fb = $('#mapqFeedback');
       const ok = clickedCC === q.code;
@@ -555,7 +685,6 @@
       } else {
         const wrongName = clickedCC && COUNTRIES[clickedCC] ? COUNTRIES[clickedCC].name : 'another territory';
         if (el) d3.select(el).attr('fill', '#e4472b');
-        // Highlight actual target
         svg.selectAll('[data-cc="' + q.code + '"]').attr('fill', '#15803d');
         svg.selectAll('[data-pin="' + q.code + '"]').attr('fill', '#15803d').attr('fill-opacity', 0.9);
         const [la, lo] = target ? target.ll : [0, 0];
@@ -575,15 +704,73 @@
     }
   }
 
+  function restoreQuizAnswers(L) {
+    const saved = store.get('dc-quizans-' + cur, {});
+    const quiz = L.quiz || [];
+    let answeredCount = 0;
+    let rightCount = 0;
+    quiz.forEach((qObj, qi) => {
+      if (saved[qi] == null) return;
+      const oi = Number(saved[qi]);
+      const box = document.querySelector(`.quiz-item[data-qi="${qi}"]`);
+      if (!box) return;
+      const isOk = oi === qObj.answer;
+      box.dataset.answered = isOk ? '1' : '0';
+      answeredCount++;
+      if (isOk) rightCount++;
+      box.querySelectorAll('.opts button').forEach((b, j) => {
+        if (j === qObj.answer) b.classList.add('ok');
+        else if (j === oi) b.classList.add('no');
+      });
+      const why = box.querySelector('.why');
+      if (why) {
+        why.hidden = false;
+        why.innerHTML = `<strong>${isOk ? 'Correct.' : 'Not quite.'}</strong> ${esc(qObj.explanation)}`;
+      }
+    });
+    if (answeredCount === quiz.length && quiz.length > 0) {
+      const sb = $('#quizScore');
+      if (sb) {
+        sb.hidden = false;
+        sb.innerHTML = `<span>You scored ${rightCount} out of ${quiz.length}.</span><button type="button" id="quizRetry">Retry quiz</button>`;
+      }
+      markTabDone('tab-quiz');
+    }
+  }
+
   function markTabDone(tabId) {
     const t = document.getElementById(tabId);
     if (t) t.classList.add('done');
+  }
+
+  /* ---------- Sticky Section ScrollSpy ---------- */
+  function setupSectionObserver() {
+    if (secObserver) secObserver.disconnect();
+    const sections = $$('main section[id]');
+    if (!sections.length || !('IntersectionObserver' in window)) return;
+    secObserver = new IntersectionObserver(entries => {
+      const visible = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+      if (!visible.length) return;
+      const id = visible[0].target.id;
+      $$('#plan a').forEach(a => {
+        const hit = a.dataset.jump === id;
+        a.classList.toggle('active', hit);
+        if (hit && a.scrollIntoView) {
+          a.scrollIntoView({ behavior: 'auto', block: 'nearest', inline: 'nearest' });
+        }
+      });
+    }, { rootMargin: '-28% 0px -60% 0px', threshold: 0 });
+    sections.forEach(s => secObserver.observe(s));
   }
 
   /* ---------- Main Render ---------- */
   async function render() {
     if (!cur || !byDate[cur]) return;
     stopSpeech();
+    activeGlossaryMap = {};
+    const termPop = $('#termPop');
+    if (termPop) termPop.hidden = true;
+
     const day = byDate[cur];
     const c = COUNTRIES[day.c];
     const isPublished = PUBLISHED.has(cur);
@@ -615,15 +802,14 @@
     ].filter(Boolean).map(([t, cls]) => `<span class="chip ${cls}">${esc(t)}</span>`).join('');
     document.title = `Day ${day.n}: ${c.name} — ${L ? L.main.title : day.topic} | The Daily Class`;
 
-    const pBanner = $('#previewBanner');
-    pBanner.hidden = !!L;
+    $('#previewBanner').hidden = !!L;
 
     const planItems = L
       ? [['s1', '1 Country', 10], ['s2', '2 ' + day.t, 18], ['s3', '3 Gallery', 5], ['s4', '4 On this day', 4], ['s5', '5 Watch & listen', 12], ['s6', '6 Activities', 10], ['s7', '7 Notebook', 5], ['s8', '8 Sources', 0]]
       : [['s1', '1 Country', 10], ['s2', '2 ' + day.t, 25], ['s4', '3 On this day', 10], ['s7', '4 Notebook', 5]];
     $('#plan').innerHTML = planItems.map(([id, lbl, m]) =>
       `<a href="#${id}" data-jump="${id}">${esc(lbl)}${m ? ` <span>· ${m}m</span>` : ''}</a>`
-    ).join('') + `<a href="#sFinish" data-jump="sFinish" class="plan-done">${done[cur] ? '✓ Finished' : 'Mark finished'}</a>`;
+    ).join('') + `<a href="#sFinish" data-jump="sFinish" class="plan-done">${done[cur] ? '✓ Finished' : 'Finish'}</a>`;
 
     let h = '';
 
@@ -640,14 +826,14 @@
               ${(K.facts || []).map(([k, v, src]) => `<tr><td>${esc(k)}</td><td>${esc(v)}${src ? `<small>${esc(src)}</small>` : ''}</td></tr>`).join('')}
             </table>
           </div>
-          ${K.note ? `<div class="note"><b>Atlas note</b>${esc(K.note)}</div>` : `<div class="note"><b>Fig. 1</b>The globe above is centered on ${esc(c.name)}. Small nations and islands are ringed in vermilion.</div>`}
+          ${K.note ? `<div class="note"><b>Atlas note</b>${esc(K.note)}</div>` : `<div class="note"><b>Fig. 1</b>The globe above is centered on ${esc(c.name)}. Drag it to explore, or tap Zoom in.</div>`}
           ${renderGlossary(K.glossary)}
         </aside>
         <h2>${esc(c.official || c.name)}</h2>
         <p class="lede">${esc(K.lede)}</p>
         ${speechBar('countryTxt')}
         ${K.photo ? renderPhotoPlate(K.photo, true) : ''}
-        <div class="txt dropcap" id="countryTxt">${renderBlocks(K.sections || K.body)}</div>
+        <div class="txt dropcap" id="countryTxt">${renderBlocks(K.sections || K.body, K.glossary)}</div>
       </section>`;
     } else {
       const qf = [
@@ -685,7 +871,7 @@
         <h2>${esc(M.title)}</h2>
         <p class="lede">${esc(M.lede)}</p>
         ${speechBar('mainTxt')}
-        <div class="txt dropcap" id="mainTxt">${renderBlocks(M.sections || M.body)}</div>
+        <div class="txt dropcap" id="mainTxt">${renderBlocks(M.sections || M.body, M.glossary)}</div>
         ${M.timeline ? renderTimelineFig(M.timeline) : ''}
       </section>`;
 
@@ -698,8 +884,6 @@
           <p class="lede">Public-domain and open-access plates from Wikimedia Commons and museum collections. Click any plate to inspect it closely.</p>
           <div class="gallery">${photos.map(p => renderPhotoPlate(p, false)).join('')}</div>
         </section>`;
-      } else {
-        h += `<section class="ch wide" id="s3"><div class="num">Section 3 · Visual Archive</div><p class="lede">Photos for this chapter are shown inline above.</p></section>`;
       }
 
       // Section 4: On this day
@@ -757,8 +941,8 @@
 
         <div class="act-panel" id="pan-quiz" role="tabpanel" aria-labelledby="tab-quiz">
           <div class="quiz-head">
-            <span class="sans" style="color:var(--mute)">${quiz.length} questions · Instant explanations after each answer</span>
-            ${savedBest !== null ? `<span class="sans" style="font-weight:700;color:var(--green)">Best score: ${savedBest}/${quiz.length}</span>` : ''}
+            <span class="sans" style="color:var(--mute)">${quiz.length} questions · Instant explanations (progress saved)</span>
+            ${savedBest !== null ? `<span class="sans" id="quizBestLabel" style="font-weight:700;color:var(--green)">Best score: ${savedBest}/${quiz.length}</span>` : '<span class="sans" id="quizBestLabel" style="font-weight:700;color:var(--green)"></span>'}
           </div>
           <div id="quizList">
             ${quiz.map((x, i) => `
@@ -791,7 +975,7 @@
       h += `<section class="ch wide" id="s2">
         <div class="num">Section 2 · ${esc(day.t)} (Preview)</div>
         <h2>${esc(day.topic)}</h2>
-        <div class="soon">The full 2,000–3,000 word chapter, verified photos, embedded videos, flashcards, timeline challenge, map quiz, and 10-question quiz will publish automatically during the weekly update before ${md}.</div>
+        <div class="soon">The full chapter, verified photos, embedded videos, flashcards, timeline challenge, map quiz, and 10-question quiz will publish automatically during the weekly update before ${md}.</div>
         <div class="links">
           ${(trackLinks[day.t] ? trackLinks[day.t](day.topic) : []).map(([lbl, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(lbl)} ↗</a>`).join('')}
           <a href="https://www.britannica.com/search?query=${qEnc(day.topic)}" target="_blank" rel="noopener">Britannica ↗</a>
@@ -838,11 +1022,12 @@
       </section>`;
     }
 
-    // Finish Band
+    // Finish Band with mini checklist
     h += `<section class="finish-band" id="sFinish" aria-label="Lesson completion">
       <div>
         <h2>${done[cur] ? 'Chapter complete!' : 'Finished today’s class?'}</h2>
         <p>${done[cur] ? `Great work — you’ve finished ${finCount} of 365 days this year.` : `Mark Day ${day.n} (${esc(c.name)}) as complete to update your calendar and streak.`}</p>
+        ${L ? `<div class="fin-checks" id="finChecks"></div>` : ''}
       </div>
       <div class="tools" style="margin:0">
         <button type="button" class="done-btn${done[cur] ? ' on' : ''}" id="markDoneBtn">${done[cur] ? '✓ Finished' : 'Mark as finished'}</button>
@@ -861,12 +1046,14 @@
         store.set('dc-nb-' + cur, nb.value);
         const nw = $('#nbWords');
         if (nw) nw.textContent = `${countWords(nb.value)} words · Saved locally`;
+        updateFinishChecklist();
       });
     }
     if (L) {
       mountFlashcards(L.flashcards);
       mountTimelineActivity(L.timelineQuiz);
       mountMapQuiz(L.mapQuiz, day.c);
+      restoreQuizAnswers(L);
       const tc = $('#tiyCheck');
       if (tc) {
         if (tc.checked) markTabDone('tab-tiy');
@@ -874,11 +1061,15 @@
           store.set('dc-tiy-' + cur, tc.checked);
           if (tc.checked) markTabDone('tab-tiy');
           else $('#tab-tiy')?.classList.remove('done');
+          updateFinishChecklist();
         });
       }
+      updateFinishChecklist();
     }
 
-    drawGlobe(day.c);
+    centerGlobeOn(day.c);
+    syncBarHeight();
+    setupSectionObserver();
     updateScrollBar();
   }
 
@@ -899,11 +1090,12 @@
     return m && byDate[m[1]] ? m[1] : null;
   }
 
-  /* ---------- Year Calendar ---------- */
+  /* ---------- Searchable & Filterable Year Calendar ---------- */
   function buildCalendar() {
     const fin = Object.keys(done).length;
     const pub = PUBLISHED.size;
     const prev = DAYS.length - pub;
+    const q = calQuery.trim().toLowerCase();
     $('#calStats').innerHTML = `
       <span>✓ ${fin} finished</span>
       <span>● ${pub} full lessons ready</span>
@@ -922,9 +1114,21 @@
         const d = `${m}-${String(k).padStart(2, '0')}`;
         const D = byDate[d];
         if (!D) { cells += '<span></span>'; continue; }
-        const cls = [PUBLISHED.has(d) ? 'has' : '', done[d] ? 'd' : '', d === cur ? 'cur' : ''].filter(Boolean).join(' ');
+        const cName = COUNTRIES[D.c]?.name || '';
+        const subjMatch = calSubj === 'all' || D.t === calSubj;
+        const textMatch = !q || cName.toLowerCase().includes(q) || D.topic.toLowerCase().includes(q) || D.t.toLowerCase().includes(q) || String(D.n) === q;
+        const filtering = calSubj !== 'all' || !!q;
+        const isHit = filtering && subjMatch && textMatch;
+        const isDim = filtering && !isHit;
+        const cls = [
+          PUBLISHED.has(d) ? 'has' : '',
+          done[d] ? 'd' : '',
+          d === cur ? 'cur' : '',
+          isHit ? 'match' : '',
+          isDim ? 'dim' : ''
+        ].filter(Boolean).join(' ');
         const statusLabel = done[d] ? 'Finished' : PUBLISHED.has(d) ? 'Full lesson ready' : 'Preview';
-        cells += `<button type="button" data-go="${d}" class="${cls}" title="Day ${D.n} · ${esc(COUNTRIES[D.c].name)} · ${esc(D.t)}: ${esc(D.topic)} (${statusLabel})">${k}</button>`;
+        cells += `<button type="button" data-go="${d}" class="${cls}" title="Day ${D.n} · ${esc(cName)} · ${esc(D.t)}: ${esc(D.topic)} (${statusLabel})">${k}</button>`;
       }
       html += `<div class="mo"><h3>${name}</h3><div class="grid7">${cells}</div></div>`;
     }
@@ -961,7 +1165,7 @@
     }
     btn.textContent = remEnabled ? 'Disable' : 'Enable';
     st.textContent = remEnabled
-      ? `Enabled for ${remTime} daily (when browser is running). For guaranteed phone alerts, also download the .ics file above.`
+      ? `Enabled for ${remTime} daily (when browser is running). For guaranteed phone alerts, download the .ics file above.`
       : 'Optional alert while the browser is running. For guaranteed phone alerts, download the .ics file above.';
   }
   setInterval(() => {
@@ -990,6 +1194,24 @@
 
   /* ---------- Event Delegation ---------- */
   document.addEventListener('click', e => {
+    // Close reader popover when clicking outside
+    const rp = $('#readerPop');
+    if (rp && !rp.hidden && !e.target.closest('#readerPop') && !e.target.closest('#readerBtn')) {
+      rp.hidden = true;
+    }
+
+    // Inline glossary popover trigger
+    const tr = e.target.closest('[data-term]');
+    if (tr) {
+      const info = activeGlossaryMap[tr.dataset.term];
+      if (info) {
+        $('#termPopTitle').textContent = info.term;
+        $('#termPopBody').textContent = info.def;
+        $('#termPop').hidden = false;
+      }
+      return;
+    }
+
     // Jump links
     const j = e.target.closest('[data-jump]');
     if (j) {
@@ -1009,13 +1231,13 @@
       return;
     }
 
-    // YouTube facade -> inline iframe
+    // YouTube facade -> inline iframe WITH referrerpolicy="strict-origin-when-cross-origin"
     const ytBtn = e.target.closest('.video-facade');
     if (ytBtn) {
       const box = ytBtn.closest('.video-box');
       const vid = box.dataset.ytId;
       const title = box.dataset.ytTitle || 'Video';
-      box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(vid)}?autoplay=1&rel=0" title="${esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+      box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(vid)}?autoplay=1&rel=0" title="${esc(title)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
       return;
     }
 
@@ -1029,8 +1251,25 @@
     const btn = e.target.closest('button');
     if (!btn) return;
 
+    // Quick reader theme / size
+    if (btn.dataset.setTheme) { themePref = btn.dataset.setTheme; store.set('dc-theme', themePref); applyPrefs(); return; }
+    if (btn.dataset.setSize) { sizePref = btn.dataset.setSize; store.set('dc-size', sizePref); applyPrefs(); return; }
+
+    // Calendar subject filter
+    if (btn.dataset.subj) {
+      calSubj = btn.dataset.subj;
+      $$('#calFilters button').forEach(b => b.classList.toggle('active', b === btn));
+      buildCalendar();
+      return;
+    }
+
     if (btn.dataset.say) { speakEl(btn.dataset.say, btn); return; }
-    if (btn.hasAttribute('data-stop')) { stopSpeech(); return; }
+    if (btn.hasAttribute('data-stop') || btn.id === 'ttsStopBtn') { stopSpeech(); return; }
+    if (btn.id === 'ttsPauseBtn' && canSpeak) {
+      if (speechPaused) { try { speechSynthesis.resume(); } catch {} speechPaused = false; btn.textContent = '❚❚ Pause'; }
+      else { try { speechSynthesis.pause(); } catch {} speechPaused = true; btn.textContent = '▶ Resume'; }
+      return;
+    }
     if (btn.dataset.go) { $('#calDlg').close(); go(btn.dataset.go); return; }
 
     // Activity tabs
@@ -1054,6 +1293,7 @@
       else fcState.mastered.add(id);
       store.set('dc-fc-' + cur, [...fcState.mastered]);
       if (fcState.mastered.size === fcState.list.length) markTabDone('tab-flash');
+      updateFinishChecklist();
       paintFlashcard();
       return;
     }
@@ -1071,7 +1311,7 @@
     }
     if (btn.id === 'dndCheck') { dndState.checked = true; paintDnd(); return; }
     if (btn.id === 'dndReveal') { dndState.items.sort((a, b) => a.order - b.order); dndState.checked = true; paintDnd(); return; }
-    if (btn.id === 'dndReset') { dndState.items = shuffleArr(dndState.items); dndState.checked = false; paintDnd(); return; }
+    if (btn.id === 'dndReset') { store.set('dc-tl-done-' + cur, false); dndState.items = shuffleArr(dndState.items); dndState.checked = false; paintDnd(); updateFinishChecklist(); return; }
 
     // Map Quiz controls
     if (btn.id === 'mapqHint') {
@@ -1084,7 +1324,7 @@
     if (btn.id === 'mapqNext') { mapqState.idx++; mapqState.answered = false; paintMapQuiz(); return; }
     if (btn.id === 'mapqRestart') { mapqState.idx = 0; mapqState.score = 0; mapqState.answered = false; paintMapQuiz(); return; }
 
-    // 10-question quiz
+    // 10-question quiz (persisted!)
     if (btn.dataset.q != null) {
       const L = lessonCache[cur];
       if (!L) return;
@@ -1095,6 +1335,10 @@
       if (box.dataset.answered) return;
       const isOk = oi === qObj.answer;
       box.dataset.answered = isOk ? '1' : '0';
+      const savedAns = store.get('dc-quizans-' + cur, {});
+      savedAns[qi] = oi;
+      store.set('dc-quizans-' + cur, savedAns);
+
       box.querySelectorAll('.opts button').forEach((b, j) => {
         if (j === qObj.answer) b.classList.add('ok');
         else if (j === oi) b.classList.add('no');
@@ -1107,8 +1351,13 @@
       if (doneAll.length === all.length) {
         const sc = doneAll.filter(x => x.dataset.answered === '1').length;
         const prevBest = store.get('dc-qbest-' + cur, 0);
-        if (sc > prevBest) store.set('dc-qbest-' + cur, sc);
+        if (sc > prevBest) {
+          store.set('dc-qbest-' + cur, sc);
+          const bl = $('#quizBestLabel');
+          if (bl) bl.textContent = `Best score: ${sc}/${all.length}`;
+        }
         markTabDone('tab-quiz');
+        updateFinishChecklist();
         const sb = $('#quizScore');
         sb.hidden = false;
         sb.innerHTML = `<span>You scored ${sc} out of ${all.length}.</span><button type="button" id="quizRetry">Retry quiz</button>`;
@@ -1116,6 +1365,7 @@
       return;
     }
     if (btn.id === 'quizRetry') {
+      store.set('dc-quizans-' + cur, {});
       $$('.quiz-item').forEach(b => {
         delete b.dataset.answered;
         b.querySelectorAll('.opts button').forEach(ob => ob.classList.remove('ok', 'no'));
@@ -1136,13 +1386,22 @@
   });
 
   document.addEventListener('change', e => {
-    if (e.target.matches('[data-rate]')) { rate = Number(e.target.value); store.set('dc-rate', rate); }
+    if (e.target.matches('[data-rate]') || e.target.id === 'ttsSpeedSel') {
+      rate = Number(e.target.value);
+      store.set('dc-rate', rate);
+      $$('[data-rate]').forEach(s => { s.value = String(rate); });
+      const tss = $('#ttsSpeedSel'); if (tss) tss.value = String(rate);
+    }
     if (e.target.id === 'themeSel') { themePref = e.target.value; store.set('dc-theme', themePref); applyPrefs(); }
     if (e.target.id === 'sizeSel') { sizePref = e.target.value; store.set('dc-size', sizePref); applyPrefs(); }
     if (e.target.id === 'remTime') { remTime = e.target.value; store.set('dc-rem-time', remTime); updateNotifUI(); }
   });
 
   document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      if ($('#termPop')) $('#termPop').hidden = true;
+      if ($('#readerPop')) $('#readerPop').hidden = true;
+    }
     if (e.target.closest('textarea,input,select') || $('#calDlg').open || $('#setDlg').open || $('#lbDlg').open) return;
     if (e.key === 'ArrowLeft') shift(-1);
     if (e.key === 'ArrowRight') shift(1);
@@ -1151,17 +1410,39 @@
       fcState.flipped = !fcState.flipped;
       $('#fcCard')?.classList.toggle('flipped', fcState.flipped);
     }
-    if (e.key === 'Enter' && e.target.hasAttribute('data-lb-src')) {
-      e.target.click();
-    }
+    if (e.key === 'Enter' && e.target.hasAttribute('data-lb-src')) e.target.click();
   });
 
+  // Top bar buttons
   $('#prevBtn').onclick = () => shift(-1);
   $('#nextBtn').onclick = () => shift(1);
   $('#todayBtn').onclick = () => go(todayISO());
   $('#brandLink').onclick = e => { e.preventDefault(); go(todayISO()); };
+  $('#readerBtn').onclick = () => { const rp = $('#readerPop'); if (rp) rp.hidden = !rp.hidden; };
+  $('#printBtn').onclick = () => { $('#readerPop').hidden = true; window.print(); };
+  $('#termPopClose').onclick = () => { $('#termPop').hidden = true; };
+
+  // Globe controls
+  $('#globeZoomBtn').onclick = () => {
+    if (!cur || !byDate[cur]) return;
+    globeZoomed = !globeZoomed;
+    const zb = $('#globeZoomBtn');
+    zb.setAttribute('aria-pressed', globeZoomed ? 'true' : 'false');
+    zb.textContent = globeZoomed ? 'Zoom out' : 'Zoom in';
+    drawGlobe(byDate[cur].c);
+  };
+  $('#globeResetBtn').onclick = () => { if (cur && byDate[cur]) centerGlobeOn(byDate[cur].c); };
+
+  // Calendar dialog & search
   $('#calBtn').onclick = () => { buildCalendar(); $('#calDlg').showModal(); };
   $('#calClose').onclick = () => $('#calDlg').close();
+  $('#calSearch').addEventListener('input', e => { calQuery = e.target.value; buildCalendar(); });
+  $('#calNextUnfin').onclick = () => {
+    const next = DAYS.find(d => PUBLISHED.has(d.d) && !done[d.d]) || DAYS.find(d => !done[d.d]);
+    if (next) { $('#calDlg').close(); go(next.d); }
+  };
+
+  // Settings dialog
   $('#settingsBtn').onclick = () => { applyPrefs(); $('#setDlg').showModal(); };
   $('#setClose').onclick = () => $('#setDlg').close();
   $('#lbClose').onclick = () => $('#lbDlg').close();
@@ -1217,13 +1498,15 @@
   let rz;
   window.addEventListener('resize', () => {
     clearTimeout(rz);
-    rz = setTimeout(() => { if (cur && byDate[cur]) drawGlobe(byDate[cur].c); }, 150);
+    rz = setTimeout(() => { syncBarHeight(); if (cur && byDate[cur]) drawGlobe(byDate[cur].c); }, 150);
   });
   window.addEventListener('scroll', updateScrollBar, { passive: true });
 
   /* ---------- Bootstrap ---------- */
   async function init() {
     applyPrefs();
+    bindGlobeDrag();
+    syncBarHeight();
     try {
       const [sched, ctry, man, world] = await Promise.all([
         fetch('data/schedule.json').then(r => r.json()),

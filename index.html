@@ -29,8 +29,31 @@
         <button id="calBtn" aria-label="Open year calendar">Calendar</button>
         <button id="todayBtn" class="today-btn">Today</button>
         <button id="nextBtn" aria-label="Next day">Next ›</button>
+        <button id="readerBtn" class="icon-btn" aria-label="Reading theme and text size" title="Reader view">Aa</button>
         <button id="settingsBtn" class="icon-btn" aria-label="Settings, reminders, and offline options" title="Settings &amp; Reminders">⚙</button>
       </nav>
+    </div>
+    <div class="reader-pop" id="readerPop" hidden role="region" aria-label="Reading appearance">
+      <div class="rp-group">
+        <span class="rp-label">Paper</span>
+        <div class="rp-pills">
+          <button type="button" data-set-theme="auto">Auto</button>
+          <button type="button" data-set-theme="light">Light</button>
+          <button type="button" data-set-theme="sepia">Sepia</button>
+          <button type="button" data-set-theme="dark">Dark</button>
+        </div>
+      </div>
+      <div class="rp-group">
+        <span class="rp-label">Text size</span>
+        <div class="rp-pills">
+          <button type="button" data-set-size="normal">A</button>
+          <button type="button" data-set-size="large">A+</button>
+          <button type="button" data-set-size="xl">A++</button>
+        </div>
+      </div>
+      <div class="rp-group rp-row">
+        <button type="button" id="printBtn" class="rp-action">Print / PDF</button>
+      </div>
     </div>
     <div class="read-progress" id="readProgress" aria-hidden="true"></div>
   </header>
@@ -44,7 +67,11 @@
         <div class="chips" id="chips"></div>
       </div>
       <div class="globe-wrap">
-        <div class="globe" id="globe" role="img" aria-label="Orthographic globe centered on today's country"></div>
+        <div class="globe" id="globe" role="img" aria-label="Interactive globe centered on today's country"></div>
+        <div class="globe-controls">
+          <button type="button" id="globeZoomBtn" class="globe-btn" aria-pressed="false">Zoom in</button>
+          <button type="button" id="globeResetBtn" class="globe-btn">Center</button>
+        </div>
         <div class="globe-cap" id="globeCap"></div>
       </div>
     </div>
@@ -57,7 +84,7 @@
     </div>
   </div>
 
-  <div class="plan-strip">
+  <div class="plan-strip" id="planStrip">
     <nav class="plan" id="plan" aria-label="Today's lesson plan"></nav>
   </div>
 
@@ -69,6 +96,30 @@
     <p>Maps: Natural Earth via world-atlas. Flags: flag-icons (MIT). Photos and artworks are sourced from Wikimedia Commons and museum open-access collections with individual credits and licenses listed on each plate.</p>
   </footer>
 
+  <!-- Floating Read-Aloud Mini Player -->
+  <div class="tts-bar" id="ttsBar" hidden role="region" aria-label="Read aloud player">
+    <span class="tts-dot" aria-hidden="true"></span>
+    <span class="tts-label" id="ttsLabel">Reading aloud</span>
+    <button type="button" id="ttsPauseBtn" aria-label="Pause reading">❚❚ Pause</button>
+    <button type="button" id="ttsStopBtn" aria-label="Stop reading">■ Stop</button>
+    <select id="ttsSpeedSel" aria-label="Reading speed">
+      <option value="0.8">0.8×</option>
+      <option value="0.9">0.9×</option>
+      <option value="1" selected>1×</option>
+      <option value="1.15">1.15×</option>
+      <option value="1.3">1.3×</option>
+    </select>
+  </div>
+
+  <!-- Inline Glossary Popover -->
+  <div class="term-pop" id="termPop" hidden role="dialog" aria-label="Key term definition">
+    <div class="term-pop-head">
+      <strong id="termPopTitle"></strong>
+      <button type="button" id="termPopClose" aria-label="Close definition">×</button>
+    </div>
+    <p id="termPopBody"></p>
+  </div>
+
   <!-- Year Calendar Dialog -->
   <dialog id="calDlg" aria-labelledby="calTitle">
     <div class="dh">
@@ -76,6 +127,19 @@
       <button id="calClose">Close</button>
     </div>
     <div class="cal-stats" id="calStats"></div>
+    <div class="cal-tools">
+      <input type="search" id="calSearch" placeholder="Search country or topic…" aria-label="Search country or topic">
+      <div class="cal-filters" id="calFilters" role="group" aria-label="Filter by subject">
+        <button type="button" class="active" data-subj="all">All</button>
+        <button type="button" data-subj="History">History</button>
+        <button type="button" data-subj="Literature">Literature</button>
+        <button type="button" data-subj="Science">Science</button>
+        <button type="button" data-subj="Art">Art</button>
+        <button type="button" data-subj="Music">Music</button>
+        <button type="button" data-subj="Philosophy &amp; Ideas">Philosophy</button>
+      </div>
+      <button type="button" id="calNextUnfin" class="cal-jump-btn">Next unfinished ›</button>
+    </div>
     <div class="months" id="calMonths"></div>
     <div class="legend">
       <span class="legend-item"><span class="swatch has"></span> Full lesson ready</span>
@@ -133,6 +197,7 @@
           <select id="themeSel" aria-label="Color theme">
             <option value="auto">Auto theme</option>
             <option value="light">Light paper</option>
+            <option value="sepia">Warm sepia</option>
             <option value="dark">Dark study</option>
           </select>
           <select id="sizeSel" aria-label="Text size">
@@ -156,7 +221,7 @@
       <div class="set-row">
         <div>
           <strong>Android Home screen widget</strong>
-          <small>Shows today's Day N, Country, Subject, and Topic on your Android Home screen and opens today's lesson on tap.</small>
+          <small>Zero-permission offline widget showing today's Day N, Country, Subject, and Topic. Opens today's lesson on tap.</small>
         </div>
         <div class="set-actions">
           <a href="downloads/daily-class-widget.apk" download="daily-class-widget.apk"><button type="button">Download APK</button></a>

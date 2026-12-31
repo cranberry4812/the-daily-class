@@ -1026,3 +1026,285 @@ footer p { margin: 0 0 8px; max-width: 82ch; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* ---------- UX Upgrade Bundle (v2) ---------- */
+
+/* Warm Sepia Paper Theme */
+:root[data-theme="sepia"] {
+  color-scheme: light;
+  --bg: #f6efe2;
+  --surface: #fbf6ec;
+  --ink: #2c241b;
+  --ink-soft: #43372a;
+  --mute: #756553;
+  --blue: #1e469e;
+  --blue-deep: #153478;
+  --blue-link: #1e469e;
+  --sky: #ebe3d3;
+  --line: #d6c8b2;
+  --line-soft: #e6dac5;
+  --card: #f0e7d6;
+  --land: #c2cff2;
+  --sea: #274f9e;
+  --green-bg: #e2f0e3;
+  --red-soft: #f6e0da;
+}
+:root[data-theme="sepia"] .bar { background: rgba(246, 239, 226, .95); }
+:root[data-theme="sepia"] .hero { border-bottom-color: #d04f32; }
+
+/* Increase scroll padding for sticky header + sticky chapter bar */
+html { scroll-padding-top: 122px; }
+
+/* Quick Aa Reader Popover */
+.reader-pop {
+  position: absolute;
+  right: max(4vw, 14px);
+  top: calc(100% + 6px);
+  z-index: 30;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow-md);
+  min-width: 260px;
+  display: grid;
+  gap: 12px;
+  font-family: "Libre Franklin", sans-serif;
+}
+.reader-pop[hidden] { display: none; }
+.rp-group { display: grid; gap: 6px; }
+.rp-label {
+  font-size: 11px; font-weight: 800; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--mute);
+}
+.rp-pills { display: flex; gap: 6px; flex-wrap: wrap; }
+.rp-pills button {
+  min-height: 34px; padding: 0 11px; font-size: 13px; border-radius: 8px;
+}
+.rp-pills button.active {
+  background: var(--blue); border-color: var(--blue); color: #fff;
+}
+.rp-row { border-top: 1px solid var(--line-soft); padding-top: 10px; }
+.rp-action { min-height: 36px; font-size: 13px; width: 100%; }
+
+/* Interactive Globe Controls */
+.globe { cursor: grab; touch-action: none; }
+.globe:active { cursor: grabbing; }
+.globe-controls {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+.globe-btn {
+  min-height: 30px;
+  padding: 0 12px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .15);
+  border: 1px solid rgba(255, 255, 255, .34);
+  color: #fff;
+}
+.globe-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, .26) !important;
+  border-color: #fff;
+}
+.globe-btn[aria-pressed="true"] {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+/* Sticky Chapter Jump Rail with Live Active Highlight */
+.plan-strip {
+  position: sticky;
+  top: var(--bar-h, 61px);
+  z-index: 15;
+  background: light-dark(rgba(255,255,255,.94), rgba(17,24,41,.94));
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, .05);
+}
+:root[data-theme="sepia"] .plan-strip { background: rgba(251, 246, 236, .95); }
+.plan {
+  padding: 10px max(4vw, 16px);
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  mask-image: linear-gradient(to right, transparent 0, black 10px, black calc(100% - 14px), transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0, black 10px, black calc(100% - 14px), transparent 100%);
+}
+.plan::-webkit-scrollbar { display: none; }
+.plan a { padding: 6px 12px; font-size: 13px; white-space: nowrap; }
+.plan a.active {
+  background: var(--blue);
+  color: #fff;
+  border-color: var(--blue);
+}
+.plan a.active span { color: rgba(255,255,255,.82); }
+
+/* Inline Key-Term Glossary Links & Popover */
+button.term-ref {
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  border-bottom: 1.5px dotted var(--blue);
+  cursor: help;
+}
+button.term-ref:hover {
+  background: var(--sky) !important;
+  color: var(--ink);
+  border-bottom-style: solid;
+}
+.term-pop {
+  position: fixed;
+  z-index: 40;
+  left: 50%;
+  bottom: 20px;
+  transform: translateX(-50%);
+  width: min(440px, 92vw);
+  background: var(--surface);
+  border: 1.5px solid var(--blue);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow-md);
+  font-family: "Libre Franklin", sans-serif;
+  animation: fadeIn .16s ease;
+}
+.term-pop[hidden] { display: none; }
+.term-pop-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  margin-bottom: 5px;
+}
+.term-pop-head strong { color: var(--blue); font-size: 15px; }
+.term-pop-head button { min-height: 28px; width: 28px; padding: 0; border-radius: 999px; font-size: 17px; }
+.term-pop p { margin: 0; font: 400 14px/1.5 "Literata", serif; color: var(--ink-soft); }
+
+/* Floating Read-Aloud Mini-Player */
+.tts-bar {
+  position: fixed;
+  z-index: 35;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #0f172a;
+  color: #fff;
+  border: 1px solid #334155;
+  border-radius: 999px;
+  padding: 7px 12px 7px 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .38);
+  font-family: "Libre Franklin", sans-serif;
+  font-size: 13px;
+  max-width: 94vw;
+}
+.tts-bar[hidden] { display: none; }
+.tts-dot {
+  width: 9px; height: 9px; border-radius: 50%;
+  background: #ff6c50;
+  box-shadow: 0 0 0 4px rgba(255,108,80,.25);
+  flex: none;
+}
+.tts-label { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 150px; }
+.tts-bar button, .tts-bar select {
+  min-height: 32px;
+  padding: 0 10px;
+  font-size: 12.5px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.12);
+  border-color: rgba(255,255,255,.22);
+  color: #fff;
+}
+.tts-bar button:hover, .tts-bar select:hover { background: rgba(255,255,255,.22) !important; border-color: #fff; }
+.tts-bar select option { color: #161a23; background: #fff; }
+
+/* Calendar Search & Subject Filters */
+.cal-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--line-soft);
+  background: var(--surface);
+  font-family: "Libre Franklin", sans-serif;
+}
+.cal-tools input[type="search"] {
+  flex: 1 1 200px;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 9px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font: 500 14px "Libre Franklin", sans-serif;
+}
+.cal-filters { display: flex; flex-wrap: wrap; gap: 5px; }
+.cal-filters button {
+  min-height: 32px; padding: 0 10px; font-size: 12px; border-radius: 999px;
+}
+.cal-filters button.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+.cal-jump-btn {
+  min-height: 36px; padding: 0 12px; font-size: 12.5px;
+  background: var(--sky); border-color: transparent;
+}
+.grid7 button.dim { opacity: .22; }
+.grid7 button.match { outline: 2px solid var(--blue); }
+
+/* Finish Band Mini-Checklist */
+.fin-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 12px;
+  font: 600 12.5px "Libre Franklin", sans-serif;
+}
+.fin-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--mute);
+}
+.fin-pill.ok {
+  background: var(--green-bg);
+  border-color: var(--green);
+  color: var(--green);
+}
+
+/* Video Unavailable Helper Hint */
+.vid-hint {
+  font: 500 12px "Libre Franklin", sans-serif;
+  color: var(--mute);
+}
+
+/* Mobile polish */
+@media (max-width: 640px) {
+  .tts-bar { bottom: 10px; gap: 6px; padding: 6px 10px; }
+  .tts-label { display: none; }
+  .reader-pop { right: 12px; left: 12px; min-width: 0; }
+}
+
+/* Clean Print / Save as PDF Textbook Stylesheet */
+@media print {
+  .bar, .plan-strip, .globe-controls, .tools, .act-tabs, .tts-bar, .term-pop,
+  .finish-band button, .media-card .video-box, .preview-banner, dialog, .read-progress {
+    display: none !important;
+  }
+  body { background: #fff !important; color: #111 !important; font-size: 11.5pt; line-height: 1.5; }
+  .hero { background: #1d4ed8 !important; color: #fff !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding: 20px 24px; }
+  .globe { max-height: 220px; }
+  section.ch { grid-template-columns: minmax(0, 1fr) 210px; padding: 18px 0; break-inside: auto; }
+  .act-panel { display: block !important; margin-bottom: 18px; }
+  .photo-card, figure.plate, .quiz-item { break-inside: avoid; box-shadow: none; }
+  a { color: #111; text-decoration: none; }
+  .src-group a::after { content: " (" attr(href) ")"; font-size: 8.5pt; color: #555; word-break: break-all; }
+}
