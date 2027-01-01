@@ -1,34 +1,36 @@
-/* The Daily Class — Atlas-Textbook Design System
-   VOICE: calm, curious, exact, generous with sources.
-   PALETTE: crisp white paper, cobalt #1d4ed8 hero bands, sky #e6eeff wash, vermilion #e4472b accents, emerald #15803d completion.
-   TYPE: Libre Franklin (UI, headings, labels) + Literata (long-form textbook reading). */
+/* The Daily Class — Fall Risograph Print Edition
+   VOICE: tactile, curious, analog print zine, generous with sources.
+   SPOT INKS: uncoated cotton paper #f6f1e6, espresso ink #1e1612, burnt pumpkin #c2410c, cranberry #8e1e3b, sunflower mustard #e3a008, hunter spruce #235743.
+   TYPE: Space Grotesk (display/UI) + IBM Plex Mono (indices/meta) + Literata (long-form textbook reading). */
 
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#fcfcfa, #0c111e);
-  --surface: light-dark(#ffffff, #111829);
-  --ink: light-dark(#161a23, #eaeff8);
-  --ink-soft: light-dark(#323846, #cdd5e5);
-  --mute: light-dark(#565f70, #98a2b8);
-  --blue: light-dark(#1d4ed8, #2b54c7);
-  --blue-deep: light-dark(#153ca8, #1a3788);
-  --blue-link: light-dark(#1d4ed8, #93b4ff);
-  --sky: light-dark(#eaf0ff, #17213e);
-  --line: light-dark(#d8dfec, #27314e);
-  --line-soft: light-dark(#e8ecf5, #1d263f);
-  --red: light-dark(#e4472b, #ff6c50);
-  --red-soft: light-dark(#fdebe7, #3a1a14);
-  --green: light-dark(#15803d, #22c55e);
-  --green-bg: light-dark(#e6f6ec, #113020);
-  --amber-bg: light-dark(#fef6e0, #33270d);
-  --amber-ink: light-dark(#7c5200, #fbbf24);
-  --card: light-dark(#f5f7fc, #131b31);
-  --land: light-dark(#c6d6ff, #3a59be);
-  --sea: light-dark(#2a57dc, #162c6a);
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, .05), 0 4px 12px rgba(15, 23, 42, .04);
-  --shadow-md: 0 4px 14px rgba(15, 23, 42, .08), 0 14px 32px rgba(15, 23, 42, .06);
-  --radius: 12px;
-  --radius-sm: 8px;
+  --bg: light-dark(#f6f1e6, #181310);
+  --surface: light-dark(#fffdf9, #221b17);
+  --ink: light-dark(#1e1612, #f4ece0);
+  --ink-soft: light-dark(#3b2d26, #ddcebe);
+  --mute: light-dark(#6a564a, #b39e8c);
+  --blue: light-dark(#c2410c, #df6a3a);
+  --blue-deep: light-dark(#9a3412, #b54a1f);
+  --blue-link: light-dark(#a8380b, #f59a6e);
+  --sky: light-dark(#f4eadc, #2d221c);
+  --line: light-dark(#3e2f27, #5c493d);
+  --line-soft: light-dark(#d8cab7, #3a2d25);
+  --red: light-dark(#8e1e3b, #e06d87);
+  --red-soft: light-dark(#f8e8ec, #3b1c24);
+  --mustard: light-dark(#e3a008, #e8b433);
+  --mustard-soft: light-dark(#fcf0cb, #3a2c0e);
+  --green: light-dark(#235743, #5aad88);
+  --green-bg: light-dark(#e4efe9, #152e24);
+  --amber-bg: light-dark(#fcf1cf, #34270d);
+  --amber-ink: light-dark(#6f4500, #f4c65a);
+  --card: light-dark(#fbf6ec, #271f1a);
+  --land: light-dark(#eadcc7, #4a3c32);
+  --sea: light-dark(#235743, #1b3d32);
+  --shadow-sm: 3px 3px 0 light-dark(#e3a008, #6b4b0a);
+  --shadow-md: 5px 5px 0 light-dark(#8e1e3b, #5a1527);
+  --radius: 2px;
+  --radius-sm: 2px;
   --read-size: 17.5px;
   --max-w: 1260px;
 }
@@ -1476,12 +1478,13 @@ button.term-ref:hover {
 /* Country Visual Strip */
 .country-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 14px;
   margin: 20px 0;
   max-width: 780px;
 }
 .country-gallery .photo-frame { aspect-ratio: 4/3; }
+.country-gallery figcaption a, .gallery figcaption a { white-space: nowrap; }
 
 /* Myth vs Reality Box (Main Lesson) */
 .myth-box {
@@ -1588,3 +1591,494 @@ button.term-ref:hover {
 .curio-fact { font: 400 17px/1.58 "Literata", serif; color: var(--ink-soft); margin: 0 0 18px; }
 .curio-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .curio-actions button.primary { background: var(--blue); border-color: var(--blue); color: #fff; }
+
+/* ==========================================================================
+   FALL RISOGRAPH PRINT EDITION (v5)
+   Authentic spot-ink print zine aesthetic:
+   - Uncoated warm cotton stock + halftone drum texture on masthead
+   - Crisp 2px corners, solid espresso ink borders, zero blurry drop shadows
+   - Hard offset registration shadows (Mustard / Cranberry / Pumpkin)
+   - Space Grotesk (display/UI) + IBM Plex Mono (indices/meta) + Literata (prose)
+   ========================================================================== */
+
+:root[data-theme="sepia"] {
+  color-scheme: light;
+  --bg: #efe4cf;
+  --surface: #f7eedb;
+  --ink: #2a1d14;
+  --ink-soft: #463226;
+  --mute: #745946;
+  --blue: #b83d0d;
+  --blue-deep: #8f2f0a;
+  --blue-link: #9d3209;
+  --sky: #e7d7bc;
+  --line: #4d382a;
+  --line-soft: #cbb596;
+  --red: #821b35;
+  --red-soft: #f0d7dd;
+  --mustard: #d49206;
+  --mustard-soft: #f5e3b0;
+  --green: #1f4f3c;
+  --green-bg: #dbe6dd;
+  --amber-bg: #f4e2ae;
+  --amber-ink: #643c00;
+  --card: #f2e8d4;
+  --land: #dfccb0;
+  --sea: #1f4f3c;
+}
+
+/* Typography upgrade */
+h1, h2, h3, h4, .sans, button, .bar, label, select, .chip, .kicker, .plan, .num, .facts td:first-child,
+.brand, .cmp-stat strong, .niche-box h4, .lang-box h4, .food-box h4, .myth-box h4, .cross-box h4,
+.stamp-card b, .stamp-card span {
+  font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+}
+
+.kicker, .globe-cap, .plan a span, .cmp-stat small, .cmp-stat span, .facts td:first-child,
+.tp-display, .stamp-card small, .media-kind, .video-dur, figcaption .credit, .preview-banner .in > span:first-child,
+.chip, .rp-label, .cal-mode-tabs button {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Tactile risograph buttons & inputs */
+button, select, input[type="time"], input[type="search"] {
+  border-radius: 2px;
+  border: 1.5px solid var(--line);
+  background: var(--surface);
+  box-shadow: none;
+  transition: transform .08s ease, box-shadow .12s ease, background-color .12s ease, border-color .12s ease;
+}
+button:hover:not(:disabled), select:hover {
+  border-color: var(--ink);
+  background: var(--mustard-soft);
+  box-shadow: 2px 2px 0 var(--blue);
+  transform: translate(-1px, -1px);
+}
+button:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: none;
+}
+
+/* Top bar with 3-spot ink registration stripe */
+.bar {
+  background: light-dark(#f6f1e6, #181310);
+  border-bottom: 2px solid var(--ink);
+  border-top: 4px solid transparent;
+  border-image: linear-gradient(90deg, #c2410c 0 33.33%, #8e1e3b 33.33% 66.66%, #e3a008 66.66% 100%) 1;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+:root[data-theme="sepia"] .bar { background: #efe4cf; }
+.brand {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  font-size: 16px;
+}
+.brand-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 0;
+  background: var(--blue);
+  border: 1.5px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--mustard);
+}
+.brand b { color: var(--blue); }
+.bar button.today-btn {
+  background: var(--mustard);
+  color: #1e1612;
+  border: 1.5px solid var(--ink);
+  font-weight: 700;
+}
+.bar button.today-btn:hover {
+  background: #f0b01a;
+  box-shadow: 2px 2px 0 var(--red);
+}
+.read-progress {
+  height: 3px;
+  background: var(--red);
+}
+
+/* Risograph Poster Hero Masthead — Burnt Pumpkin + halftone dot screen */
+.hero {
+  background-color: light-dark(#b93c0d, #2b1811);
+  background-image:
+    radial-gradient(rgba(30, 22, 18, .16) 1px, transparent 1.15px),
+    radial-gradient(rgba(227, 160, 8, .14) 1px, transparent 1.15px);
+  background-size: 8px 8px, 12px 12px;
+  background-position: 0 0, 4px 4px;
+  color: #fffaf0;
+  border-bottom: 3px solid var(--ink);
+  position: relative;
+}
+.hero::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  height: 5px;
+  background: linear-gradient(90deg, #e3a008 0 42%, #8e1e3b 42% 76%, #235743 76% 100%);
+}
+.kicker {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #ffe59e;
+  font-weight: 600;
+}
+.hero h1 {
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #fffdf8;
+}
+.hero .hero-country {
+  font-family: "IBM Plex Mono", monospace;
+  color: #ffe2b3;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.34em;
+  margin-bottom: 8px;
+}
+.hero p.hero-sub {
+  color: rgba(255, 250, 240, .94);
+  font-family: "Literata", Georgia, serif;
+}
+.chip {
+  border-radius: 2px;
+  background: rgba(30, 22, 18, .26);
+  border: 1.5px solid rgba(255, 250, 240, .75);
+  color: #fffdf8;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+}
+.chip.ready {
+  background: #235743;
+  border-color: #fffdf8;
+  box-shadow: 2px 2px 0 #1e1612;
+}
+.chip.preview {
+  background: #e3a008;
+  color: #1e1612;
+  border-color: #1e1612;
+  box-shadow: 2px 2px 0 #1e1612;
+}
+.chip.streak {
+  background: #8e1e3b;
+  border-color: #fffdf8;
+  box-shadow: 2px 2px 0 #1e1612;
+}
+.globe-cap {
+  color: #ffebc7;
+  font-size: 11.5px;
+}
+.globe-btn {
+  background: #fffdf8;
+  color: #1e1612;
+  border: 1.5px solid #1e1612;
+  border-radius: 2px;
+  box-shadow: 2px 2px 0 #1e1612;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  text-transform: uppercase;
+}
+.globe-btn:hover {
+  background: #e3a008 !important;
+  color: #1e1612 !important;
+}
+
+/* Sticky plan strip — printed index tabs */
+.plan-strip {
+  background: light-dark(#efe7d8, #1d1714);
+  border-bottom: 2px solid var(--line);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow: none;
+}
+:root[data-theme="sepia"] .plan-strip { background: #e8dac0; }
+.plan a {
+  border-radius: 2px;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  color: var(--ink);
+  font-weight: 600;
+  padding: 5px 11px;
+}
+.plan a:hover {
+  background: var(--mustard-soft);
+  border-color: var(--ink);
+  box-shadow: 2px 2px 0 var(--blue);
+}
+.plan a.active {
+  background: var(--blue);
+  color: #fffdf8;
+  border-color: var(--ink);
+  box-shadow: 2px 2px 0 var(--mustard);
+}
+.plan a.active span { color: #ffe7bf; }
+.plan a.plan-done {
+  background: var(--red-soft);
+  color: var(--red);
+  border-color: var(--red);
+}
+
+/* Preview banner */
+.preview-banner {
+  background: var(--mustard-soft);
+  color: var(--amber-ink);
+  border-bottom: 2px solid var(--line);
+}
+
+/* Section headers — zine double/thick ink rules */
+section.ch {
+  border-bottom: 2px dashed var(--line-soft);
+}
+section.ch .sec-kicker, .sec-k {
+  color: var(--red);
+  font-family: "IBM Plex Mono", monospace;
+  letter-spacing: 0.08em;
+}
+section.ch h2 {
+  font-family: "Space Grotesk", sans-serif;
+  letter-spacing: -0.025em;
+}
+
+/* Hard-edged risograph cards, offset registration shadows */
+.facts, .note, .tl-wrap, .gallery figure, .media-card, .dnd-item,
+.mapq-wrap, .quiz-q, .try-it, .notebook, .sources, .lang-box, .food-box,
+.myth-box, .cross-box, .surprise-item, .compare-card, .stamp-card,
+.country-gallery figure {
+  border-radius: 2px;
+  border: 1.5px solid var(--line);
+  box-shadow: var(--shadow-sm);
+}
+
+.facts {
+  background: var(--surface);
+  border-top: 5px solid var(--red);
+}
+.flag-meaning b { color: var(--red); font-family: "IBM Plex Mono", monospace; }
+
+.compare-card {
+  background: var(--card);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--blue);
+}
+.cmp-stat span { color: var(--blue); font-weight: 500; }
+
+.surprises-box h3 {
+  font-family: "IBM Plex Mono", monospace;
+  color: var(--red);
+  letter-spacing: 0.08em;
+}
+.surprise-item {
+  border-color: var(--line);
+  box-shadow: 3px 3px 0 var(--line-soft);
+}
+.surprise-num {
+  border-radius: 2px;
+  background: var(--blue);
+  color: #fffdf8;
+  border: 1.5px solid var(--ink);
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+}
+
+.niche-box {
+  border-radius: 2px;
+  background: var(--amber-bg);
+  border: 2px solid var(--ink);
+  border-left: 6px solid var(--red);
+  box-shadow: 4px 4px 0 var(--mustard);
+}
+.niche-box h4 {
+  color: var(--red);
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.lang-box {
+  border: 2px dashed var(--blue);
+  box-shadow: 4px 4px 0 var(--line-soft);
+}
+.lang-box h4 { color: var(--blue); font-family: "IBM Plex Mono", monospace; }
+.phrase-card {
+  border-radius: 2px;
+  border: 1.5px solid var(--line-soft);
+  background: var(--card);
+}
+.phrase-card em { color: var(--red); font-family: "IBM Plex Mono", monospace; font-size: 11.5px; }
+.proverb-box {
+  border-radius: 0;
+  border-left: 4px solid var(--green);
+  background: var(--green-bg);
+}
+
+.food-box {
+  background: var(--surface);
+  border: 2px solid var(--green);
+  box-shadow: 4px 4px 0 var(--green);
+}
+.food-box h4 { color: var(--green); font-family: "IBM Plex Mono", monospace; }
+
+.myth-box {
+  background: var(--red-soft);
+  border: 2px solid var(--red);
+  box-shadow: 4px 4px 0 var(--blue);
+}
+.myth-box h4 { color: var(--red); font-family: "IBM Plex Mono", monospace; }
+
+.cross-box {
+  background: var(--card);
+  border: 2px dashed var(--line);
+  box-shadow: none;
+}
+.cross-box a, .cross-link {
+  border-radius: 2px;
+  border: 1.5px solid var(--ink);
+  background: var(--surface);
+}
+.cross-link:hover {
+  background: var(--mustard-soft);
+  box-shadow: 2px 2px 0 var(--blue);
+}
+
+/* Photos & gallery plates — sharp museum registration borders */
+.inline-photo .photo-frame, .country-gallery .photo-frame, .gallery .photo-frame {
+  border-radius: 2px;
+  border: 1.5px solid var(--ink);
+}
+.country-gallery figure, .gallery figure {
+  background: var(--surface);
+}
+
+/* Media cards */
+.media-card {
+  border: 1.5px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--blue);
+}
+.media-kind {
+  border-radius: 2px;
+  background: var(--blue);
+  color: #fffdf8;
+  border: 1px solid var(--ink);
+}
+.video-facade { background: #1e1612; }
+.play-pill {
+  border-radius: 2px;
+  border: 2px solid #fffdf8;
+  background: var(--red);
+  box-shadow: 3px 3px 0 #1e1612;
+}
+.video-facade:hover .play-pill { background: var(--blue); }
+.video-dur { border-radius: 2px; background: #1e1612; }
+
+/* Tools (Listen / Stop / Speed) */
+.tools button, .tools select {
+  border-radius: 2px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12.5px;
+}
+.tools button.speaking {
+  background: var(--red);
+  border-color: var(--ink);
+  box-shadow: 2px 2px 0 var(--mustard);
+}
+
+/* Key term popover underline */
+button.term-ref {
+  border-bottom: 2px dotted var(--blue);
+}
+button.term-ref:hover {
+  background: var(--mustard-soft) !important;
+  box-shadow: none;
+  transform: none;
+}
+
+/* Flashcards, Timeline, Map Quiz, Quiz, Notebook, Passport */
+.fc-face, .fc { border-radius: 2px; }
+.fc-face {
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--mustard);
+}
+.fc-back {
+  background: var(--blue);
+  border-color: var(--ink);
+  box-shadow: 4px 4px 0 var(--red);
+}
+.tl-track { border-radius: 0; background: var(--line-soft); border: 1px solid var(--line); }
+.tl-dot { border-radius: 0; background: var(--red); border: 1.5px solid var(--ink); }
+.dnd-arrows button { border-radius: 2px; }
+.mapq-stage { border-radius: 2px; border: 1.5px solid var(--ink); }
+.mapq-country:hover { fill: light-dark(#e3a008, #e8b433) !important; }
+.quiz-opt, .opts button { border-radius: 2px; }
+.finish-btn, .tp-go {
+  border-radius: 2px;
+  background: var(--green);
+  color: #fffdf8;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--mustard);
+}
+.finish-btn:hover { background: #1c4736; }
+
+/* Passport stamps */
+.passport-map {
+  border-radius: 2px;
+  border: 2px solid var(--ink);
+  background: var(--card);
+}
+.stamp-card {
+  background: var(--surface);
+  box-shadow: 2px 2px 0 var(--line-soft);
+}
+.stamp-card.stamped {
+  background: var(--green-bg);
+  border-color: var(--green);
+  box-shadow: 3px 3px 0 var(--green);
+}
+.cal-mode-tabs button {
+  border-radius: 2px;
+}
+.cal-mode-tabs button.active {
+  background: var(--blue);
+  color: #fffdf8;
+  border-color: var(--ink);
+}
+
+/* Modals, Popovers, Floating Read-Aloud Player */
+dialog {
+  border-radius: 2px;
+  border: 2.5px solid var(--ink);
+  box-shadow: 7px 7px 0 var(--blue);
+}
+dialog::backdrop {
+  background: rgba(30, 22, 18, .58);
+}
+.reader-pop, .timer-pop, .term-pop, .tts-bar {
+  border-radius: 2px;
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--red);
+  background: var(--surface);
+}
+.rp-pills button.active {
+  background: var(--blue);
+  color: #fffdf8;
+  border-color: var(--ink);
+}
+.tp-display {
+  color: var(--red);
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  border-top: 3px solid var(--ink);
+  background: var(--card);
+}
+
+/* Print stays clean ink-on-white */
+@media print {
+  .hero { background: #fff !important; color: #000 !important; background-image: none !important; border-bottom: 2px solid #000 !important; }
+  .hero::after { display: none !important; }
+  * { box-shadow: none !important; }
+}

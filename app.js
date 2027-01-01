@@ -298,7 +298,7 @@
         <radialGradient id="gShade" cx="35%" cy="30%">
           <stop offset="0" stop-color="#ffffff" stop-opacity=".26"/>
           <stop offset=".58" stop-color="#ffffff" stop-opacity="0"/>
-          <stop offset="1" stop-color="#040a1d" stop-opacity=".35"/>
+          <stop offset="1" stop-color="#1a100c" stop-opacity=".38"/>
         </radialGradient>
       </defs>
       <ellipse cx="${W0 / 2}" cy="${H0 / 2 + S / 2 - 6}" rx="${S * .31}" ry="${S * .028}" fill="#000" opacity=".22"/>
@@ -313,7 +313,7 @@
         const p = path(f);
         if (!p) continue;
         if (me) area = path.area(f);
-        s += `<path d="${p}" fill="${me ? '#e4472b' : 'var(--land)'}" stroke="${me ? '#fff' : 'rgba(13,30,90,.35)'}" stroke-width="${me ? 1.5 : .45}"/>`;
+        s += `<path d="${p}" fill="${me ? '#e3a008' : 'var(--land)'}" stroke="${me ? '#1e1612' : 'rgba(30,22,18,.38)'}" stroke-width="${me ? 1.5 : .45}"/>`;
       }
     }
     const dist = d3.geoDistance([lon, lat], [-globeRot[0], -globeRot[1]]);
@@ -321,8 +321,8 @@
     const isSmall = area < 160 * scaleFactor;
     if (pt && isSmall) {
       s += `<circle cx="${pt[0]}" cy="${pt[1]}" r="16" fill="none" stroke="#fff" stroke-width="4" opacity=".6"/>
-            <circle cx="${pt[0]}" cy="${pt[1]}" r="16" fill="none" stroke="#e4472b" stroke-width="3"/>
-            <circle cx="${pt[0]}" cy="${pt[1]}" r="4.5" fill="#e4472b" stroke="#fff" stroke-width="1.5"/>`;
+            <circle cx="${pt[0]}" cy="${pt[1]}" r="16" fill="none" stroke="#8e1e3b" stroke-width="3"/>
+            <circle cx="${pt[0]}" cy="${pt[1]}" r="4.5" fill="#8e1e3b" stroke="#fffdf9" stroke-width="1.5"/>`;
     }
     s += `<path d="${path({ type: 'Sphere' })}" fill="url(#gShade)"/>`;
     if (pt) {
@@ -331,8 +331,8 @@
       const lx = Math.min(Math.max(pt[0], pw / 2 + 6), W0 - pw / 2 - 6);
       const ly = Math.max(30, pt[1] - (isSmall ? 26 : 16));
       s += `<g>
-        <rect x="${lx - pw / 2}" y="${ly - 16}" width="${pw}" height="28" rx="14" fill="#ffffff" opacity=".97"/>
-        <text x="${lx}" y="${ly + 3}" text-anchor="middle" font-family="Libre Franklin,sans-serif" font-weight="800" font-size="13.5" fill="#161a23">${label}</text>
+        <rect x="${lx - pw / 2}" y="${ly - 16}" width="${pw}" height="28" rx="2" fill="#fffdf9" stroke="#1e1612" stroke-width="1.8"/>
+        <text x="${lx}" y="${ly + 3}" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-weight="700" font-size="13" fill="#1e1612">${label}</text>
       </g>`;
     }
     s += `</g><circle cx="${W0 / 2}" cy="${H0 / 2}" r="${S / 2 - 10}" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.2"/></svg>`;
@@ -739,8 +739,8 @@
         if (!pt) return;
         svg.append('circle')
           .attr('cx', pt[0]).attr('cy', pt[1]).attr('r', 8)
-          .attr('fill', '#e4472b').attr('fill-opacity', 0.25)
-          .attr('stroke', '#e4472b').attr('stroke-width', 2)
+          .attr('fill', '#8e1e3b').attr('fill-opacity', 0.25)
+          .attr('stroke', '#8e1e3b').attr('stroke-width', 2)
           .attr('style', 'cursor:pointer')
           .attr('data-pin', cc)
           .on('click', function() {
@@ -756,19 +756,19 @@
       const ok = clickedCC === q.code;
       if (ok) {
         mapqState.score++;
-        if (el) d3.select(el).attr('fill', '#15803d').attr('fill-opacity', 1);
+        if (el) d3.select(el).attr('fill', '#235743').attr('fill-opacity', 1);
         fb.style.color = 'var(--green)';
         fb.textContent = `Correct! That is ${target ? target.name : q.code}. ${q.note || ''}`;
       } else {
         const wrongName = clickedCC && COUNTRIES[clickedCC] ? COUNTRIES[clickedCC].name : 'another territory';
-        if (el) d3.select(el).attr('fill', '#e4472b');
-        svg.selectAll('[data-cc="' + q.code + '"]').attr('fill', '#15803d');
-        svg.selectAll('[data-pin="' + q.code + '"]').attr('fill', '#15803d').attr('fill-opacity', 0.9);
+        if (el) d3.select(el).attr('fill', '#8e1e3b');
+        svg.selectAll('[data-cc="' + q.code + '"]').attr('fill', '#235743');
+        svg.selectAll('[data-pin="' + q.code + '"]').attr('fill', '#235743').attr('fill-opacity', 0.9);
         const [la, lo] = target ? target.ll : [0, 0];
         const pt = proj([lo, la]);
         if (pt) {
           svg.append('circle').attr('cx', pt[0]).attr('cy', pt[1]).attr('r', 12)
-            .attr('fill', 'none').attr('stroke', '#15803d').attr('stroke-width', 3);
+            .attr('fill', 'none').attr('stroke', '#235743').attr('stroke-width', 3);
         }
         fb.style.color = 'var(--red)';
         fb.textContent = `That was ${wrongName}. ${target ? target.name : q.code} is highlighted in green. ${q.note || ''}`;
@@ -1257,7 +1257,7 @@
     const finDays = DAYS.filter(d => done[d.d]);
     const stampedCC = new Set(finDays.map(d => d.c));
     const pubCC = new Set(DAYS.filter(d => PUBLISHED.has(d.d)).map(d => d.c));
-    $('#passSub').textContent = `${stampedCC.size} of 195 countries stamped (green) · ${pubCC.size} ready to explore (cobalt).`;
+    $('#passSub').textContent = `${stampedCC.size} of 195 countries stamped (spruce green) · ${pubCC.size} ready to explore (burnt orange).`;
 
     const wrap = $('#passMap');
     if (wrap && worldFeats && window.d3) {
@@ -1271,7 +1271,7 @@
         <path d="${path({ type: 'Sphere' })}" style="fill:var(--sea);opacity:.12"/>
         ${worldFeats.map(f => {
           const cc = idToCode[String(f.id)];
-          const fill = stampedCC.has(cc) ? '#15803d' : pubCC.has(cc) ? '#1d4ed8' : 'var(--land)';
+          const fill = stampedCC.has(cc) ? '#235743' : pubCC.has(cc) ? '#c2410c' : 'var(--land)';
           const op = stampedCC.has(cc) || pubCC.has(cc) ? 1 : 0.65;
           return `<path d="${path(f)}" style="fill:${fill};opacity:${op};stroke:var(--bg);stroke-width:.4"><title>${esc(COUNTRIES[cc]?.name || '')}</title></path>`;
         }).join('')}
