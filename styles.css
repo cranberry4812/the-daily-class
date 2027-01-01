@@ -1308,3 +1308,283 @@ button.term-ref:hover {
   a { color: #111; text-decoration: none; }
   .src-group a::after { content: " (" attr(href) ")"; font-size: 8.5pt; color: #555; word-break: break-all; }
 }
+
+/* ---------- Deep Country & Anti-Doomscroll Modules (v4) ---------- */
+
+/* Focus Timer Popover */
+.timer-pop {
+  position: absolute;
+  right: max(4vw, 14px);
+  top: calc(100% + 6px);
+  z-index: 30;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow-md);
+  min-width: 220px;
+  display: grid;
+  gap: 10px;
+  text-align: center;
+  font-family: "Libre Franklin", sans-serif;
+}
+.timer-pop[hidden] { display: none; }
+.tp-display { font-size: 30px; font-weight: 800; letter-spacing: 0.02em; color: var(--blue); font-variant-numeric: tabular-nums; }
+.tp-go { background: var(--red); border-color: var(--red); color: #fff; flex: 1; }
+.tp-go:hover { background: #c9371e !important; border-color: #c9371e; }
+#timerBtn.running { background: var(--red); border-color: var(--red); color: #fff; }
+
+/* Flag Symbolism */
+.flag-meaning {
+  margin: 10px 0 12px;
+  padding: 10px 0 12px;
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+  font: 400 12.8px/1.45 "Libre Franklin", sans-serif;
+  color: var(--ink-soft);
+}
+.flag-meaning b { display: block; color: var(--blue); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 4px; }
+.flag-meaning ul { margin: 0; padding-left: 15px; display: grid; gap: 3px; }
+
+/* Compare With Home Card */
+.compare-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  background: var(--sky);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin: 14px 0 22px;
+  max-width: 740px;
+  font-family: "Libre Franklin", sans-serif;
+}
+.cmp-stat small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--mute); }
+.cmp-stat strong { display: block; font-size: 17px; font-weight: 800; color: var(--ink); margin-top: 2px; font-variant-numeric: tabular-nums; }
+.cmp-stat span { display: block; font-size: 12px; color: var(--blue); margin-top: 1px; }
+
+/* Did You Know / Surprising Facts */
+.surprises-box {
+  margin: 18px 0 24px;
+  max-width: 740px;
+}
+.surprises-box h3 {
+  font-size: 13px; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--red); margin: 0 0 10px;
+}
+.surprises-grid { display: grid; gap: 10px; }
+.surprise-item {
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 10px;
+  align-items: start;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 12px 14px;
+  box-shadow: var(--shadow-sm);
+  font: 400 15px/1.5 "Literata", serif;
+  color: var(--ink-soft);
+}
+.surprise-num {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--blue); color: #fff;
+  font: 800 12.5px/26px "Libre Franklin", sans-serif;
+  text-align: center;
+}
+
+/* Niche Corner: Oddities & Deep Cuts */
+.niche-box {
+  margin: 22px 0;
+  max-width: 740px;
+  background: var(--amber-bg);
+  border: 1px solid light-dark(#e8ce83, #5f4716);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+.niche-box h4 {
+  margin: 0 0 8px;
+  font: 800 13px "Libre Franklin", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--amber-ink);
+}
+.niche-box ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.55; }
+
+/* Language Bite */
+.lang-box {
+  margin: 22px 0;
+  max-width: 740px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow-sm);
+}
+.lang-box h4 {
+  margin: 0 0 10px;
+  font: 800 13px "Libre Franklin", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--blue);
+}
+.phrase-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 10px;
+}
+.phrase-card {
+  background: var(--card);
+  border: 1px solid var(--line-soft);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-family: "Libre Franklin", sans-serif;
+}
+.phrase-card strong { display: block; font-size: 15.5px; color: var(--ink); }
+.phrase-card em { display: block; font-size: 12.5px; color: var(--red); font-style: normal; margin: 2px 0; }
+.phrase-card span { display: block; font-size: 12.8px; color: var(--mute); }
+.proverb-box {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-left: 3px solid var(--red);
+  background: var(--sky);
+  border-radius: 0 9px 9px 0;
+  font-size: 14.5px;
+}
+.proverb-box q { font-style: italic; font-weight: 600; color: var(--ink); }
+.proverb-box p { margin: 4px 0 0; font-size: 13.5px; font-family: "Libre Franklin", sans-serif; color: var(--ink-soft); }
+
+/* Food & Daily Table */
+.food-box {
+  margin: 22px 0;
+  max-width: 740px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+}
+.food-box h4 {
+  margin: 0 0 8px;
+  font: 800 13px "Libre Franklin", sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  color: var(--green);
+}
+.food-box p { margin: 0 0 8px; font-size: 15.5px; color: var(--ink-soft); }
+.food-box p:last-child { margin-bottom: 0; }
+
+/* Country Visual Strip */
+.country-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+  margin: 20px 0;
+  max-width: 780px;
+}
+.country-gallery .photo-frame { aspect-ratio: 4/3; }
+
+/* Myth vs Reality Box (Main Lesson) */
+.myth-box {
+  margin: 22px 0;
+  max-width: 760px;
+  display: grid;
+  gap: 12px;
+}
+.myth-item {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  box-shadow: var(--shadow-sm);
+}
+.myth-side b { display: block; font: 800 11px "Libre Franklin", sans-serif; text-transform: uppercase; letter-spacing: .07em; margin-bottom: 4px; }
+.myth-side.m b { color: var(--red); }
+.myth-side.r b { color: var(--green); }
+.myth-side p { margin: 0; font-size: 14.5px; line-height: 1.48; color: var(--ink-soft); }
+
+/* Curated Rabbit-Hole Cross-Day Links */
+.cross-box {
+  margin-top: 26px;
+  padding: 20px 22px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+.cross-box h3 { margin: 0 0 12px; font-size: 15px; color: var(--blue); text-transform: uppercase; letter-spacing: .06em; }
+.cross-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+.cross-card {
+  text-align: left;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 13px 15px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.cross-card:hover { border-color: var(--blue); background: var(--sky); }
+.cross-card small { font-size: 11px; font-weight: 800; color: var(--red); text-transform: uppercase; letter-spacing: .06em; }
+.cross-card strong { font-size: 14.5px; color: var(--ink); line-height: 1.3; }
+.cross-card span { font: 400 12.8px/1.4 "Literata", serif; color: var(--mute); }
+
+/* Calendar / Passport Mode Tabs */
+.cal-mode-tabs { display: flex; gap: 6px; }
+.cal-mode-tabs button { min-height: 36px; padding: 0 14px; border-radius: 999px; font-size: 13.5px; }
+.cal-mode-tabs button.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+.passport-body { padding: 18px 20px; max-height: 70vh; overflow: auto; }
+.passport-head { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.passport-map {
+  position: relative; width: 100%; aspect-ratio: 2.15 / 1;
+  background: var(--sky); border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+}
+.passport-map svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.stamps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 10px; }
+.stamp-card {
+  border: 2px dashed var(--line);
+  border-radius: 10px;
+  padding: 10px 8px;
+  text-align: center;
+  font-family: "Libre Franklin", sans-serif;
+  background: var(--card);
+  color: var(--mute);
+  cursor: pointer;
+}
+.stamp-card.stamped {
+  border-style: solid;
+  border-color: var(--green);
+  background: var(--green-bg);
+  color: var(--green);
+  transform: rotate(-1.2deg);
+}
+.stamp-card.stamped:nth-child(even) { transform: rotate(1.1deg); }
+.stamp-card b { display: block; font-size: 18px; letter-spacing: .04em; }
+.stamp-card span { display: block; font-size: 12px; font-weight: 700; color: var(--ink); margin-top: 2px; }
+.stamp-card small { display: block; font-size: 10.5px; color: var(--mute); }
+
+/* Quick Flag Review Quiz */
+.review-box {
+  margin-top: 14px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--blue);
+  border-radius: 12px;
+  text-align: center;
+}
+.review-flag { width: 180px; height: 120px; object-fit: contain; border: 1px solid var(--line); border-radius: 8px; background: var(--card); margin: 0 auto 12px; display: block; }
+
+/* Quick Curiosity Modal */
+.curio-body { padding: 20px 22px; font-family: "Libre Franklin", sans-serif; }
+.curio-kicker { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--red); }
+.curio-country { font-size: 24px; font-weight: 800; margin: 4px 0 10px; color: var(--ink); }
+.curio-fact { font: 400 17px/1.58 "Literata", serif; color: var(--ink-soft); margin: 0 0 18px; }
+.curio-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.curio-actions button.primary { background: var(--blue); border-color: var(--blue); color: #fff; }

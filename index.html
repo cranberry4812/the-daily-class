@@ -29,9 +29,23 @@
         <button id="calBtn" aria-label="Open year calendar">Calendar</button>
         <button id="todayBtn" class="today-btn">Today</button>
         <button id="nextBtn" aria-label="Next day">Next ›</button>
+        <button id="curioBtn" class="icon-btn" aria-label="Quick 5-minute curiosity card" title="Random curiosity">✦</button>
+        <button id="timerBtn" class="icon-btn" aria-label="Focus reading timer" title="Focus timer">⏱</button>
         <button id="readerBtn" class="icon-btn" aria-label="Reading theme and text size" title="Reader view">Aa</button>
         <button id="settingsBtn" class="icon-btn" aria-label="Settings, reminders, and offline options" title="Settings &amp; Reminders">⚙</button>
       </nav>
+    </div>
+    <div class="timer-pop" id="timerPop" hidden role="region" aria-label="Focus timer">
+      <div class="tp-display" id="tpDisplay">45:00</div>
+      <div class="rp-pills">
+        <button type="button" data-timer-set="15">15m</button>
+        <button type="button" data-timer-set="45" class="active">45m</button>
+        <button type="button" data-timer-set="60">60m</button>
+      </div>
+      <div class="rp-pills">
+        <button type="button" id="tpStartBtn" class="tp-go">Start</button>
+        <button type="button" id="tpResetBtn">Reset</button>
+      </div>
     </div>
     <div class="reader-pop" id="readerPop" hidden role="region" aria-label="Reading appearance">
       <div class="rp-group">
@@ -120,33 +134,62 @@
     <p id="termPopBody"></p>
   </div>
 
-  <!-- Year Calendar Dialog -->
+  <!-- Year Calendar & World Passport Dialog -->
   <dialog id="calDlg" aria-labelledby="calTitle">
     <div class="dh">
-      <b class="sans" id="calTitle">Your Year: 31 Dec 2026 – 30 Dec 2027</b>
+      <div class="cal-mode-tabs" role="tablist" aria-label="Calendar or Passport">
+        <button type="button" class="active" role="tab" id="calTabDays" data-calmode="days">Year Calendar</button>
+        <button type="button" role="tab" id="calTabPass" data-calmode="passport">World Passport</button>
+      </div>
       <button id="calClose">Close</button>
     </div>
     <div class="cal-stats" id="calStats"></div>
-    <div class="cal-tools">
-      <input type="search" id="calSearch" placeholder="Search country or topic…" aria-label="Search country or topic">
-      <div class="cal-filters" id="calFilters" role="group" aria-label="Filter by subject">
-        <button type="button" class="active" data-subj="all">All</button>
-        <button type="button" data-subj="History">History</button>
-        <button type="button" data-subj="Literature">Literature</button>
-        <button type="button" data-subj="Science">Science</button>
-        <button type="button" data-subj="Art">Art</button>
-        <button type="button" data-subj="Music">Music</button>
-        <button type="button" data-subj="Philosophy &amp; Ideas">Philosophy</button>
+    <div id="calDaysPane">
+      <div class="cal-tools">
+        <input type="search" id="calSearch" placeholder="Search country or topic…" aria-label="Search country or topic">
+        <div class="cal-filters" id="calFilters" role="group" aria-label="Filter by subject">
+          <button type="button" class="active" data-subj="all">All</button>
+          <button type="button" data-subj="History">History</button>
+          <button type="button" data-subj="Literature">Literature</button>
+          <button type="button" data-subj="Science">Science</button>
+          <button type="button" data-subj="Art">Art</button>
+          <button type="button" data-subj="Music">Music</button>
+          <button type="button" data-subj="Philosophy &amp; Ideas">Philosophy</button>
+        </div>
+        <button type="button" id="calNextUnfin" class="cal-jump-btn">Next unfinished ›</button>
       </div>
-      <button type="button" id="calNextUnfin" class="cal-jump-btn">Next unfinished ›</button>
+      <div class="months" id="calMonths"></div>
+      <div class="legend">
+        <span class="legend-item"><span class="swatch has"></span> Full lesson ready</span>
+        <span class="legend-item"><span class="swatch"></span> Syllabus preview</span>
+        <span class="legend-item"><span class="swatch d"></span> Completed</span>
+        <span class="legend-item"><span class="swatch cur"></span> Currently viewing</span>
+      </div>
     </div>
-    <div class="months" id="calMonths"></div>
-    <div class="legend">
-      <span class="legend-item"><span class="swatch has"></span> Full lesson ready</span>
-      <span class="legend-item"><span class="swatch"></span> Syllabus preview</span>
-      <span class="legend-item"><span class="swatch d"></span> Completed</span>
-      <span class="legend-item"><span class="swatch cur"></span> Currently viewing</span>
+    <div id="calPassPane" hidden>
+      <div class="passport-body">
+        <div class="passport-head">
+          <div>
+            <h3 style="margin:0">Your 195-Country World Atlas</h3>
+            <p class="sans" id="passSub" style="margin:4px 0 0;color:var(--mute);font-size:13.5px">Every finished day stamps its country in emerald green.</p>
+          </div>
+          <button type="button" id="reviewStartBtn" class="cal-jump-btn">Quick Flag Review Quiz</button>
+        </div>
+        <div class="passport-map" id="passMap"></div>
+        <div id="reviewArea" hidden></div>
+        <h4 class="sans" style="margin:18px 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.07em;color:var(--red)">Passport Stamps</h4>
+        <div class="stamps-grid" id="stampsGrid"></div>
+      </div>
     </div>
+  </dialog>
+
+  <!-- Quick 5-Minute Curiosity Dialog (Anti-Doomscroll) -->
+  <dialog id="curioDlg" class="narrow" aria-labelledby="curioTitle">
+    <div class="dh">
+      <b class="sans" id="curioTitle">Quick Curiosity · Instead of Scrolling</b>
+      <button id="curioClose">Close</button>
+    </div>
+    <div class="curio-body" id="curioBody"></div>
   </dialog>
 
   <!-- Settings, Reminder & Offline Dialog -->

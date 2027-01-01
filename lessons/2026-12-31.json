@@ -3,120 +3,215 @@
   "day": 1,
   "country": {
     "cca2": "CR",
-    "lede": "A bridge between two continents and two oceans, Costa Rica traded a standing army for schools, clinics, and one of Earth's richest networks of protected rainforests.",
+    "capitalTz": "America/Costa_Rica",
+    "areaKm2": 51100,
+    "popNum": 5152950,
+    "lede": "A narrow bridge between two continents and two oceans that abolished its army, grows nearly 6% of Earth's biodiversity, and hides quirks from gender-switching orchids to the world's most mysterious stone spheres.",
     "facts": [
-      ["Capital", "San José"],
+      ["Capital", "San José", "1,170 m elevation"],
       ["Population", "5,152,950", "2025 · World Bank"],
       ["Area", "51,100 km²", "CIA World Factbook"],
       ["Languages", "Spanish (official); Mekatelyu, Bribri, Cabécar"],
       ["Currency", "Costa Rican colón (CRC)"],
       ["Independence", "15 September 1821", "from Spain"],
-      ["Region", "Central America", "Pacific & Caribbean coasts"]
+      ["Region", "Central America", "Pacific & Caribbean coasts"],
+      ["Time zone", "UTC−6", "no daylight saving time"]
     ],
-    "note": "Costa Rica covers roughly 0.03% of Earth's land area yet shelters nearly 5–6% of the world's known biodiversity, thanks to its volcanic mountains, twin ocean coasts, and position linking North and South America.",
-    "photo": {
-      "title": "Arenal Volcano, Costa Rica",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Arenal_volcano_%2870785p%29_%28cropped%29.jpg/960px-Arenal_volcano_%2870785p%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p)_(cropped).jpg",
-      "caption": "Arenal Volcano rises over northern Costa Rica's tropical lowlands. Active volcanic chains run like a spine down the center of the country, enriching the soil for coffee and rainforest ecosystems alike.",
-      "author": "Rhododendrites",
-      "license": "CC BY-SA 4.0",
-      "alt": "Conical green volcano peak rising above misty tropical forest in Costa Rica"
-    },
+    "flagMeaning": [
+      "Blue stripes: the sky, opportunities, idealism, and the two oceans (Pacific and Caribbean).",
+      "White stripes: peace, wisdom, and happiness.",
+      "Double-width red stripe: warmth, generosity, and courage—inspired by the French tricolor after the 1848 revolutions in Europe.",
+      "Note: Costa Rica's flag with NO coat of arms is the civil flag; adding the crest turns it into the official state flag!"
+    ],
+    "surprises": [
+      "Costa Rica didn't learn it was independent from Spain until nearly a month after it happened—the news traveled south by mule from Guatemala in October 1821.",
+      "The Nicoya Peninsula is one of the world's five famous 'Blue Zones,' where researchers document an unusually high share of residents living actively past age 100.",
+      "On average, Costa Rica produces roughly 98% of its electricity from renewable sources (hydro, geothermal, wind, and solar)—running entire stretches of months on zero fossil fuels for power generation.",
+      "You can watch sunrise over the Caribbean and sunset over the Pacific on the exact same day: the narrowest drive across the country takes under five hours.",
+      "Costa Rica has zero McDonald's-style military draft, zero standing army—yet maintains one of Central America's highest literacy rates (above 97%) and longest life expectancies."
+    ],
+    "note": "Costa Rica covers roughly 0.03% of Earth's land surface yet shelters nearly 5–6% of the world's documented biodiversity—more than all of Europe combined in certain insect and orchid groups. In 2026 alone, biologists were still cataloging previously unknown species inside its cloud forests.",
+    "photos": [
+      {
+        "title": "Arenal Volcano, Costa Rica",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Arenal_volcano_%2870785p%29_%28cropped%29.jpg/960px-Arenal_volcano_%2870785p%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_(70785p)_(cropped).jpg",
+        "caption": "Dormant since 2010 after a 42-year eruptive cycle that began in 1968, Arenal anchors a volcanic spine enriching Costa Rica's coffee soils and fueling geothermal power plants.",
+        "author": "Rhododendrites",
+        "license": "CC BY-SA 4.0",
+        "alt": "Conical green volcano peak rising above misty tropical forest in Costa Rica"
+      },
+      {
+        "title": "Diquís Stone Spheres (Parque de las Esferas)",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Parque_de_las_Esferas_de_Costa_Rica.JPG/960px-Parque_de_las_Esferas_de_Costa_Rica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Parque_de_las_Esferas_de_Costa_Rica.JPG",
+        "caption": "UNESCO-listed carved stone spheres sculpted by Indigenous Diquís chiefdoms (c. 500–1500 CE) using hard stone pecking and sand polishing—some measuring over 2 meters across.",
+        "author": "Axxis10",
+        "license": "CC BY-SA 3.0",
+        "alt": "Large smooth prehistoric carved stone sphere displayed on green grass in Costa Rica"
+      },
+      {
+        "title": "Resplendent Quetzal, San Gerardo de Dota",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg/960px-Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Resplendent_quetzal_san_gerardo_de_dota_3.31.24_DSC_3989-topaz-denoiseraw.jpg",
+        "caption": "Cloud-forest jewel once sacred to Mesoamerican kings. Males grow iridescent emerald tail plumes over 60 cm long—yet those glittering greens vanish to brownish black in dim light because they come from microscopic structural feathers, not pigment.",
+        "author": "lwolfartist",
+        "license": "CC BY 2.0",
+        "alt": "Emerald-green and crimson resplendent quetzal perched on a mossy cloud forest branch"
+      },
+      {
+        "title": "Gallo Pinto — Costa Rica's Daily Breakfast",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Gallo_Pinto.jpg/960px-Gallo_Pinto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Gallo_Pinto.jpg",
+        "caption": "Literally 'spotted rooster'—day-old white rice fried with black beans, bell pepper, cilantro, and dark Salsa Lizano, served beside sweet fried plantains and eggs.",
+        "author": "Gmasmcal",
+        "license": "CC BY 4.0",
+        "alt": "Plate of Costa Rican gallo pinto rice and black beans"
+      }
+    ],
     "glossary": [
       ["Biodiversity", "The variety of living species—plants, animals, fungi, and microorganisms—found within a habitat or country."],
       ["Land bridge", "A narrow strip of land connecting two larger landmasses, allowing plants, animals, and people to migrate between them."],
       ["Cordillera", "An extensive chain of mountain ranges, such as the volcanic cordilleras running down Costa Rica's center."],
-      ["Pura vida", "Literally 'pure life'—a Costa Rican greeting, farewell, and outlook emphasizing gratitude, calm, and community."]
+      ["Pura vida", "Literally 'pure life'—a Costa Rican greeting, farewell, and outlook emphasizing gratitude, calm, and community."],
+      ["Blue Zone", "One of a handful of world regions where demographic studies note unusually high shares of healthy centenarians."],
+      ["Salsa Lizano", "A mildly tangy, slightly sweet brown vegetable-and-spice condiment invented in Alajuela in 1920—virtually mandatory on every Tico table."],
+      ["Mekatelyu", "Limonese Creole English spoken along Costa Rica's Afro-Caribbean coast; the name derives from the phrase 'make I tell you.'"]
     ],
     "sections": [
       {
         "h": "Geography Between Two Oceans",
         "p": [
-          "Stretch your eyes along the narrow Isthmus of Central America and you find Costa Rica tucked between Nicaragua to the north and Panama to the south. Though its land area is roughly 51,100 square kilometers—about the size of West Virginia or Slovakia—the country spans an extraordinary range of climates in just a few hours' drive. Warm Caribbean plains sit in the east, rugged volcanic mountain chains climb past 3,800 meters in the interior, and long Pacific beaches curve down the west.",
-          "Geologically, Costa Rica is young and restless. Millions of years ago, rising tectonic forces lifted this strip of land from the sea, forging a land bridge between North and South America. That Great American Biotic Interchange let jaguars and tapirs move south while sloths and hummingbirds spread north. Today, cloud forests like Monteverde trap drifting ocean mist high in the cordilleras, watering orchids, resplendent quetzals, and amphibians found nowhere else on Earth."
+          "Stretch your eyes along the narrow Isthmus of Central America and you find Costa Rica tucked between Nicaragua to the north and Panama to the south. Though its land area is roughly 51,100 square kilometers—slightly smaller than West Virginia—the country packs an astonishing stack of climates into a single afternoon's drive. Humid Caribbean lowlands and turtle-nesting beaches line the east; rugged volcanic cordilleras climb to 3,820 meters at Cerro Chirripó in the center; and surfing bays, mangrove estuaries, and tropical dry forests curve down the Pacific west.",
+          "Geologically, Costa Rica is remarkably young. Only around three million years ago did relentless tectonic subduction push this volcanic arc cleanly above the waves, slamming a land bridge between North and South America. That Great American Biotic Interchange let jaguars, deer, and tapirs trot southward while giant sloths, armadillos, and opossums spread north—and severed the Atlantic from the Pacific, altering ocean currents like the Gulf Stream and nudging northern glaciers into Ice Age cycles! Today, misty cloud forests like Monteverde comb moisture directly out of drifting trade winds, nurturing over 1,400 species of orchids and nearly 920 recorded bird species.",
+          "Nowhere is that density wilder than the remote Osa Peninsula in the southwest. Corcovado National Park—called 'the most biologically intense place on Earth' by National Geographic—holds roughly 2.5% of the entire planet's biodiversity inside a peninsula you could cross on foot in a day. It is the only pocket of Costa Rica where all four native monkey species (howler, white-faced capuchin, spider, and endangered Central American squirrel monkey) naturally share the same canopy."
         ]
       },
       {
-        "h": "Indigenous Heritage and Colonial History",
+        "h": "Diquís Spheres and a Quiet Colonial Backwater",
         "p": [
-          "Long before Spanish ships arrived, diverse Indigenous societies thrived across these valleys and coasts. In southern Costa Rica, the Diquís chiefdoms crafted hundreds of remarkably round stone spheres—some weighing more than 15 tons—out of gabbro and other hard rock between roughly 500 and 1500 CE. Today those Precolumbian Chiefdom Settlements with Stone Spheres are recognized as a UNESCO World Heritage Site. Although Christopher Columbus anchored off the Caribbean coast in 1502 and Spanish colonists eventually claimed the land, Costa Rica lacked the vast gold and silver deposits that drew heavy investment elsewhere in the empire. It remained a comparatively remote agricultural province until joining Central America's declaration of independence from Spain on 15 September 1821."
+          "Long before Spanish ships appeared, sophisticated Indigenous societies—including the Bribri, Cabécar, Brunka, and Diquís chiefdoms—inhabited these valleys. Between roughly 500 and 1500 CE, Diquís artisans in southern Costa Rica shaped more than 300 remarkably smooth stone spheres (las esferas) out of hard igneous rock like gabbro, ranging from baseball-sized ornaments to colossal 16-ton globes more than two meters wide. How did they round them without steel chisels or iron files? Archaeologists believe makers gently heated boulders, tapped away loosened outer flakes with harder hammerstones, and then polished the surfaces with sand and leather. Their exact purpose—celestial markers, status symbols beside chiefs' houses, or clan emblems—remains partly mysterious, and in 2014 UNESCO inscribed them as a World Heritage Site.",
+          "When Christopher Columbus anchored off Isla Uvita (near modern Limón) in 1502, Spanish chroniclers named the coast 'Costa Rica' ('Rich Coast') hoping for gleaming gold mines. Instead, they encountered dense jungle, steep mud trails, and very little silver or gold. That disappointment quietly became a blessing: neglected by imperial treasuries, Costa Rica missed the vast feudal plantation estates that entrenched stark inequality elsewhere in Central America. Smallholder family farmers grew their own food in the cool Central Valley until news of independence from Spain finally arrived by muleback on 13 October 1821—nearly a month after the declaration in Guatemala City!"
         ]
       },
       {
-        "h": "A Democracy Without an Army",
+        "h": "Coffee Barons, Bananas, and the 1948 Sledgehammer",
         "p": [
-          "Costa Rica's modern identity was forged in 1948. After a brief but bitter civil war following a disputed election, provisional leader José Figueres Ferrer made a dramatic decision: on 1 December 1948, he formally abolished the country's standing military, symbolically striking a wall of the Bellavista barracks with a sledgehammer. The 1949 constitution cemented that choice, redirecting defense spending into public education, universal healthcare, and infrastructure. Over the next several decades, Costa Rica became one of Latin America's most stable democracies, earning a Nobel Peace Prize in 1987 for President Óscar Arias Sánchez's role in ending regional civil wars."
+          "In the 19th century, coffee turned the Central Valley prosperous—funding San José's ornate National Theatre (built in 1897 with a voluntary coffee-export tax and illuminated with electric light just years after Edison's Menlo Park demonstration!). Meanwhile, along the hot Caribbean coast, American railroad builder Minor C. Keith built banana plantations linked by rail, recruiting thousands of Jamaican and Afro-Caribbean workers who forged Limón's unique architecture, calypso music, and Mekatelyu creole language.",
+          "Costa Rica's defining modern moment struck in 1948. After a disputed presidential election sparked a 44-day civil war claiming roughly 2,000 lives, provisional leader José Figueres Ferrer made an astonishing gamble: on 1 December 1948, he stepped up to San José's Bellavista barracks, swung a sledgehammer against its fortress wall, and formally abolished Costa Rica's standing military. The 1949 constitution cemented the ban, converting the barracks into a national art museum and pouring defense budgets into public schools, rural clinics, and roads. In 1987, President Óscar Arias Sánchez won the Nobel Peace Prize for brokering regional peace accords during Central America's Cold War conflicts."
         ]
       },
       {
-        "h": "Conservation, Energy, and Daily Life",
+        "h": "Forests Reborn and Everyday Tico Life",
         "p": [
-          "By the 1970s and 1980s, rapid deforestation threatened Costa Rica's rainforests. In response, the government partnered with scientists and local communities to create an expansive national park system and pioneer a payment-for-ecosystem-services program that paid landowners to preserve and regrow forest cover. Today, more than a quarter of the country's land enjoys some form of protected status, and Costa Rica regularly generates well over 95% of its electricity from renewable sources—chiefly hydro, geothermal, wind, and solar power. Its economy mixes eco-tourism, coffee, pineapples, and bananas with high-tech exports such as medical devices and microchips.",
-          "Culturally, Costa Ricans often call themselves 'Ticos' and greet neighbors with the phrase 'pura vida'—a flexible expression meaning hello, goodbye, thank you, and an everyday reminder not to rush life. Alongside Spanish, coastal and highland communities preserve Afro-Caribbean Limonese Creole (Mekatelyu) and Indigenous languages including Bribri and Cabécar."
+          "Costa Rica is not a mythically untouched paradise—between the 1950s and 1980s, cattle ranching stripped forest cover down from roughly 75% to barely 21%! What makes its story extraordinary is the reversal. In the 1990s, the government taxed fossil fuels to fund a pioneering Payment for Ecosystem Services program, literally paying rural landowners cash to keep trees standing, protect watersheds, and let pastures regrow into jungle. Forest cover rebounded past 52–59%—making Costa Rica the first tropical nation to reverse severe deforestation decisively.",
+          "Daily life moves at a gentler cadence summed up by the nickname 'Ticos'—borrowed from the affectionate Spanish suffix '-tico' (saying 'momentico' instead of 'momentito' for 'just a moment'). Streets in San José famously lacked formal street numbers for decades, using quirky landmark directions instead: '200 meters north of the old Higuerón tree, beside the yellow bakery.' Even today, neighbors linger on porches over chorreador pour-over coffee, celebrate Christmas with handmade pork tamales wrapped in banana leaves, and answer every 'How are you?' with 'Pura vida!'"
         ]
       }
     ],
+    "niche": [
+      "The 'Ghost Address' System: Until recent GPS mapping caught up, Costa Rica had virtually no street numbers—real legal addresses literally read things like '150 meters south of the former pharmacy where the white dog used to sit' (even after the pharmacy closed thirty years ago!).",
+      "A Plant That Pollinates With Violence & Time: Certain Costa Rican Dracula orchids mimic mushroom gills to fool fungus gnats, while the famed 'bucket orchid' traps male orchid bees inside a slick liquid pool—forcing them to squeeze out one tiny escape tunnel that glues pollen sacs onto their backs.",
+      "The Glass Frog's Vanishing Blood: Native Costa Rican glass frogs have translucent bellies so clear you can watch their red hearts beat. While sleeping on green leaves, they hide nearly 90% of their red blood cells inside their liver, turning almost completely transparent to evade predators!",
+      "Two Capital Cities? Cartago was Costa Rica's colonial capital until 1823, when a miniature civil war called the Battle of Ochomogo shifted the capital just 20 km west to San José—which today sits beside an old volcano-heated valley.",
+      "The Blue River That Isn't Painted: Río Celeste in Tenorio Volcano National Park looks impossibly neon turquoise not from algae or dye, but from Rayleigh-like light scattering (Mie scattering) caused by aluminosilicate nanoparticles suspended where two clear mountain streams collide and shift pH.",
+      "Pachuco & Limonese Calypso: Along the Caribbean coast, Afro-Costa Rican legend Walter Ferguson—who recorded songs straight onto cassette tapes from his porch in Cahuita for decades without leaving town—is honored as the 'King of Costa Rican Calypso.'"
+    ],
+    "languageBite": {
+      "phrases": [
+        {"phrase": "Pura vida", "pronounce": "POO-rah VEE-dah", "meaning": "Hello, goodbye, thank you, 'all good' — the national philosophy."},
+        {"phrase": "Tuanis", "pronounce": "TOO-ah-nees", "meaning": "Cool, awesome (borrowed from old Costa Rican youth slang 'muy buenos' reversed in syllables!)."},
+        {"phrase": "Mae", "pronounce": "MAH-eh", "meaning": "Dude / buddy / friend — used warmly between friends of any age."},
+        {"phrase": "Un momentico", "pronounce": "oon moh-men-TEE-koh", "meaning": "Just a little moment — example of the '-tico' suffix giving Ticos their nickname."},
+        {"phrase": "What a gwaan?", "pronounce": "wah GWAHN", "meaning": "'What's going on?' in Limonese Mekatelyu Creole on the Caribbean coast."}
+      ],
+      "proverb": {
+        "text": "Dime con quién andas y te diré quién eres.",
+        "meaning": "'Tell me who you walk with, and I'll tell you who you are.' A gentle reminder that your daily company—and habits—quietly shape your character."
+      }
+    },
+    "food": {
+      "national": "Casado (literally 'married man') — a generous lunchtime plate 'marrying' steamed rice, seasoned black or red beans, sweet fried plantains (maduros), crisp cabbage-and-tomato salad, a tortilla, and a protein (grilled fish, chicken, or beef).",
+      "daily": "Mornings start with gallo pinto (day-old rice and black beans sizzled with red bell pepper, onion, cilantro, and Salsa Lizano) alongside fresh tropical fruit and coffee dripped through a cloth sock hanging from a wooden stand called a chorreador. At 3:00 PM comes 'cafecito'—afternoon coffee paired with cornmeal empanadas or sweet bread.",
+      "cookAtHome": "Quick 10-minute Gallo Pinto: sauté diced onion, red bell pepper, and garlic in oil, stir in 1 cup drained cooked black beans (with 2 tbsp bean broth), 2 cups cold day-old cooked white rice, 1–2 tbsp Worcestershire sauce (closest everyday swap for Salsa Lizano), a squeeze of lime, and a handful of chopped cilantro. Top with a fried egg!"
+    },
     "sources": [
       ["World Bank Open Data: Costa Rica Population (2025)", "https://data.worldbank.org/country/CR"],
       ["Britannica: Costa Rica", "https://www.britannica.com/place/Costa-Rica"],
       ["UNESCO: Precolumbian Chiefdom Settlements with Stone Spheres of the Diquís", "https://whc.unesco.org/en/list/1453/"],
+      ["Duke University / Science (2022): Glassfrogs hide red blood cells in their liver while sleeping", "https://www.science.org/doi/10.1126/science.abl6620"],
       ["CIA World Factbook: Costa Rica", "https://www.cia.gov/the-world-factbook/countries/costa-rica/"]
     ]
   },
   "main": {
     "title": "Prehistoric Cave Art: The First Pictures",
-    "lede": "Long before anyone wrote a sentence or built a city, early humans crawled into limestone caves with charcoal, ochre, and firelight—and turned rock walls into humanity's oldest surviving galleries.",
-    "note": "Lascaux Cave in France was closed to the general public in 1963 because visitors' breath, moisture, and electric lights fueled green algae and crystal damage on the paintings. Scholars now study the originals briefly while the public visits precision replicas like Lascaux II and IV.",
+    "lede": "Long before anyone wrote a sentence, forged bronze, or stacked a brick wall, early humans crawled deep into limestone caves with charcoal, ochre, and firelight—and turned rock walls into humanity's oldest surviving galleries.",
+    "note": "Lascaux Cave in France was closed to the general public in 1963 because visitors' breath, moisture, and electric lights fueled green algae and white calcite crystals across the walls. Scholars now study the originals only briefly while the public visits precision replicas (Lascaux II and IV).",
     "glossary": [
       ["Ochre", "A natural earth pigment rich in iron oxide that produces red, yellow, brown, and warm orange hues when ground into powder."],
       ["Figurative art", "Art that depicts recognizable real-world subjects such as animals, human figures, or scenes, rather than purely abstract marks."],
       ["Aurochs", "A large species of wild cattle that once roamed Europe, Asia, and North Africa before going extinct in the 17th century."],
-      ["Uranium-series dating", "A radiometric method that measures uranium decaying into thorium inside thin mineral crusts growing over cave paint, revealing a minimum age."],
+      ["Uranium-series dating", "A radiometric method measuring uranium decaying into thorium inside thin mineral crusts growing over cave paint, revealing a minimum age."],
       ["Polychrome", "Painted in multiple colors—famously used for the shaded bison on the ceiling of Altamira Cave in Spain."],
-      ["Palimpsest / overpainting", "Placing new drawings directly on top of older ones, suggesting the act of painting mattered as much as a single finished scene."]
+      ["Twisted perspective", "Drawing an animal's body in side profile while turning its horns or hooves toward the viewer so defining traits read unmistakably."],
+      ["Palimpsest", "Placing new drawings directly on top of older ones, suggesting the act of painting mattered as much as a single finished scene."],
+      ["Archaeoacoustics", "The study of how ancient spaces—like resonant limestone caves—shaped sound, echoes, singing, and ritual."]
     ],
     "sections": [
       {
-        "h": "Why We Start Art History Underground",
+        "h": "Why Art History Opens Underground",
         "p": [
-          "Humans have probably drawn on bark, sand, skin, and open cliffs for far longer than we can prove. Wind, rain, and sunlight erase almost everything made in the open air. Caves are different. Deep behind narrow rock passages, temperature and humidity stay remarkably steady for tens of thousands of years. Mineral-rich water seeps slowly across limestone walls, laying down a microscopic glaze that can lock fragile charcoal and ground earth pigments safely in place. Because of that rare geological shelter, our surviving window into Paleolithic visual imagination opens mostly underground.",
-          "Walking through a modern museum teaches us to view art as isolated rectangles hung at eye level under even light. Paleolithic cave painting asks us to forget those habits. Early artists worked by flickering animal-fat lamps and pine torches in total darkness, crawling through damp shafts or standing on rough ledges. In the wavering orange glow of a flame, painted horses and bison painted across curved limestone bulges would have appeared to breathe and step right out of the stone."
+          "Humans have almost certainly drawn in wet sand, carved tree bark, painted skin, and marked open-air cliffs for far longer than archaeology can prove. Rain, sunlight, wind, and shifting soils erase almost everything exposed to weather. Deep limestone caves are rare geological vaults. Behind narrow rock squeezes and damp elbows of stone, temperature and humidity remain astonishingly stable for tens of thousands of years. Mineral-rich groundwater slowly films across calcite walls, sealing delicate charcoal dust and ground earth pigments inside microscopic stone glass. Because of that accidental preservation bias, our surviving window into Paleolithic visual imagination opens almost entirely underground.",
+          "Modern museums train our eyes to expect isolated rectangular canvases hung evenly under bright white LEDs. Step mentally into a Paleolithic cave and throw every one of those habits away. Artists carried flickering juniper torches or tiny cupped stone lamps filled with rendered animal fat and twisted moss wicks—sometimes dipping through narrow shafts just wide enough for shoulders. In that dancing orange glow, a painted horse wrapped across a swelling limestone bulge wouldn't look flat at all: shadows shifting behind its painted flank would make its chest seem to heave and stride right out of the dark stone."
         ]
       },
       {
-        "h": "Sulfur, Charcoal, and the Indonesian Discovery",
+        "h": "Sulawesi Overturns the Europe-First Story",
         "p": [
-          "For much of the twentieth century, textbooks claimed that the story of art began in southwestern Europe—specifically in the decorated limestone caves of France and Spain. That Europe-centered narrative has been overturned by remarkable fieldwork in Southeast Asia. In July 2024, researchers from Indonesia's National Research and Innovation Agency (BRIN), Griffith University, and Southern Cross University published a landmark study in the journal Nature dating a figurative painting inside the cave of Leang Karampuang on the island of Sulawesi, Indonesia.",
-          "The scene at Leang Karampuang depicts a wild Sulawesi warty pig beside three small human-like figures, one holding an elongated object near the pig's throat and another seeming to leap or reach overhead. Using laser-ablation uranium-series imaging on tiny layers of calcium carbonate crust formed directly on top of the red pigment, the team established a minimum age of at least 51,200 years. Because the crust grew after the artist painted the image, the painting itself is at least that old—and possibly older. That pushed back the oldest reliably dated narrative artwork, proving that visual storytelling was flourishing across Island Southeast Asia millennia before the most famous Ice Age caves of Europe were painted."
+          "For nearly a century, Western art-history textbooks opened with a neat but misleading claim: human painting began in southwestern France and northern Spain. Then fieldwork in Island Southeast Asia shattered that map. First came stenciled hands and warty pigs dated to 40,000–45,500 years ago inside limestone karsts on Sulawesi, Indonesia. Then, in July 2024, researchers from Indonesia's National Research and Innovation Agency (BRIN), Griffith University, and Southern Cross University published a stunning paper in the journal Nature dating a narrative scene inside the cave of Leang Karampuang on Sulawesi.",
+          "Painted in deep red-purple pigment across a high ceiling panel, the scene shows a wild Sulawesi warty pig beside three small human-like figures—one reaching overhead, one seemingly holding a slender tool near the pig's muzzle, and another poised in dynamic motion. How do you date mineral paint that holds no organic carbon? Water trickling through limestone deposits razor-thin white crusts of calcium carbonate right over the pigment. Those crusts trap microscopic uranium atoms, which decay steadily into thorium like a geological stopwatch. Using laser-ablation uranium-series imaging to sample only the very oldest mineral slice touching the paint, the team proved the crust formed at least 51,200 years ago. Because the crust grew AFTER the paint dried, the storytelling scene underneath must be at least 51,200 years old—making it humanity's oldest reliably dated figurative narrative art."
         ]
       },
       {
-        "h": "Chauvet: Predators and Protocinema in France",
+        "h": "Chauvet: Predators, Charcoal, and Protocinema",
         "p": [
-          "Across Eurasia, Europe's oldest celebrated painted sanctuary lies at Chauvet-Pont-d'Arc in southern France. Rediscovered by three spelunkers in December 1994—and sealed naturally by a rockfall tens of thousands of years earlier—Chauvet contains hundreds of astonishingly confident drawings dated primarily between about 36,000 and 30,000 years ago. Unlike later European caves dominated by grazing prey animals, Chauvet teems with formidable carnivores and giants: cave lions, woolly rhinoceroses, mammoths, cave bears, and owls.",
-          "What shocks art historians most at Chauvet is the artists' command of illusion. Rather than drawing flat, stiff outlines, they scraped the dark rock wall lighter to create smooth tonal gradients, layered charcoal smudging beneath necks and bellies to evoke volume, and wrapped animals across natural ridges of stone. A famous panel of horses appears to burst forward in overlapping arcs, while a rhinoceros with multiple curved horns creates an impression of motion so vivid that filmmakers have described it as a precursor to animation."
+          "Travel half a world west to southern France's Ardèche Gorge and you meet Chauvet-Pont-d'Arc—discovered by three speleologists in December 1994 when a cool draft of air led them through a tight rock fissure sealed by an ancient cliff collapse tens of thousands of years earlier. Radiocarbon dating places Chauvet's primary painting phases between roughly 36,000 and 30,000 years ago, making it nearly twice as old as Lascaux.",
+          "What stops art historians cold inside Chauvet is the subject matter and technique. Most later European caves overflow with grazing prey—deer, horses, cattle. Chauvet swarms with formidable predators and giants: stalking cave lions with whiskers flicking, dueling woolly rhinoceroses, towering cave bears, mammoths, and even a rare owl scratched delicately into soft clay. Instead of flat outlines, Chauvet's masters scraped dark walls lighter for tonal highlights, blended charcoal with bare palms to model soft muscle volume beneath necks and bellies, and superimposed repeating outlines—like a charging rhinoceros drawn with multiple curved horns—evoking frantic motion twenty-five thousand years before cinema."
         ]
       },
       {
-        "h": "Lascaux and Altamira: Color, Scale, and Mystery",
+        "h": "Altamira and Lascaux: The Golden Age of Ice Age Murals",
         "p": [
-          "Jump forward roughly fifteen thousand years from Chauvet and you arrive at the golden age of Ice Age mural painting: Altamira in northern Spain and Lascaux in France's Dordogne Valley. At Altamira—first recognized by young María Sanz de Sautuola in 1879 when she looked up at the ceiling and cried 'Bulls!'—artists worked in vivid red ochre and black charcoal to create polychrome bison tucked onto natural domed bosses of rock, giving the animals three-dimensional weight. For years leading scholars doubted the paintings were genuinely ancient because they looked too sophisticated; only later discoveries across France proved prehistoric artists possessed immense technical skill.",
-          "Lascaux, stumbled upon in September 1940 by four teenagers whose dog slipped into a hillside hole, holds roughly 600 painted images and nearly 1,500 engravings, dated by Smarthistory and The Metropolitan Museum of Art to around 16,000–14,000 BCE (roughly 17,000–18,000 years ago). In the sweeping Hall of the Bulls, a colossal black aurochs stretches over five meters across the pale calcite wall, flanked by galloping horses and stags. Notice an eerie detail: almost every animal is shown in strict side profile, yet its horns or hooves are twisted toward the viewer so its defining silhouette reads clearly—a strategy called twisted perspective."
+          "Fast-forward roughly fifteen millennia to Altamira in northern Spain and Lascaux in France's Dordogne Valley. Altamira holds one of archaeology's most moving human stories. In 1879, Spanish amateur archaeologist Marcelino Sanz de Sautuola crawled inside with his young daughter María. While Marcelino stared down digging the floor for flint tools, small María glanced up at the low ceiling by lantern light and shouted: 'Look, Papa—oxen!' Overhead swept dozens of rich polychrome bison shaded in deep red ochre and charcoal black, cleverly fitted right onto bulging rock bosses so each animal swelled into three dimensions. Leading European experts publicly accused Sautuola of hiring a modern painter to fake them—refusing to believe Ice Age humans possessed such skill! Sautuola died heartbroken in 1888 before French discoveries vindicated him completely.",
+          "Lascaux—stumbled upon in September 1940 by four teenage boys chasing their dog Robot down an uprooted pine hole—holds over 600 paintings and nearly 1,500 engravings dated by Smarthistory and The Met to roughly 16,000–14,000 BCE. In its soaring Hall of the Bulls, a colossal black aurochs stretches over five meters across gleaming white calcite. Look closely at nearly every animal: bodies stand in strict side profile, yet horns and hooves twist cleanly toward you—twisted perspective—ensuring the animal's unmistakable silhouette reads in one flickering heartbeat."
         ]
       },
       {
-        "h": "The Painter's Toolkit and Unanswered Questions",
+        "h": "Chemistry, Sound, and What We Still Cannot Know",
         "p": [
-          "Paleolithic artists worked with deliberate chemistry and engineering. Their palette relied on mineral pigments: black from charcoal or manganese dioxide; warm reds, yellows, and browns from ground iron-rich ochre; and white from chalk or kaolin clay. Excavations at caves like Blombos in South Africa even turned up 100,000-year-old abalone shells used as mixing bowls with stone grinding tools. Artists applied paint with fingers, moss pads, animal-hair brushes, or hollowed bones used to blow liquid pigment around an outstretched hand, leaving eerie hand stencils.",
-          "What did all this work mean? Honest historians admit we cannot be certain. Because the images lie far from living areas—sometimes requiring tight climbs over slick stone—scholars generally doubt they were casual decoration. Leading hypotheses include hunting or seasonal rituals, spiritual encounters (perhaps involving shamans seeking visions in acoustic echoing chambers), shared visual encyclopedias teaching young people about animal behavior, and collective ceremonies binding small communities together. One striking clue is overpainting: at both Chauvet and Lascaux, animals were repeatedly painted right over earlier animals. That suggests the ritual act of making the image mattered at least as much as preserving a pristine gallery wall."
+          "Prehistoric painters operated like practical chemists. Red, orange, and yellow came from ground iron-rich ochre; deep black came from charred wood or crushed manganese dioxide; bright white came from chalk or kaolin clay. Excavations at Blombos Cave in South Africa even unearthed 100,000-year-old abalone shells stained inside with mixed ochre, marrow fat, charcoal, and quartz grit—the oldest known artist's paint kit! Artists applied pigment using chewed twigs, fingers, moss pads, fur brushes, or hollow bird bones blown like airbrushes around a pressed palm, leaving unmistakable ghostly hand stencils—including hands of women and children.",
+          "Even more intriguing is WHERE painters chose to stop. Studies in archaeoacoustics reveal that painted chambers often ring and boom far more strongly than bare cave passages, amplifying chanting voices or tiny bone flutes right beside painted hoofprints. Why did they do it? Honest historians resist single tidy answers. Some chambers likely served hunting or seasonal ceremonies; others may have taught teenagers animal tracks, marked sacred ancestral territory, or supported visionary trance rituals. One unforgettable clue is overpainting (palimpsest): artists frequently painted fresh horses and bison straight over older masterpieces. Apparently, keeping a pristine gallery mattered far less than the shared human act of making a mark together in the dark."
         ]
+      }
+    ],
+    "myths": [
+      {
+        "myth": "Cave painters lived inside the painted chambers and drew for fun while waiting out rainstorms.",
+        "reality": "Archaeological soot and living debris show people almost always camped near sunlit cave mouths. Painted galleries lie deep in dark, awkward shafts visited deliberately—likely for ritual, storytelling, or teaching."
+      },
+      {
+        "myth": "Art evolved linearly from Europe's 'primitive stick figures' to modern realism.",
+        "reality": "Sulawesi's 51,200-year-old narrative scene predates Europe's famous caves by millennia, and Chauvet's 36,000-year-old charcoal shading is dramatically MORE naturalistic than many geometric artworks made 20,000 years later!"
+      },
+      {
+        "myth": "Only adult male hunters painted inside caves.",
+        "reality": "Hand-stencil finger-ratio studies (and small palm sizes in several European and Indonesian caves) strongly suggest women, teenagers, and children also participated."
       }
     ],
     "timeline": {
       "mode": "bp",
       "log": false,
-      "caption": "Fig. 2 — Minimum ages of major Paleolithic figurative cave art sites, measured in years before today.",
+      "caption": "Fig. 2 — Minimum ages of major Paleolithic figurative cave art sites (years before today).",
       "items": [
         ["Lascaux, France (c. 16,000–14,000 BCE)", 17500, "≈17,000–18,000 yrs ago"],
         ["Altamira polychrome bison, Spain", 16000, "≈14,000–18,000 yrs ago"],
@@ -129,7 +224,8 @@
       ["Nature (2024): Narrative cave art in Indonesia by 51,200 years ago", "https://pmc.ncbi.nlm.nih.gov/articles/PMC11269172"],
       ["The Metropolitan Museum of Art: Lascaux (ca. 15,000 B.C.)", "https://www.metmuseum.org/essays/lascaux-ca-15000-b-c"],
       ["Smarthistory: Hall of Bulls, Lascaux", "https://smarthistory.org/hall-of-bulls-lascaux"],
-      ["UNESCO: Cave of Altamira and Paleolithic Cave Art of Northern Spain", "https://whc.unesco.org/en/list/310/"]
+      ["UNESCO: Cave of Altamira and Paleolithic Cave Art of Northern Spain", "https://whc.unesco.org/en/list/310/"],
+      ["Smithsonian / Science: Blombos Cave 100,000-year-old ochre workshop", "https://humanorigins.si.edu/"]
     ]
   },
   "gallery": [
@@ -137,7 +233,7 @@
       "title": "Hall of the Bulls, Lascaux",
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Lascaux_painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "page": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg",
-      "caption": "Painted horses and aurochs from Lascaux Cave, southwestern France (c. 16,000–14,000 BCE). Notice how the animal bodies are drawn in profile while the horns curve toward the viewer.",
+      "caption": "Painted horses and aurochs from Lascaux Cave, southwestern France (c. 16,000–14,000 BCE). Notice twisted perspective: bodies in profile while horns turn toward the viewer.",
       "author": "EU (Wikimedia Commons)",
       "license": "Public domain"
     },
@@ -145,7 +241,7 @@
       "title": "Polychrome Bison, Cave of Altamira",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg/960px-9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
-      "caption": "A shaded red-ochre and black-charcoal bison from the ceiling of Altamira in northern Spain. Artists used natural rock bulges to make the animal look three-dimensional.",
+      "caption": "Red-ochre and black-charcoal bison from the ceiling spotted by young María Sanz de Sautuola in 1879.",
       "author": "Museo de Altamira y D. Rodríguez",
       "license": "CC BY-SA 3.0"
     },
@@ -153,7 +249,7 @@
       "title": "Paintings from Chauvet Cave (Museum Replica)",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Paintings_from_the_Chauvet_cave_%28museum_replica%29.jpg/960px-Paintings_from_the_Chauvet_cave_%28museum_replica%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Paintings_from_the_Chauvet_cave_(museum_replica).jpg",
-      "caption": "Museum replica of the dynamic charcoal animal panels from Chauvet-Pont-d'Arc, France. Overlapping outlines and shading convey astonishing movement.",
+      "caption": "Dynamic charcoal animal panels from Chauvet-Pont-d'Arc, France—layered shading creates striking movement.",
       "author": "HTO",
       "license": "Public domain"
     }
@@ -169,20 +265,20 @@
   },
   "media": [
     {
-      "kind": "Video",
-      "title": "AP Art History: Global Prehistory || Required Images #1–5",
-      "creator": "Accessible Art History",
-      "youtubeId": "6MhC9oiFI54",
-      "url": "https://www.youtube.com/watch?v=6MhC9oiFI54",
-      "watchFor": "Pay attention to how early artists used natural shapes of rock and animal horns, and notice why scholars caution against thinking of prehistoric art as 'primitive.'"
+      "kind": "Country",
+      "title": "Geography Now! Costa Rica",
+      "creator": "Geography Now",
+      "youtubeId": "DaBEGru_IEc",
+      "url": "https://www.youtube.com/watch?v=DaBEGru_IEc",
+      "watchFor": "Watch how Costa Rica's volcanic spine divides Caribbean and Pacific climates—and why its lack of an army shapes its regional identity."
     },
     {
-      "kind": "Video",
-      "title": "Teenagers Found a 17,000-Year-Old Painted Cave. 23 Years Later It Was Sealed",
-      "creator": "FiledFromEarth",
-      "youtubeId": "HrkavSEP7Kw",
-      "url": "https://www.youtube.com/watch?v=HrkavSEP7Kw",
-      "watchFor": "Track how quickly human breath, heat, and electric lighting damaged Lascaux after 1948—and why replicas like Lascaux II and IV became essential."
+      "kind": "Country",
+      "title": "The History of Costa Rica (Episode 46)",
+      "creator": "Why Do Countries Exist",
+      "youtubeId": "sTDamLTuCDk",
+      "url": "https://www.youtube.com/watch?v=sTDamLTuCDk",
+      "watchFor": "Notice how being a neglected, gold-poor Spanish province helped create small independent farms rather than sprawling colonial estates."
     },
     {
       "kind": "Video",
@@ -190,112 +286,74 @@
       "creator": "InkChronia",
       "youtubeId": "SYt7yjT2Fug",
       "url": "https://www.youtube.com/watch?v=SYt7yjT2Fug",
-      "watchFor": "Watch how archaeologists connect Chauvet's painted animals with carved objects like the Lion Man to ask cautious questions about early human belief without overclaiming."
+      "watchFor": "Follow how archaeologists connect Chauvet's painted predators with carved objects like the Lion Man without overclaiming certainty."
+    },
+    {
+      "kind": "Video",
+      "title": "Teenagers Found a 17,000-Year-Old Painted Cave. 23 Years Later It Was Sealed",
+      "creator": "FiledFromEarth",
+      "youtubeId": "HrkavSEP7Kw",
+      "url": "https://www.youtube.com/watch?v=HrkavSEP7Kw",
+      "watchFor": "Track how quickly human breath, heat, and lighting damaged Lascaux after 1948—and why replicas became vital."
     }
   ],
   "flashcards": [
-    {"tag": "Art Term", "front": "Ochre", "back": "Natural earth pigment containing iron oxide used by Paleolithic painters to produce red, yellow, brown, and orange hues."},
-    {"tag": "Key Site", "front": "Leang Karampuang (Sulawesi)", "back": "Indonesian cave containing a figurative scene of human-like figures and a warty pig dated to at least 51,200 years ago (Nature, 2024)."},
-    {"tag": "Dating Method", "front": "Uranium-series dating", "back": "Measures uranium decaying into thorium in calcium carbonate crusts covering cave paint—giving a minimum age for the artwork beneath."},
-    {"tag": "Technique", "front": "Twisted perspective", "back": "Drawing an animal's body in side profile while turning its horns or hooves toward the viewer so its defining traits read unmistakably."},
-    {"tag": "Key Site", "front": "Chauvet-Pont-d'Arc", "back": "French cave (c. 36,000–30,000 years ago) famous for predators like lions and rhinos drawn with shading and overlapping motion."},
-    {"tag": "Key Site", "front": "Lascaux Cave", "back": "Dordogne, France cave discovered in 1940 (c. 16,000–14,000 BCE) holding ~600 paintings; closed to the public in 1963 to stop algae damage."},
-    {"tag": "Country Fact", "front": "Costa Rica's 1948 reform", "back": "Following a brief civil war, Costa Rica abolished its standing army, redirecting funds toward public education and healthcare."},
-    {"tag": "Country Fact", "front": "Diquís stone spheres", "back": "UNESCO-listed giant round stone spheres carved by Indigenous chiefdoms in southern Costa Rica between c. 500 and 1500 CE."},
-    {"tag": "On This Day", "front": "31 December 1879", "back": "Thomas Edison publicly demonstrated an incandescent electric lighting system at Menlo Park, New Jersey."}
+    {"tag": "Art Term", "front": "Ochre", "back": "Natural earth pigment rich in iron oxide yielding red, yellow, brown, and orange hues."},
+    {"tag": "Key Site", "front": "Leang Karampuang (Sulawesi)", "back": "Indonesian cave holding a pig-and-figures narrative scene dated to at least 51,200 years ago (Nature, 2024)."},
+    {"tag": "Dating", "front": "Uranium-series dating", "back": "Measures uranium decaying into thorium in mineral crusts over cave paint—giving a minimum age."},
+    {"tag": "Technique", "front": "Twisted perspective", "back": "Body in side profile, horns/hooves rotated toward viewer for instant clarity."},
+    {"tag": "Biology Niche", "front": "Costa Rican glass frog trick", "back": "While sleeping, it hides nearly 90% of its red blood cells inside its liver to turn almost transparent."},
+    {"tag": "Geography Niche", "front": "Why Río Celeste turns neon blue", "back": "Light scattering off suspended aluminosilicate nanoparticles where two streams meet and shift pH."},
+    {"tag": "Culture Niche", "front": "Costa Rica's 'ghost addresses'", "back": "Traditional landmark directions like '200m north of the old fig tree' instead of street numbers."},
+    {"tag": "Flag", "front": "Civil vs. State flag of Costa Rica", "back": "Plain stripes = civil flag; adding the national coat of arms = official state flag."},
+    {"tag": "On This Day", "front": "31 December 1879", "back": "Thomas Edison publicly demonstrated an incandescent electric lighting system at Menlo Park, NJ."}
   ],
   "timelineQuiz": {
     "prompt": "Order these milestones from earliest (top) to most recent (bottom):",
     "events": [
-      {"label": "Pig-and-figures narrative scene painted at Leang Karampuang, Sulawesi", "date": "≥51,200 yrs ago", "note": "Oldest reliably dated figurative visual storytelling (Nature, 2024)."},
-      {"label": "Chauvet-Pont-d'Arc lions and rhinos drawn in southern France", "date": "≈36,000–30,000 yrs ago", "note": "Remarkable shading and predator imagery."},
-      {"label": "Hall of the Bulls painted at Lascaux Cave", "date": "≈16,000–14,000 BCE", "note": "Late Ice Age polychrome and charcoal murals."},
-      {"label": "Indigenous Diquís chiefdoms carve giant stone spheres in Costa Rica", "date": "≈500–1500 CE", "note": "Now a UNESCO World Heritage Site."},
-      {"label": "Edison lights up Menlo Park for public demonstration", "date": "1879 CE", "note": "First practical electric lighting system shown to the public."},
-      {"label": "Costa Rica abolishes its standing army", "date": "1948 CE", "note": "Constitutionally confirmed in 1949."}
+      {"label": "Pig-and-figures narrative scene painted at Leang Karampuang, Sulawesi", "date": "≥51,200 yrs ago", "note": "Oldest reliably dated figurative visual storytelling."},
+      {"label": "Chauvet-Pont-d'Arc lions and rhinos drawn in southern France", "date": "≈36,000–30,000 yrs ago", "note": "Shading and predator imagery."},
+      {"label": "Hall of the Bulls painted at Lascaux Cave", "date": "≈16,000–14,000 BCE", "note": "Late Ice Age polychrome murals."},
+      {"label": "Diquís chiefdoms carve giant stone spheres in Costa Rica", "date": "≈500–1500 CE", "note": "UNESCO World Heritage Site."},
+      {"label": "News of independence reaches Costa Rica by mule", "date": "13 October 1821", "note": "Nearly a month after declaration in Guatemala."},
+      {"label": "Edison lights Menlo Park for public demonstration", "date": "31 December 1879", "note": "Integrated electric lighting system."},
+      {"label": "Costa Rica abolishes its standing army", "date": "1 December 1948", "note": "Barracks converted into an art museum."}
     ]
   },
   "mapQuiz": [
-    {"code": "CR", "prompt": "Find today's country: Costa Rica (between Nicaragua and Panama).", "note": "Home to Arenal Volcano and the Diquís stone spheres."},
-    {"code": "ID", "prompt": "Find Indonesia, home to the island of Sulawesi and the 51,200-year-old Leang Karampuang cave painting.", "note": "Sulawesi sits east of Borneo across the Makassar Strait."},
-    {"code": "FR", "prompt": "Find France, home to both Lascaux and Chauvet caves.", "note": "Both lie in the limestone valleys of southern France."},
-    {"code": "ES", "prompt": "Find Spain, home to the polychrome bison ceiling of Altamira.", "note": "Altamira sits near the northern Cantabrian coast."},
-    {"code": "US", "prompt": "Find the United States, where Edison illuminated Menlo Park, New Jersey, on 31 December 1879.", "note": "Menlo Park is southwest of New York City."}
+    {"code": "CR", "prompt": "Find today's country: Costa Rica (between Nicaragua and Panama).", "note": "Home to Osa Peninsula, Arenal, and the Diquís spheres."},
+    {"code": "ID", "prompt": "Find Indonesia, home to Sulawesi and the 51,200-year-old Leang Karampuang painting.", "note": "Sulawesi sits east of Borneo."},
+    {"code": "FR", "prompt": "Find France, home to both Lascaux and Chauvet caves.", "note": "Limestone valleys of southern France."},
+    {"code": "ES", "prompt": "Find Spain, home to Altamira's ceiling spotted by María Sanz de Sautuola in 1879.", "note": "Near the northern Cantabrian coast."},
+    {"code": "US", "prompt": "Find the United States, where Edison illuminated Menlo Park in 1879.", "note": "Southwest of New York City."}
   ],
   "quiz": [
-    {
-      "q": "Where is the oldest reliably dated figurative cave painting discovered so far?",
-      "options": ["Lascaux, France", "Altamira, Spain", "Leang Karampuang, Sulawesi (Indonesia)", "Blombos Cave, South Africa"],
-      "answer": 2,
-      "explanation": "A 2024 Nature study dated the narrative pig-and-figures painting in Leang Karampuang, Sulawesi, to at least 51,200 years ago."
-    },
-    {
-      "q": "Why does uranium-series dating of a calcite crust over cave paint give a MINIMUM age?",
-      "options": ["Because the crust decays faster than paint", "Because the mineral crust formed on top of the paint, after it was painted", "Because charcoal absorbs extra uranium", "Because water washes older crusts away"],
-      "answer": 1,
-      "explanation": "If a mineral layer grows directly over a brushstroke, the artwork underneath must be at least as old as that crust."
-    },
-    {
-      "q": "How does Chauvet Cave's animal subject matter stand out compared to later caves like Lascaux?",
-      "options": ["It shows only fish and birds", "It contains mostly fierce predators like lions, cave bears, and rhinos", "It depicts only geometric grids", "It shows human cities and roads"],
-      "answer": 1,
-      "explanation": "Chauvet is unusual for its high proportion of dangerous carnivores and megafauna drawn with sophisticated shading."
-    },
-    {
-      "q": "What is 'twisted perspective' in Paleolithic painting?",
-      "options": ["Painting images upside down on cave ceilings", "Showing a body in side profile while turning horns or hooves toward the viewer", "Scratching away dark rock to create light", "Blowing pigment through a hollow bone"],
-      "answer": 1,
-      "explanation": "Twisted perspective presents an animal's most recognizable features together even when that angle would be impossible in a single snapshot."
-    },
-    {
-      "q": "Why was Lascaux Cave closed to the general public in 1963?",
-      "options": ["A rockfall sealed the entrance", "Tourist breath, moisture, and lighting triggered damaging algae and crystal growth", "To hide newly found gold artifacts", "It was turned into an art school"],
-      "answer": 1,
-      "explanation": "Up to a thousand visitors a day disrupted the cave's delicate microclimate, forcing France to preserve the original behind sealed doors and build replicas."
-    },
-    {
-      "q": "Which mineral pigment produced the warm reds and yellows of prehistoric cave paintings?",
-      "options": ["Lapis lazuli", "Iron-rich ochre", "Indigo dye", "Cinnabar mercury"],
-      "answer": 1,
-      "explanation": "Ochre is a widespread natural earth pigment rich in iron oxide, yielding yellow, orange, brown, and deep red tones."
-    },
-    {
-      "q": "What historic step did Costa Rica take on 1 December 1948?",
-      "options": ["It joined the European Union", "It formally abolished its standing military", "It built the Panama Canal", "It declared independence from Spain"],
-      "answer": 1,
-      "explanation": "After the 1948 civil war, Costa Rica abolished its army and redirected spending toward public education and healthcare."
-    },
-    {
-      "q": "What is the population of Costa Rica according to 2025 World Bank data?",
-      "options": ["About 510,000", "About 5.15 million", "About 15.2 million", "About 51 million"],
-      "answer": 1,
-      "explanation": "World Bank 2025 data places Costa Rica's population at 5,152,950."
-    },
-    {
-      "q": "What are the Diquís stone spheres of southern Costa Rica?",
-      "options": ["Volcanic lava bombs left by Arenal", "Giant carved spheres created by Indigenous chiefdoms (c. 500–1500 CE)", "Spanish colonial cannonballs", "Modern sculpture park installations"],
-      "answer": 1,
-      "explanation": "These precisely rounded spheres—now a UNESCO World Heritage Site—demonstrate remarkable Precolumbian stone-carving skill."
-    },
-    {
-      "q": "What did Thomas Edison demonstrate publicly at Menlo Park on 31 December 1879?",
-      "options": ["The first transatlantic telephone call", "An incandescent electric lighting system", "The first radio broadcast", "The first X-ray photograph"],
-      "answer": 1,
-      "explanation": "Edison lit lampposts and buildings with carbon-filament incandescent bulbs wired as an integrated system."
-    }
+    {"q": "Where is the oldest reliably dated figurative cave painting found so far?", "options": ["Lascaux, France", "Altamira, Spain", "Leang Karampuang, Sulawesi (Indonesia)", "Blombos Cave, South Africa"], "answer": 2, "explanation": "A 2024 Nature study dated the narrative pig-and-figures scene on Sulawesi to at least 51,200 years ago."},
+    {"q": "Why does uranium-series dating of a calcite crust over paint give a MINIMUM age?", "options": ["Calcite decays faster", "The crust formed on top of the paint AFTER it dried", "Charcoal adds uranium", "Rain washes older layers away"], "answer": 1, "explanation": "The artwork underneath must be at least as old as the mineral layer covering it."},
+    {"q": "Who first spotted the famous bison ceiling paintings inside Spain's Altamira Cave in 1879?", "options": ["Picasso", "Young María Sanz de Sautuola", "Marcelino alone", "A French tourist"], "answer": 1, "explanation": "Little María looked up by lantern light and cried 'Look, Papa—oxen!'"},
+    {"q": "What makes the Costa Rican glass frog's camouflage extraordinary while sleeping?", "options": ["It sheds its legs", "It hides ~90% of its red blood cells inside its liver to turn nearly transparent", "It glows bright red", "It digs underground"], "answer": 1, "explanation": "Published in Science (2022), this physiological trick removes red hemoglobin from view."},
+    {"q": "What actually causes Costa Rica's Río Celeste to appear neon turquoise?", "options": ["Blue food dye", "Aluminosilicate nanoparticles scattering sunlight where two streams meet", "Heavy copper mining", "Painted riverbeds"], "answer": 1, "explanation": "When pH shifts at the confluence, tiny mineral particles scatter blue wavelengths."},
+    {"q": "What historic quirk marked Costa Rica's independence in 1821?", "options": ["They declared it underwater", "News didn't arrive by mule from Guatemala until nearly a month later", "Spain gave it away to France", "It happened in 1990"], "answer": 1, "explanation": "Independence was declared 15 Sept 1821; the letter reached Cartago on 13 Oct 1821."},
+    {"q": "What is the key difference between Costa Rica's civil flag and state flag?", "options": ["Different colors", "Civil flag omits the coat of arms; state flag includes it", "One is round", "One has yellow stripes"], "answer": 1, "explanation": "Ordinary citizens fly the clean striped civil flag without the crest."},
+    {"q": "What historic reform did José Figueres Ferrer enact on 1 December 1948?", "options": ["Built the Panama Canal", "Abolished Costa Rica's standing military", "Banned coffee farming", "Joined NATO"], "answer": 1, "explanation": "Funds shifted toward universal education, clinics, and national parks."},
+    {"q": "What is Costa Rica's population (World Bank, 2025)?", "options": ["515,000", "5,152,950", "15 million", "51 million"], "answer": 1, "explanation": "World Bank 2025 data reports 5,152,950 inhabitants."},
+    {"q": "What did Thomas Edison demonstrate publicly at Menlo Park on 31 December 1879?", "options": ["Transatlantic telephone", "A practical incandescent electric lighting system", "Wireless radio", "The X-ray"], "answer": 1, "explanation": "A complete integrated system of bulbs, wiring, sockets, and generators."}
   ],
   "tryIt": {
-    "title": "Draw by Candlelight (or Dim Lamp)",
-    "time": "10–15 minutes",
-    "materials": "1 sheet of paper, a pencil or stick of charcoal, and a dim lamp placed low to one side",
-    "prompt": "Experience why cave painters worked differently than modern artists. Turn off overhead lights and place a small lamp low beside a crumpled piece of paper (acting as a curved limestone wall).",
+    "title": "Draw by Low Lamp Light & Taste Gallo Pinto",
+    "time": "15 minutes",
+    "materials": "Paper, pencil/charcoal, low lamp (optional: rice & black beans for breakfast tomorrow!)",
+    "prompt": "Experience why cave painters worked with curved walls and flickering flame—and anchor Costa Rica in your senses.",
     "steps": [
-      "Lightly crumple a sheet of paper, then flatten it just enough that gentle hills and ridges remain.",
-      "Place a desk lamp or flashlight very low to one side so the ridges cast warm shadows.",
-      "Without looking at any reference photo, draw one large animal from memory using bold side-profile outlines—try twisted perspective for its horns, antlers, or ears.",
-      "Shade only the natural valleys and curves of the paper to give the creature weight, as Chauvet artists did on rock bulges.",
-      "Step back two paces and notice how shifting the light changes the sense of motion."
+      "Lightly crumple a sheet of paper, flatten it loosely, and set a small lamp low beside it to create warm shadows.",
+      "Draw one large animal in side profile from memory using twisted perspective for horns or ears; shade only the paper's natural valleys.",
+      "Bonus anti-scroll mission: tomorrow morning, make quick 10-minute gallo pinto (sautéed pepper/onion, black beans, day-old rice, lime, cilantro, Worcestershire swap for Salsa Lizano)."
     ]
   },
-  "reflect": "Paleolithic painters traveled deep into dark caves to draw animals they could not keep, sometimes painting directly over older drawings. If you made one image on a hidden wall for strangers 50,000 years from now, what would you paint—and why?"
+  "crossLinks": [
+    {"date": "2027-01-01", "title": "The Oldest Musical Instruments (Day 2)", "why": "Hear the 40,000-year-old vulture-bone flutes played inside echoing Ice Age caves like Chauvet."},
+    {"date": "2027-01-05", "title": "Colombia & Epic of Gilgamesh (Day 6)", "why": "Step just south of Costa Rica's border into South America's bird-biodiversity twin."},
+    {"date": "2027-01-07", "title": "Ancient Egyptian Art (Day 8)", "why": "See how twisted perspective evolved into Egypt's strict 3,000-year composite view."}
+  ],
+  "reflect": "Costa Rica traded military armor for forests and schools—and Paleolithic painters crawled into dark caves just to leave marks of shared awe. What is one habit from your own week you'd trade away to make room for deeper wonder?"
 }

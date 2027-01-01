@@ -1,4 +1,4 @@
-/* The Daily Class — Interactive Textbook Application (v2 UX) */
+/* The Daily Class — Interactive Textbook Application (v4 Deep Country & Anti-Doomscroll) */
 (() => {
   'use strict';
 
@@ -12,6 +12,9 @@
     get(k, f) { try { const v = localStorage.getItem(k); return v == null ? f : JSON.parse(v); } catch { return f; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
   };
+
+  // Default Home baseline for "Compare With Home" card (United States / Pacific)
+  const HOME = { name: 'United States', area: 9372610, pop: 340000000, tz: Intl.DateTimeFormat().resolvedOptions().timeZone || 'America/Los_Angeles' };
 
   let DAYS = [];
   let byDate = {};
@@ -43,6 +46,11 @@
   const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
   let activeSpeechBtn = null;
   let speechPaused = false;
+
+  // Focus timer state
+  let timerSec = 45 * 60;
+  let timerInit = 45 * 60;
+  let timerHandle = null;
 
   // Section observer
   let secObserver = null;
@@ -103,19 +111,95 @@
       else if (b) { if (b.h) txt.push(b.h); (b.p || []).forEach(p => txt.push(p)); }
     });
     if (L.country) {
-      txt.push(L.country.lede);
-      pushBlocks(L.country.sections || L.country.body);
-      (L.country.glossary || []).forEach(g => txt.push(g[0], g[1]));
+      const K = L.country;
+      txt.push(K.lede);
+      pushBlocks(K.sections || K.body);
+      (K.glossary || []).forEach(g => txt.push(g[0], g[1]));
+      (K.surprises || []).forEach(s => txt.push(s));
+      (K.niche || []).forEach(n => txt.push(n));
+      (K.flagMeaning || []).forEach(f => txt.push(f));
+      if (K.food) txt.push(K.food.national || '', K.food.daily || '', K.food.cookAtHome || '');
+      if (K.languageBite) {
+        (K.languageBite.phrases || []).forEach(p => txt.push(p.phrase, p.meaning));
+        if (K.languageBite.proverb) txt.push(K.languageBite.proverb.text, K.languageBite.proverb.meaning);
+      }
     }
     if (L.main) {
-      txt.push(L.main.lede);
-      pushBlocks(L.main.sections || L.main.body);
-      (L.main.glossary || []).forEach(g => txt.push(g[0], g[1]));
+      const M = L.main;
+      txt.push(M.lede);
+      pushBlocks(M.sections || M.body);
+      (M.glossary || []).forEach(g => txt.push(g[0], g[1]));
+      (M.myths || []).forEach(m => txt.push(m.myth, m.reality));
     }
     if (L.onthisday) txt.push(L.onthisday.title, L.onthisday.text);
     (L.media || []).forEach(m => { if (m.watchFor) txt.push(m.watchFor); });
     if (L.tryIt) txt.push(L.tryIt.title, L.tryIt.prompt, ...(L.tryIt.steps || []));
     return countWords(txt.join(' '));
+  }
+
+  /* ---------- Live "Compare With Home" Helper ---------- */
+  function renderCompareCard(day, L) {
+    const c = COUNTRIES[day.c];
+    if (!c) return '';
+    const tz = L?.country?.capitalTz;
+    let timeNow = '—', tzNote = c.sub || c.reg;
+    if (tz) {
+      try {
+        const now = new Date();
+        timeNow = now.toLocaleTimeString('en-US', { timeZone: tz, hour: 'numeric', minute: '2-digit' });
+        const homeDate = new Date(now.toLocaleString('en-US', { timeZone: HOME.tz }));
+        const capDate = new Date(now.toLocaleString('en-US', { timeZone: tz }));
+        const diffH = Math.round((capDate - homeDate) / 3600000);
+        tzNote = diffH === 0 ? 'Same time as you' : `${diffH > 0 ? '+' : ''}${diffH} hr vs. your time`;
+      } catch {}
+    }
+    const areaVal = L?.country?.areaKm2 || c.area || 0;
+    const areaCmp = areaVal > 0
+      ? (areaVal < HOME.area / 100
+          ? `${Math.round(HOME.area / areaVal).toLocaleString()}× smaller than US`
+          : areaVal < HOME.area
+            ? `~${Math.round(HOME.area / areaVal * 10) / 10}× smaller than US`
+            : `~${Math.round(areaVal / HOME.area * 10) / 10}× size of US`)
+      : '';
+    const popVal = L?.country?.popNum || 0;
+    const popCmp = popVal > 0
+      ? (popVal < HOME.pop
+          ? `${Math.round(HOME.pop / popVal).toLocaleString()}× fewer people than US`
+          : `${(popVal / HOME.pop).toFixed(1)}× US population`)
+      : '';
+    return `<div class="compare-card" aria-label="Compare ${esc(c.name)} with home">
+      ${tz ? `<div class="cmp-stat"><small>Time in ${esc(c.cap || c.name)}</small><strong>${esc(timeNow)}</strong><span>${esc(tzNote)}</span></div>` : ''}
+      ${areaVal ? `<div class="cmp-stat"><small>Land area</small><strong>${Math.round(areaVal).toLocaleString()} km²</strong><span>${esc(areaCmp)}</span></div>` : ''}
+      ${popVal ? `<div class="cmp-stat"><small>Population vs. US</small><strong>${popVal.toLocaleString()}</strong><span>${esc(popCmp)}</span></div>` : ''}
+    </div>`;
+  }
+
+  /* ---------- Gentle Focus Timer ---------- */
+  function fmtClock(sec) {
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+  }
+  function paintTimer() {
+    const d = $('#tpDisplay');
+    if (d) d.textContent = fmtClock(timerSec);
+    const sb = $('#tpStartBtn');
+    if (sb) sb.textContent = timerHandle ? 'Pause' : (timerSec === 0 ? 'Done!' : 'Start');
+    const tb = $('#timerBtn');
+    if (tb) tb.classList.toggle('running', !!timerHandle);
+  }
+  function chime() {
+    try {
+      const ctx = new (window.AudioContext || window.webkitAudioContext)();
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.value = 528;
+      gain.gain.setValueAtTime(0.08, ctx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + 1.2);
+      osc.connect(gain); gain.connect(ctx.destination);
+      osc.start(); osc.stop(ctx.currentTime + 1.2);
+    } catch {}
   }
 
   /* ---------- Floating Read-Aloud Speech ---------- */
@@ -144,9 +228,7 @@
     const u = new SpeechSynthesisUtterance(text);
     u.rate = rate;
     u.lang = 'en-US';
-    u.onend = u.onerror = () => {
-      if (activeSpeechBtn === btn) stopSpeech();
-    };
+    u.onend = u.onerror = () => { if (activeSpeechBtn === btn) stopSpeech(); };
     activeSpeechBtn = btn;
     speechPaused = false;
     btn.classList.add('speaking');
@@ -234,7 +316,6 @@
         s += `<path d="${p}" fill="${me ? '#e4472b' : 'var(--land)'}" stroke="${me ? '#fff' : 'rgba(13,30,90,.35)'}" stroke-width="${me ? 1.5 : .45}"/>`;
       }
     }
-    // Check if target is on the visible hemisphere
     const dist = d3.geoDistance([lon, lat], [-globeRot[0], -globeRot[1]]);
     const pt = dist < Math.PI / 2 ? proj([lon, lat]) : null;
     const isSmall = area < 160 * scaleFactor;
@@ -332,9 +413,7 @@
   }
 
   /* ---------- Inline Glossary Term Highlighter (XSS-safe) ---------- */
-  function escapeRegex(s) {
-    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  }
+  const escapeRegex = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   function highlightTerms(escapedText, glossaryList, seenSet) {
     if (!glossaryList || !glossaryList.length) return escapedText;
     let out = escapedText;
@@ -430,7 +509,7 @@
     'Philosophy & Ideas': t => [['Stanford Encyclopedia', 'https://plato.stanford.edu/search/searcher.py?query=' + qEnc(t)], ['Internet Encyclopedia of Philosophy', 'https://iep.utm.edu/?s=' + qEnc(t)], ['Crash Course Philosophy', 'https://www.youtube.com/results?search_query=' + qEnc('Crash Course Philosophy ' + t)]]
   };
 
-  /* ---------- Interactive Activities (with Persistence) ---------- */
+  /* ---------- Interactive Activities ---------- */
   let fcState = { list: [], idx: 0, flipped: false, mastered: new Set() };
   let dndState = { items: [], checked: false };
   let mapqState = { qs: [], idx: 0, score: 0, answered: false };
@@ -520,9 +599,7 @@
     const correct = tl.events.map((e, i) => ({ ...e, order: i }));
     const solvedBefore = !!store.get('dc-tl-done-' + cur, false);
     let items = solvedBefore ? correct : shuffleArr(correct);
-    if (!solvedBefore && items.every((e, i) => e.order === i) && items.length > 1) {
-      [items[0], items[1]] = [items[1], items[0]];
-    }
+    if (!solvedBefore && items.every((e, i) => e.order === i) && items.length > 1) [items[0], items[1]] = [items[1], items[0]];
     dndState = { items, checked: solvedBefore, prompt: tl.prompt || 'Arrange these events from earliest (top) to latest (bottom).' };
     paintDnd();
   }
@@ -755,9 +832,7 @@
       $$('#plan a').forEach(a => {
         const hit = a.dataset.jump === id;
         a.classList.toggle('active', hit);
-        if (hit && a.scrollIntoView) {
-          a.scrollIntoView({ behavior: 'auto', block: 'nearest', inline: 'nearest' });
-        }
+        if (hit && a.scrollIntoView) a.scrollIntoView({ behavior: 'auto', block: 'nearest', inline: 'nearest' });
       });
     }, { rootMargin: '-28% 0px -60% 0px', threshold: 0 });
     sections.forEach(s => secObserver.observe(s));
@@ -788,7 +863,7 @@
     const finCount = Object.keys(done).length;
     const streak = calcStreak();
     const wc = lessonWordCount(L);
-    const estMin = L ? Math.max(40, Math.min(65, Math.round(wc / 180) + 32)) : 50;
+    const estMin = L ? Math.max(40, Math.min(70, Math.round(wc / 170) + 30)) : 50;
 
     $('#kick').textContent = `Day ${day.n} of 365 · ${fmtFull(cur)}`;
     $('#title').innerHTML = `<span class="hero-country">${esc(c.name)}${day.v === 2 ? ' · Second Visit' : ''} · ${esc(day.t)}</span>${esc(L ? L.main.title : day.topic)}`;
@@ -805,7 +880,7 @@
     $('#previewBanner').hidden = !!L;
 
     const planItems = L
-      ? [['s1', '1 Country', 10], ['s2', '2 ' + day.t, 18], ['s3', '3 Gallery', 5], ['s4', '4 On this day', 4], ['s5', '5 Watch & listen', 12], ['s6', '6 Activities', 10], ['s7', '7 Notebook', 5], ['s8', '8 Sources', 0]]
+      ? [['s1', '1 Country', 18], ['s2', '2 ' + day.t, 18], ['s3', '3 Gallery', 5], ['s4', '4 On this day', 4], ['s5', '5 Watch & listen', 12], ['s6', '6 Activities', 10], ['s7', '7 Notebook', 5], ['s8', '8 Sources', 0]]
       : [['s1', '1 Country', 10], ['s2', '2 ' + day.t, 25], ['s4', '3 On this day', 10], ['s7', '4 Notebook', 5]];
     $('#plan').innerHTML = planItems.map(([id, lbl, m]) =>
       `<a href="#${id}" data-jump="${id}">${esc(lbl)}${m ? ` <span>· ${m}m</span>` : ''}</a>`
@@ -813,27 +888,59 @@
 
     let h = '';
 
-    // Section 1: Country of the day
+    // Section 1: Country of the day (deep magazine format!)
     const flagHTML = `<img class="flag" id="flagImg" src="flags/${day.c.toLowerCase()}.svg" alt="Flag of ${esc(c.name)}">`;
     if (L) {
       const K = L.country;
+      const flagMeaningHTML = (K.flagMeaning && K.flagMeaning.length)
+        ? `<div class="flag-meaning"><b>What the flag symbolizes</b><ul>${K.flagMeaning.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`
+        : '';
+      const surprisesHTML = (K.surprises && K.surprises.length)
+        ? `<div class="surprises-box"><h3>Did you know?</h3><div class="surprises-grid">${K.surprises.map((s, i) => `<div class="surprise-item"><span class="surprise-num">${i + 1}</span><div>${esc(s)}</div></div>`).join('')}</div></div>`
+        : '';
+      const countryPhotosHTML = (K.photos && K.photos.length)
+        ? `<div class="country-gallery">${K.photos.map(p => renderPhotoPlate(p, false)).join('')}</div>`
+        : (K.photo ? renderPhotoPlate(K.photo, true) : '');
+      const nicheHTML = (K.niche && K.niche.length)
+        ? `<div class="niche-box"><h4>Niche Corner · Oddities &amp; Deep Cuts</h4><ul>${K.niche.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`
+        : '';
+      const langHTML = K.languageBite
+        ? `<div class="lang-box"><h4>Language Bite</h4>
+            <div class="phrase-grid">${(K.languageBite.phrases || []).map(p => `<div class="phrase-card"><strong>${esc(p.phrase)}</strong><em>${esc(p.pronounce || '')}</em><span>${esc(p.meaning)}</span></div>`).join('')}</div>
+            ${K.languageBite.proverb ? `<div class="proverb-box"><q>${esc(K.languageBite.proverb.text)}</q><p>${esc(K.languageBite.proverb.meaning)}</p></div>` : ''}
+          </div>`
+        : '';
+      const foodHTML = K.food
+        ? `<div class="food-box"><h4>Food &amp; Daily Table</h4>
+            ${K.food.national ? `<p><strong>National dish:</strong> ${esc(K.food.national)}</p>` : ''}
+            ${K.food.daily ? `<p><strong>Everyday eating:</strong> ${esc(K.food.daily)}</p>` : ''}
+            ${K.food.cookAtHome ? `<p><strong>Try it at home:</strong> ${esc(K.food.cookAtHome)}</p>` : ''}
+          </div>`
+        : '';
+
       h += `<section class="ch" id="s1">
         <div class="num">Section 1 · Country of the day${day.v === 2 ? ' · Second visit' : ''}</div>
         <aside>
           <div class="card-box">
             ${flagHTML}
+            ${flagMeaningHTML}
             <table class="facts">
               ${(K.facts || []).map(([k, v, src]) => `<tr><td>${esc(k)}</td><td>${esc(v)}${src ? `<small>${esc(src)}</small>` : ''}</td></tr>`).join('')}
             </table>
           </div>
-          ${K.note ? `<div class="note"><b>Atlas note</b>${esc(K.note)}</div>` : `<div class="note"><b>Fig. 1</b>The globe above is centered on ${esc(c.name)}. Drag it to explore, or tap Zoom in.</div>`}
+          ${K.note ? `<div class="note"><b>Atlas note</b>${esc(K.note)}</div>` : `<div class="note"><b>Fig. 1</b>Drag the globe above to explore ${esc(c.name)} and its neighbors, or tap Zoom in.</div>`}
           ${renderGlossary(K.glossary)}
         </aside>
         <h2>${esc(c.official || c.name)}</h2>
         <p class="lede">${esc(K.lede)}</p>
+        ${renderCompareCard(day, L)}
         ${speechBar('countryTxt')}
-        ${K.photo ? renderPhotoPlate(K.photo, true) : ''}
+        ${surprisesHTML}
+        ${countryPhotosHTML}
         <div class="txt dropcap" id="countryTxt">${renderBlocks(K.sections || K.body, K.glossary)}</div>
+        ${nicheHTML}
+        ${langHTML}
+        ${foodHTML}
       </section>`;
     } else {
       const qf = [
@@ -862,6 +969,9 @@
     // Section 2: Main lesson
     if (L) {
       const M = L.main;
+      const mythHTML = (M.myths && M.myths.length)
+        ? `<div class="myth-box"><h3 style="margin:6px 0 0;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--blue)">Myth vs. Reality</h3>${M.myths.map(x => `<div class="myth-item"><div class="myth-side m"><b>Common myth</b><p>${esc(x.myth)}</p></div><div class="myth-side r"><b>What evidence shows</b><p>${esc(x.reality)}</p></div></div>`).join('')}</div>`
+        : '';
       h += `<section class="ch" id="s2">
         <div class="num">Section 2 · ${esc(day.t)}</div>
         <aside>
@@ -872,6 +982,7 @@
         <p class="lede">${esc(M.lede)}</p>
         ${speechBar('mainTxt')}
         <div class="txt dropcap" id="mainTxt">${renderBlocks(M.sections || M.body, M.glossary)}</div>
+        ${mythHTML}
         ${M.timeline ? renderTimelineFig(M.timeline) : ''}
       </section>`;
 
@@ -926,23 +1037,13 @@
           <button type="button" class="act-tab" role="tab" id="tab-quiz" data-tab="pan-quiz">10-Question Quiz <span class="dot-ok"></span></button>
           <button type="button" class="act-tab" role="tab" id="tab-tiy" data-tab="pan-tiy">Try It Yourself <span class="dot-ok"></span></button>
         </div>
-
-        <div class="act-panel active" id="pan-flash" role="tabpanel" aria-labelledby="tab-flash">
-          <div id="fcArea"></div>
-        </div>
-
-        <div class="act-panel" id="pan-timeline" role="tabpanel" aria-labelledby="tab-timeline">
-          <div id="dndArea"></div>
-        </div>
-
-        <div class="act-panel" id="pan-map" role="tabpanel" aria-labelledby="tab-map">
-          <div id="mapqArea"></div>
-        </div>
-
+        <div class="act-panel active" id="pan-flash" role="tabpanel" aria-labelledby="tab-flash"><div id="fcArea"></div></div>
+        <div class="act-panel" id="pan-timeline" role="tabpanel" aria-labelledby="tab-timeline"><div id="dndArea"></div></div>
+        <div class="act-panel" id="pan-map" role="tabpanel" aria-labelledby="tab-map"><div id="mapqArea"></div></div>
         <div class="act-panel" id="pan-quiz" role="tabpanel" aria-labelledby="tab-quiz">
           <div class="quiz-head">
             <span class="sans" style="color:var(--mute)">${quiz.length} questions · Instant explanations (progress saved)</span>
-            ${savedBest !== null ? `<span class="sans" id="quizBestLabel" style="font-weight:700;color:var(--green)">Best score: ${savedBest}/${quiz.length}</span>` : '<span class="sans" id="quizBestLabel" style="font-weight:700;color:var(--green)"></span>'}
+            <span class="sans" id="quizBestLabel" style="font-weight:700;color:var(--green)">${savedBest !== null ? `Best score: ${savedBest}/${quiz.length}` : ''}</span>
           </div>
           <div id="quizList">
             ${quiz.map((x, i) => `
@@ -954,7 +1055,6 @@
           </div>
           <div class="score-banner" id="quizScore" hidden></div>
         </div>
-
         <div class="act-panel" id="pan-tiy" role="tabpanel" aria-labelledby="tab-tiy">
           ${L.tryIt ? `
             <div class="tiy-card">
@@ -975,7 +1075,7 @@
       h += `<section class="ch wide" id="s2">
         <div class="num">Section 2 · ${esc(day.t)} (Preview)</div>
         <h2>${esc(day.topic)}</h2>
-        <div class="soon">The full chapter, verified photos, embedded videos, flashcards, timeline challenge, map quiz, and 10-question quiz will publish automatically during the weekly update before ${md}.</div>
+        <div class="soon">The full chapter, deep country guide, niche lore, verified photos, videos, flashcards, timeline challenge, map quiz, and 10-question quiz will publish automatically during the weekly update before ${md}.</div>
         <div class="links">
           ${(trackLinks[day.t] ? trackLinks[day.t](day.topic) : []).map(([lbl, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(lbl)} ↗</a>`).join('')}
           <a href="https://www.britannica.com/search?query=${qEnc(day.topic)}" target="_blank" rel="noopener">Britannica ↗</a>
@@ -1022,11 +1122,29 @@
       </section>`;
     }
 
-    // Finish Band with mini checklist
+    // Curated Rabbit Holes (Cross-day links)
+    if (L && Array.isArray(L.crossLinks) && L.crossLinks.length) {
+      h += `<div class="cross-box">
+        <h3>If you found this fascinating…</h3>
+        <div class="cross-grid">
+          ${L.crossLinks.map(xl => {
+            const targetDay = byDate[xl.date];
+            const tag = targetDay ? `Day ${targetDay.n} · ${COUNTRIES[targetDay.c]?.name || ''}` : xl.date;
+            return `<button type="button" class="cross-card" data-jumpday="${esc(xl.date)}">
+              <small>${esc(tag)}</small>
+              <strong>${esc(xl.title)}</strong>
+              <span>${esc(xl.why)}</span>
+            </button>`;
+          }).join('')}
+        </div>
+      </div>`;
+    }
+
+    // Finish Band
     h += `<section class="finish-band" id="sFinish" aria-label="Lesson completion">
       <div>
         <h2>${done[cur] ? 'Chapter complete!' : 'Finished today’s class?'}</h2>
-        <p>${done[cur] ? `Great work — you’ve finished ${finCount} of 365 days this year.` : `Mark Day ${day.n} (${esc(c.name)}) as complete to update your calendar and streak.`}</p>
+        <p>${done[cur] ? `Great work — you’ve finished ${finCount} of 365 days this year.` : `Mark Day ${day.n} (${esc(c.name)}) as complete to stamp your World Passport.`}</p>
         ${L ? `<div class="fin-checks" id="finChecks"></div>` : ''}
       </div>
       <div class="tools" style="margin:0">
@@ -1039,7 +1157,6 @@
     $('#prevBtn').disabled = day.n === 1;
     $('#nextBtn').disabled = day.n === 365;
 
-    // Bind dynamic widgets
     const nb = $('#nb');
     if (nb) {
       nb.addEventListener('input', () => {
@@ -1090,17 +1207,18 @@
     return m && byDate[m[1]] ? m[1] : null;
   }
 
-  /* ---------- Searchable & Filterable Year Calendar ---------- */
+  /* ---------- Searchable Calendar & World Passport ---------- */
   function buildCalendar() {
     const fin = Object.keys(done).length;
     const pub = PUBLISHED.size;
     const prev = DAYS.length - pub;
     const q = calQuery.trim().toLowerCase();
+    const stampedSet = new Set(Object.keys(done).filter(d => byDate[d]).map(d => byDate[d].c));
     $('#calStats').innerHTML = `
       <span>✓ ${fin} finished</span>
+      <span>🌍 ${stampedSet.size}/195 countries stamped</span>
       <span>● ${pub} full lessons ready</span>
-      <span>○ ${prev} syllabus previews</span>
-      <span>Streak: ${calcStreak()} day${calcStreak() === 1 ? '' : 's'}</span>`;
+      <span>○ ${prev} previews</span>`;
 
     const months = [...new Set(DAYS.map(d => d.d.slice(0, 7)))];
     let html = '';
@@ -1133,6 +1251,100 @@
       html += `<div class="mo"><h3>${name}</h3><div class="grid7">${cells}</div></div>`;
     }
     $('#calMonths').innerHTML = html;
+  }
+
+  function buildPassport() {
+    const finDays = DAYS.filter(d => done[d.d]);
+    const stampedCC = new Set(finDays.map(d => d.c));
+    const pubCC = new Set(DAYS.filter(d => PUBLISHED.has(d.d)).map(d => d.c));
+    $('#passSub').textContent = `${stampedCC.size} of 195 countries stamped (green) · ${pubCC.size} ready to explore (cobalt).`;
+
+    const wrap = $('#passMap');
+    if (wrap && worldFeats && window.d3) {
+      const W = wrap.clientWidth || 760;
+      const H = Math.round(W / 2.15);
+      const proj = d3.geoNaturalEarth1().fitExtent([[6, 6], [W - 6, H - 6]], { type: 'Sphere' });
+      const path = d3.geoPath(proj);
+      const idToCode = {};
+      Object.entries(COUNTRIES).forEach(([cc, info]) => { idToCode[String(info.id)] = cc; });
+      wrap.innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-label="World passport progress map">
+        <path d="${path({ type: 'Sphere' })}" style="fill:var(--sea);opacity:.12"/>
+        ${worldFeats.map(f => {
+          const cc = idToCode[String(f.id)];
+          const fill = stampedCC.has(cc) ? '#15803d' : pubCC.has(cc) ? '#1d4ed8' : 'var(--land)';
+          const op = stampedCC.has(cc) || pubCC.has(cc) ? 1 : 0.65;
+          return `<path d="${path(f)}" style="fill:${fill};opacity:${op};stroke:var(--bg);stroke-width:.4"><title>${esc(COUNTRIES[cc]?.name || '')}</title></path>`;
+        }).join('')}
+      </svg>`;
+    }
+
+    const first195 = DAYS.slice(0, 195);
+    const stamps = first195.filter(d => done[d.d] || PUBLISHED.has(d.d));
+    $('#stampsGrid').innerHTML = stamps.map(d => `
+      <button type="button" class="stamp-card${done[d.d] ? ' stamped' : ''}" data-go="${d.d}">
+        <b>${esc(d.c)}</b>
+        <span>${esc(COUNTRIES[d.c]?.name || d.c)}</span>
+        <small>${done[d.d] ? `STAMPED · D${d.n}` : `Day ${d.n} · Ready`}</small>
+      </button>`).join('');
+  }
+
+  function startFlagReview() {
+    const pool = DAYS.filter(d => PUBLISHED.has(d.d) || done[d.d]);
+    if (pool.length < 4) return;
+    const area = $('#reviewArea');
+    area.hidden = false;
+    const target = pool[Math.floor(Math.random() * pool.length)];
+    const decoys = shuffleArr(Object.keys(COUNTRIES).filter(cc => cc !== target.c)).slice(0, 3);
+    const opts = shuffleArr([target.c, ...decoys]);
+    area.innerHTML = `<div class="review-box">
+      <div class="sans" style="font-size:11.5px;font-weight:800;color:var(--red);text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px">Quick Flag Review · From Your Published Days</div>
+      <img class="review-flag" src="flags/${target.c.toLowerCase()}.svg" alt="Mystery country flag">
+      <div class="opts" style="max-width:440px;margin:0 auto">
+        ${opts.map(cc => `<button type="button" data-rev-pick="${cc}" data-rev-ans="${target.c}" data-rev-day="${target.d}">${esc(COUNTRIES[cc]?.name || cc)}</button>`).join('')}
+      </div>
+      <p class="why" id="revMsg" hidden></p>
+    </div>`;
+  }
+
+  /* ---------- Quick 5-Minute Curiosity Modal (Anti-Doomscroll) ---------- */
+  async function showRandomCuriosity() {
+    const body = $('#curioBody');
+    body.innerHTML = '<p class="sans" style="color:var(--mute)">Picking a surprising verified fact…</p>';
+    if (!$('#curioDlg').open) $('#curioDlg').showModal();
+    const pubList = [...PUBLISHED];
+    if (!pubList.length) {
+      body.innerHTML = '<p>No full lessons published yet.</p>';
+      return;
+    }
+    const pickDate = pubList[Math.floor(Math.random() * pubList.length)];
+    if (!lessonCache[pickDate]) {
+      try {
+        const r = await fetch(`lessons/${pickDate}.json`);
+        if (r.ok) lessonCache[pickDate] = await r.json();
+      } catch {}
+    }
+    const L = lessonCache[pickDate];
+    const D = byDate[pickDate];
+    if (!L || !D) return;
+    const pool = [];
+    (L.country?.surprises || []).forEach(t => pool.push(['Did You Know?', t]));
+    (L.country?.niche || []).forEach(t => pool.push(['Niche Curiosity', t]));
+    (L.country?.flagMeaning || []).forEach(t => pool.push(['Flag Secret', t]));
+    if (L.country?.languageBite?.proverb) {
+      pool.push(['Local Proverb', `“${L.country.languageBite.proverb.text}” — ${L.country.languageBite.proverb.meaning}`]);
+    }
+    if (!pool.length && L.country?.note) pool.push(['Atlas Note', L.country.note]);
+    if (!pool.length && L.onthisday) pool.push([`On This Day (${L.onthisday.year})`, L.onthisday.text]);
+
+    const [kicker, text] = pool[Math.floor(Math.random() * pool.length)];
+    body.innerHTML = `
+      <div class="curio-kicker">${esc(kicker)} · Day ${D.n}</div>
+      <div class="curio-country">${esc(COUNTRIES[D.c]?.name || D.c)}</div>
+      <p class="curio-fact">${esc(text)}</p>
+      <div class="curio-actions">
+        <button type="button" id="curioNext" class="primary">Another fact ↻</button>
+        <button type="button" data-curio-open="${esc(pickDate)}">Open full chapter ›</button>
+      </div>`;
   }
 
   /* ---------- Export Notebook ---------- */
@@ -1194,13 +1406,11 @@
 
   /* ---------- Event Delegation ---------- */
   document.addEventListener('click', e => {
-    // Close reader popover when clicking outside
     const rp = $('#readerPop');
-    if (rp && !rp.hidden && !e.target.closest('#readerPop') && !e.target.closest('#readerBtn')) {
-      rp.hidden = true;
-    }
+    if (rp && !rp.hidden && !e.target.closest('#readerPop') && !e.target.closest('#readerBtn')) rp.hidden = true;
+    const tp = $('#timerPop');
+    if (tp && !tp.hidden && !e.target.closest('#timerPop') && !e.target.closest('#timerBtn')) tp.hidden = true;
 
-    // Inline glossary popover trigger
     const tr = e.target.closest('[data-term]');
     if (tr) {
       const info = activeGlossaryMap[tr.dataset.term];
@@ -1212,7 +1422,6 @@
       return;
     }
 
-    // Jump links
     const j = e.target.closest('[data-jump]');
     if (j) {
       e.preventDefault();
@@ -1221,7 +1430,6 @@
       return;
     }
 
-    // Lightbox trigger
     const lb = e.target.closest('[data-lb-src]');
     if (lb) {
       $('#lbImg').src = lb.dataset.lbSrc;
@@ -1231,7 +1439,6 @@
       return;
     }
 
-    // YouTube facade -> inline iframe WITH referrerpolicy="strict-origin-when-cross-origin"
     const ytBtn = e.target.closest('.video-facade');
     if (ytBtn) {
       const box = ytBtn.closest('.video-box');
@@ -1241,7 +1448,6 @@
       return;
     }
 
-    // Flashcard flip
     if (e.target.closest('#fcCard') || e.target.id === 'fcFlip') {
       fcState.flipped = !fcState.flipped;
       $('#fcCard')?.classList.toggle('flipped', fcState.flipped);
@@ -1250,6 +1456,65 @@
 
     const btn = e.target.closest('button');
     if (!btn) return;
+
+    // Cross-day rabbit hole jump
+    if (btn.dataset.jumpday) { go(btn.dataset.jumpday); return; }
+
+    // Curiosity modal buttons
+    if (btn.id === 'curioNext') { showRandomCuriosity(); return; }
+    if (btn.dataset.curioOpen) { $('#curioDlg').close(); go(btn.dataset.curioOpen); return; }
+
+    // Timer preset / controls
+    if (btn.dataset.timerSet) {
+      clearInterval(timerHandle); timerHandle = null;
+      timerInit = timerSec = Number(btn.dataset.timerSet) * 60;
+      $$('[data-timer-set]').forEach(b => b.classList.toggle('active', b === btn));
+      paintTimer();
+      return;
+    }
+    if (btn.id === 'tpStartBtn') {
+      if (timerHandle) { clearInterval(timerHandle); timerHandle = null; }
+      else {
+        if (timerSec <= 0) timerSec = timerInit;
+        timerHandle = setInterval(() => {
+          timerSec--;
+          if (timerSec <= 0) { timerSec = 0; clearInterval(timerHandle); timerHandle = null; chime(); }
+          paintTimer();
+        }, 1000);
+      }
+      paintTimer();
+      return;
+    }
+    if (btn.id === 'tpResetBtn') {
+      clearInterval(timerHandle); timerHandle = null;
+      timerSec = timerInit; paintTimer(); return;
+    }
+
+    // Calendar / Passport mode tabs
+    if (btn.dataset.calmode) {
+      const isPass = btn.dataset.calmode === 'passport';
+      $('#calTabDays').classList.toggle('active', !isPass);
+      $('#calTabPass').classList.toggle('active', isPass);
+      $('#calDaysPane').hidden = isPass;
+      $('#calPassPane').hidden = !isPass;
+      if (isPass) buildPassport();
+      return;
+    }
+    if (btn.id === 'reviewStartBtn') { startFlagReview(); return; }
+    if (btn.dataset.revPick) {
+      const pick = btn.dataset.revPick, ans = btn.dataset.revAns;
+      const box = btn.closest('.review-box');
+      if (box.dataset.done) return;
+      box.dataset.done = '1';
+      box.querySelectorAll('[data-rev-pick]').forEach(b => {
+        if (b.dataset.revPick === ans) b.classList.add('ok');
+        else if (b.dataset.revPick === pick) b.classList.add('no');
+      });
+      const msg = $('#revMsg');
+      msg.hidden = false;
+      msg.innerHTML = `${pick === ans ? '<strong>Correct!</strong> ' : '<strong>Not quite — </strong>'}That flag belongs to ${esc(COUNTRIES[ans]?.name || ans)}. <button type="button" id="reviewStartBtn" style="margin-left:8px;min-height:30px">Next flag ›</button>`;
+      return;
+    }
 
     // Quick reader theme / size
     if (btn.dataset.setTheme) { themePref = btn.dataset.setTheme; store.set('dc-theme', themePref); applyPrefs(); return; }
@@ -1272,7 +1537,6 @@
     }
     if (btn.dataset.go) { $('#calDlg').close(); go(btn.dataset.go); return; }
 
-    // Activity tabs
     if (btn.dataset.tab) {
       $$('.act-tab').forEach(t => t.classList.remove('active'));
       $$('.act-panel').forEach(p => p.classList.remove('active'));
@@ -1283,7 +1547,6 @@
       return;
     }
 
-    // Flashcard controls
     if (btn.id === 'fcPrev') { fcState.idx = (fcState.idx - 1 + fcState.list.length) % fcState.list.length; fcState.flipped = false; paintFlashcard(); return; }
     if (btn.id === 'fcNext') { fcState.idx = (fcState.idx + 1) % fcState.list.length; fcState.flipped = false; paintFlashcard(); return; }
     if (btn.id === 'fcShuffle') { fcState.list = shuffleArr(fcState.list); fcState.idx = 0; fcState.flipped = false; paintFlashcard(); return; }
@@ -1298,7 +1561,6 @@
       return;
     }
 
-    // Drag & Drop timeline buttons
     if (btn.dataset.move) {
       const idx = Number(btn.dataset.idx);
       const to = btn.dataset.move === 'up' ? idx - 1 : idx + 1;
@@ -1313,7 +1575,6 @@
     if (btn.id === 'dndReveal') { dndState.items.sort((a, b) => a.order - b.order); dndState.checked = true; paintDnd(); return; }
     if (btn.id === 'dndReset') { store.set('dc-tl-done-' + cur, false); dndState.items = shuffleArr(dndState.items); dndState.checked = false; paintDnd(); updateFinishChecklist(); return; }
 
-    // Map Quiz controls
     if (btn.id === 'mapqHint') {
       const q = mapqState.qs[mapqState.idx];
       const info = COUNTRIES[q.code];
@@ -1324,7 +1585,6 @@
     if (btn.id === 'mapqNext') { mapqState.idx++; mapqState.answered = false; paintMapQuiz(); return; }
     if (btn.id === 'mapqRestart') { mapqState.idx = 0; mapqState.score = 0; mapqState.answered = false; paintMapQuiz(); return; }
 
-    // 10-question quiz (persisted!)
     if (btn.dataset.q != null) {
       const L = lessonCache[cur];
       if (!L) return;
@@ -1401,8 +1661,9 @@
     if (e.key === 'Escape') {
       if ($('#termPop')) $('#termPop').hidden = true;
       if ($('#readerPop')) $('#readerPop').hidden = true;
+      if ($('#timerPop')) $('#timerPop').hidden = true;
     }
-    if (e.target.closest('textarea,input,select') || $('#calDlg').open || $('#setDlg').open || $('#lbDlg').open) return;
+    if (e.target.closest('textarea,input,select') || $('#calDlg').open || $('#setDlg').open || $('#lbDlg').open || $('#curioDlg').open) return;
     if (e.key === 'ArrowLeft') shift(-1);
     if (e.key === 'ArrowRight') shift(1);
     if (e.key === ' ' && e.target.id === 'fcCard') {
@@ -1418,11 +1679,13 @@
   $('#nextBtn').onclick = () => shift(1);
   $('#todayBtn').onclick = () => go(todayISO());
   $('#brandLink').onclick = e => { e.preventDefault(); go(todayISO()); };
+  $('#curioBtn').onclick = () => showRandomCuriosity();
+  $('#curioClose').onclick = () => $('#curioDlg').close();
+  $('#timerBtn').onclick = () => { const tp = $('#timerPop'); if (tp) tp.hidden = !tp.hidden; };
   $('#readerBtn').onclick = () => { const rp = $('#readerPop'); if (rp) rp.hidden = !rp.hidden; };
   $('#printBtn').onclick = () => { $('#readerPop').hidden = true; window.print(); };
   $('#termPopClose').onclick = () => { $('#termPop').hidden = true; };
 
-  // Globe controls
   $('#globeZoomBtn').onclick = () => {
     if (!cur || !byDate[cur]) return;
     globeZoomed = !globeZoomed;
@@ -1433,7 +1696,6 @@
   };
   $('#globeResetBtn').onclick = () => { if (cur && byDate[cur]) centerGlobeOn(byDate[cur].c); };
 
-  // Calendar dialog & search
   $('#calBtn').onclick = () => { buildCalendar(); $('#calDlg').showModal(); };
   $('#calClose').onclick = () => $('#calDlg').close();
   $('#calSearch').addEventListener('input', e => { calQuery = e.target.value; buildCalendar(); });
@@ -1442,7 +1704,6 @@
     if (next) { $('#calDlg').close(); go(next.d); }
   };
 
-  // Settings dialog
   $('#settingsBtn').onclick = () => { applyPrefs(); $('#setDlg').showModal(); };
   $('#setClose').onclick = () => $('#setDlg').close();
   $('#lbClose').onclick = () => $('#lbDlg').close();
@@ -1507,6 +1768,7 @@
     applyPrefs();
     bindGlobeDrag();
     syncBarHeight();
+    paintTimer();
     try {
       const [sched, ctry, man, world] = await Promise.all([
         fetch('data/schedule.json').then(r => r.json()),
@@ -1518,9 +1780,7 @@
       byDate = Object.fromEntries(DAYS.map(d => [d.d, d]));
       COUNTRIES = ctry;
       PUBLISHED = new Set(Array.isArray(man.published) ? man.published : []);
-      if (world && window.topojson) {
-        worldFeats = topojson.feature(world, world.objects.countries).features;
-      }
+      if (world && window.topojson) worldFeats = topojson.feature(world, world.objects.countries).features;
       cur = fromHash() || todayISO();
       await render();
     } catch (err) {

@@ -3,110 +3,221 @@
   "day": 3,
   "country": {
     "cca2": "LA",
-    "lede": "The only landlocked country in Southeast Asia, Laos is woven together by the mighty Mekong River, limestone mountains, golden Buddhist stupas, and extraordinary ethnic diversity.",
+    "capitalTz": "Asia/Vientiane",
+    "areaKm2": 236800,
+    "popNum": 7873046,
+    "lede": "Southeast Asia's only landlocked nation eats more sticky rice per person than anywhere on Earth, hides over 2,100 giant prehistoric stone jars in misty plateaus, and gave Europe the reed-pipe cousin of the harmonica.",
     "facts": [
-      ["Capital", "Vientiane"],
+      ["Capital", "Vientiane", "along the Mekong River"],
       ["Population", "7,873,046", "2025 · World Bank"],
-      ["Area", "236,800 km²", "CIA World Factbook"],
-      ["Languages", "Lao (official); Hmong, Khmu, and dozens of ethnic languages"],
+      ["Area", "236,800 km²", "slightly larger than Utah"],
+      ["Languages", "Lao (official); Khmu, Hmong, 50+ ethnic groups"],
       ["Currency", "Lao kip (LAK)"],
       ["Independence", "19 July 1949 / 22 October 1953", "from France"],
-      ["Geography", "Landlocked", "borders 5 nations"]
+      ["Geography", "Landlocked", "borders 5 nations"],
+      ["Time zone", "UTC+7", "no daylight saving time"]
     ],
-    "note": "Between 1964 and 1973, during the Vietnam War era, more than two million tons of ordnance were dropped on Laos—making it the most heavily bombed country per capita in history. Unexploded ordnance clearance remains a vital ongoing effort.",
-    "photo": {
-      "title": "Pha That Luang, Vientiane",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Pha_That_Luang,_July_2023.jpg",
-      "caption": "Pha That Luang, a gold-covered Buddhist stupa in Vientiane dating back in its current form to King Setthathirath in the 16th century, stands as the national symbol of Laos.",
-      "author": "Coalfruit1012",
-      "license": "CC0",
-      "alt": "Brilliant golden stupa rising above white monastery walls against a blue sky in Vientiane, Laos"
-    },
+    "flagMeaning": [
+      "White circle in the center: a glowing full moon rising over the dark Mekong River—and the unity of the Lao people.",
+      "Broad blue central band: the Mekong River itself, the nation's historic lifeline and prosperity.",
+      "Red outer bands: the courage and blood shed in Laos's struggle for independence.",
+      "Niche vexillology fact: Laos is the only communist-governed state whose current national flag does NOT display a five-pointed star!"
+    ],
+    "surprises": [
+      "Laotians eat more glutinous (sticky) rice per person than any other country on Earth—roughly 150–170 kg per citizen per year—traditionally pinched by hand from woven bamboo baskets called tip khao.",
+      "Between 1964 and 1973, over two million tons of ordnance were dropped on Laos—making it the most heavily bombed country per capita in history (about one planeload every 8 minutes for nine years!).",
+      "Artisans in northern Lao villages melt down safe, cleared aluminum bomb scrap from the Vietnam War era to forge elegant spoons, bracelets, and cufflinks—literally turning weapons into everyday tableware.",
+      "Laos's traditional bamboo mouth organ—the khene—uses free-reeding acoustics that amazed 18th-century Europeans and helped inspire the invention of the accordion, harmonica, and reed organ!",
+      "Vientiane is home to Patuxai—a monumental 'Arc de Triomphe' literally built in the 1960s using cement originally donated by the United States for constructing a new airport runway!"
+    ],
+    "note": "In Lao, the country's informal name is often translated as 'Land of a Million Elephants' (Lan Xang)—honoring the powerful medieval kingdom founded by Fa Ngum in 1353 that stretched far beyond today's borders.",
+    "photos": [
+      {
+        "title": "Pha That Luang, Vientiane",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Pha_That_Luang%2C_July_2023.jpg/960px-Pha_That_Luang%2C_July_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Pha_That_Luang,_July_2023.jpg",
+        "caption": "Gold-leaf-covered Buddhist stupa reconstructed under King Setthathirath in the 16th century. Every November, thousands gather here for the candlelit Boun That Luang festival.",
+        "author": "Coalfruit1012",
+        "license": "CC0",
+        "alt": "Brilliant golden stupa rising above white monastery walls against a blue sky in Vientiane, Laos"
+      },
+      {
+        "title": "Plain of Jars, Xiengkhouang Plateau",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Plainofjars_2.jpg/960px-Plainofjars_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Plainofjars_2.jpg",
+        "caption": "Over 2,100 Iron Age sandstone jars scattered across 90+ upland sites (some weighing 14 tons!). Less than 10% have been thoroughly excavated due to remaining unexploded ordnance.",
+        "author": "Wikimedia Commons",
+        "license": "CC BY-SA 2.5",
+        "alt": "Ancient giant carved stone jars scattered across a grassy hillside in Laos"
+      },
+      {
+        "title": "Larb (Laap) — Laos's National Dish",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/LaoFood_LarbNeua.JPG/960px-LaoFood_LarbNeua.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:LaoFood_LarbNeua.JPG",
+        "caption": "Bright, aromatic minced meat salad tossed with toasted sticky-rice powder (khao khua), lime juice, fish sauce, shallots, chili, and mountains of fresh mint and cilantro.",
+        "author": "Jpatokal",
+        "license": "CC BY-SA 4.0",
+        "alt": "Platter of Lao larb minced beef salad topped with fresh herbs and shallots"
+      },
+      {
+        "title": "Kuang Si Falls, Near Luang Prabang",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/The_river_of_Kuang_si_waterfalls.jpg/960px-The_river_of_Kuang_si_waterfalls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:The_river_of_Kuang_si_waterfalls.jpg",
+        "caption": "Three-tiered milky-turquoise travertine pools carved out of limestone forest outside Luang Prabang—mineral calcium carbonate gives the cascades their surreal pastel blue.",
+        "author": "NruasPaoYPP",
+        "license": "CC BY-SA 4.0",
+        "alt": "Turquoise limestone waterfall cascading through lush jungle in Laos"
+      },
+      {
+        "title": "Traditional Lao Khene (Bamboo Mouth Organ)",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Khenesarong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Khenesarong.jpg",
+        "caption": "UNESCO-listed free-reed bamboo mouth organ played both inhaling AND exhaling, capable of weaving hypnotic drone chords and rapid melody simultaneously.",
+        "author": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "alt": "Traditional tall Lao bamboo khene mouth organ"
+      }
+    ],
     "glossary": [
       ["Lan Xang", "Literally 'Kingdom of a Million Elephants,' the powerful Lao kingdom founded in 1353 by Fa Ngum."],
-      ["Plain of Jars", "A UNESCO World Heritage Site in Xiengkhouang holding thousands of megalithic stone jars carved roughly 2,000+ years ago."],
-      ["Stupa", "A dome- or spire-shaped Buddhist monument housing sacred relics or honoring the Buddha."],
-      ["UXO", "Unexploded ordnance—bombs or shells left behind from past conflicts that remain dangerous until safely cleared."]
+      ["Plain of Jars", "UNESCO World Heritage landscape holding 2,100+ Iron Age megalithic sandstone jars across Xiengkhouang."],
+      ["Zomia", "A term coined by historians for the rugged mainland Southeast Asian highlands where diverse ethnic communities historically stayed autonomous from lowland empires."],
+      ["Khao khua", "Dry-toasted ground sticky rice adding a signature nutty aroma and gentle crunch to Lao larb."],
+      ["UXO", "Unexploded ordnance—bombs or cluster submunitions left from past wars that remain dangerous until safely cleared."],
+      ["Baci", "A beloved Lao blessing ceremony tying white cotton strings around wrists to call all 32 guardian spirits (khwan) home to the body."]
     ],
     "sections": [
       {
-        "h": "Land of Mountains and the Mekong",
+        "h": "Southeast Asia's River Spine and Highlands",
         "p": [
-          "Tucked between China, Vietnam, Cambodia, Thailand, and Myanmar, Laos is Southeast Asia's only landlocked nation. Rather than cutting it off, the Mekong River—flowing for more than 1,800 kilometers along or inside Lao borders—acts as the country's lifeline, irrigation artery, and trade highway. In the north and east, forested limestone karst mountains shelter misty river valleys and caves; in the far south, near the Cambodian border, the Mekong splinters into thousands of islets called Si Phan Don ('Four Thousand Islands')."
+          "Sandwiched between China, Vietnam, Cambodia, Thailand, and Myanmar, Laos is Southeast Asia's only landlocked country—a rugged ribbon of limestone karsts, dense monsoon forests, and misty river valleys roughly the size of Utah or Great Britain. Rather than isolating Laos, the mighty Mekong River runs for more than 1,800 kilometers inside or alongside its borders, feeding rice terraces, fishing villages, and river ferries. In the extreme south near Cambodia, the river explodes into Si Phan Don ('Four Thousand Islands'), a dreamy freshwater maze sheltering the critically endangered Irrawaddy river dolphin."
         ]
       },
       {
-        "h": "From the Plain of Jars to Lan Xang",
+        "h": "The Giant Jars of Xiengkhouang",
         "p": [
-          "Archaeology in Laos reaches deep into prehistory. On the plateaus of Xiengkhouang lie thousands of carved sandstone jars—some nearly three meters tall and weighing several tons—known as the Plain of Jars. Inscribed as a UNESCO World Heritage Site in 2019, these megaliths appear linked to Iron Age funerary rituals dating roughly from 500 BCE to 500 CE. Centuries later, in 1353, Prince Fa Ngum unified rival river states into the Kingdom of Lan Xang ('Million Elephants'), spreading Theravada Buddhism across the valleys and building a flourishing trade center at Luang Prabang, today celebrated for its saffron-robed morning alms processions and temple architecture."
+          "High on the grassy Xiengkhouang plateau lie more than 2,100 hollowed sandstone vessels scattered across over 90 hilltop clusters—some standing nearly three meters tall and weighing up to 14 tons! Local folklore tells of a heroic giant king named Khun Cheung who brewed rivers of victory rice wine (lau hai) inside them after defeating an evil tyrant. Archaeologists, however, uncovered human bones, glass beads, and ceramic offerings around the jars, indicating elaborate Iron Age secondary burial rituals spanning roughly 1240 BCE to 500 CE—quarried up to eight kilometers away and hauled uphill by collective muscle! Inscribed on the UNESCO World Heritage List in 2019, less than 10% of the landscape has been deeply excavated because unexploded Vietnam War-era cluster munitions still litter nearby hills."
         ]
       },
       {
-        "h": "Colonial Rule, War, and Resilience",
+        "h": "Lan Xang, Zomia, and Colonial Shadows",
         "p": [
-          "In the late 19th century, Laos became part of French Indochina, winning full independence from France by 1953. Yet neutrality proved fragile during the Vietnam War. Secret U.S. bombing campaigns targeting the Ho Chi Minh Trail along eastern Laos left devastating scars, with roughly a third of cluster munitions failing to detonate on impact. In 1975, the Lao People's Democratic Republic was established. Today, Laos balances a predominantly agrarian economy—growing glutinous sticky rice, coffee on the Bolaven Plateau, and exporting hydropower—with growing regional rail links and careful cultural preservation across over 50 officially recognized ethnic groups, including Lao, Khmu, and Hmong."
+          "In 1353, Prince Fa Ngum unified rival Mekong valley principalities into Lan Xang—the 'Kingdom of a Million Elephants'—anchoring Theravada Buddhism and classical Lao literature around the exquisite river capital of Luang Prabang. Meanwhile, across Laos's steep northern mountains, historians note a fascinating cultural zone nicknamed 'Zomia': upland Khmu, Hmong, Akha, and Yao communities who historically kept independent languages, oral histories, and highland farming rhythms far beyond the reach of lowland kings and tax collectors.",
+          "In the late 1800s, France absorbed Laos into French Indochina, leaving behind colonial shuttered villas, baguettes (now reborn as crispy Lao khao jee sandwiches!), and café culture. Laos won full independence from France by 1953, only to be dragged fiercely into the Cold War 'Secret War' alongside Vietnam. Between 1964 and 1973, an estimated 270 million cluster bomblets fell across Laos—roughly a third failing to detonate on impact. Clearance teams like MAG and UXO Lao continue heroic daily work clearing farmland so children can walk safely to school."
+        ]
+      },
+      {
+        "h": "Slow Rhythms, Cotton Threads, and Living Craft",
+        "p": [
+          "Life in Laos honors an unhurried gentleness captured by the phrase 'bo pen nyang' ('no worries / it doesn't matter'). When someone starts a journey, marries, recovers from illness, or welcomes a guest, families hold a Baci ceremony: gathered around a towering floral centerpiece (pha khwan), elders chant ancient blessings and tie thin white cotton strings around your wrists to bind your 32 guardian spirits (khwan) safely to your body—you keep the strings tied for at least three days until they loosen naturally!",
+          "Today, Laos balances hydroelectric power exports and the high-speed China–Laos railway (opened in 2021) with extraordinarily rich silk weaving, Bolaven Plateau coffee farming, dawn saffron-robed monks collecting alms in Luang Prabang, and its hypnotic bamboo mouth organ, the khene."
         ]
       }
     ],
+    "niche": [
+      "The Concrete 'Vertical Runway' (Patuxai): In the 1960s, the U.S. donated funds and cement to build a new airport runway in Vientiane. Local authorities used the cement instead to construct Patuxai—Laos's towering war monument resembling Paris's Arc de Triomphe—leading locals to wryly nickname it 'the Vertical Runway'!",
+      "32 Souls Inside Every Person: Traditional Lao Baci beliefs teach that the human body houses 32 separate guardian spirits (khwan)—one linked to your eyes, heart, hands, liver, and so on—which can wander off during grief, travel, or sudden fright until called back with tied cotton threads.",
+      "The Unlikely Birth of the Harmonica: The Lao khene's thin bronze free-reeds vibrating identically on both inhale AND exhale fascinated 18th-century European musicians (via related Chinese sheng instruments), directly influencing the invention of the harmonica, accordion, and harmonium.",
+      "A Flag Without a Star: Among all modern socialist/communist-governed nations (China, Vietnam, Cuba, North Korea, Laos), Laos is the ONLY one whose flag features zero five-pointed stars—choosing a serene full moon over the Mekong instead.",
+      "The Hidden Giant Fish & Dolphins: The Lao stretch of the Mekong harbors the Mekong giant catfish—one of the largest freshwater fish on Earth, occasionally topping 290 kg (640 lb)—alongside tiny freshwater Irrawaddy dolphins near Cambodia."
+    ],
+    "languageBite": {
+      "phrases": [
+        {"phrase": "Sabaidee (ສະບາຍດີ)", "pronounce": "sah-bye-DEE", "meaning": "Hello / 'be well' — said gently with palms pressed together (nop)."},
+        {"phrase": "Khob chai lai lai", "pronounce": "kawp-CHAI lie-lie", "meaning": "Thank you very much."},
+        {"phrase": "Bo pen nyang", "pronounce": "boh pen NYANG", "meaning": "'No worries / it's okay' — the Lao secret to calm patience."},
+        {"phrase": "Saep lai!", "pronounce": "sehp LIE", "meaning": "Delicious! (Said enthusiastically over a basket of sticky rice and larb.)"},
+        {"phrase": "Khao niao", "pronounce": "kow NYOW", "meaning": "Sticky (glutinous) rice — rolled into a tiny ball with your right hand to dip into food."}
+      ],
+      "proverb": {
+        "text": "ກິນເຂົ້າກັບປາ, ຢ່າລືມຄ່າຄົນລ້ຽງ (Eat rice with fish, never forget the value of the one who fed you).",
+        "meaning": "Gratitude stays grounded in ordinary meals: honor the quiet hands—farmers, cooks, and elders—behind everyday comfort."
+      }
+    },
+    "food": {
+      "national": "Larb (also spelled laap — literally 'good fortune' or 'luck'!) — finely minced chicken, beef, fish, or mushrooms tossed warm with bright lime juice, chili, fish sauce, shallots, fresh mint, cilantro, and nutty toasted sticky-rice powder (khao khua).",
+      "daily": "Almost every Lao meal centers around a woven bamboo basket (tip khao) holding steaming fragrant sticky rice, eaten with your right hand by rolling a thumb-sized ball to scoop spicy jaew bong (roasted chili-garlic dip), crispy Mekong river-weed snacks (kai pen) sprinkled with sesame, sour bamboo soup, and crisp herbs.",
+      "cookAtHome": "15-Minute Chicken Larb: dry-toast 1.5 tbsp uncooked white rice in a dry pan until deep golden-brown, then crush coarsely (that's khao khua!). Brown ground chicken with minced garlic, turn off heat, and toss with 2 tbsp lime juice, 1.5 tbsp fish sauce, thin-sliced red onion/shallot, chili flakes, a big handful of torn fresh mint & cilantro, and the crunchy toasted rice powder. Serve inside crisp lettuce cups!"
+    },
     "sources": [
       ["World Bank Open Data: Laos Population (2025)", "https://data.worldbank.org/country/LA"],
       ["UNESCO: Megalithic Jar Sites in Xiengkhuang — Plain of Jars", "https://whc.unesco.org/en/list/1587/"],
-      ["Britannica: Laos", "https://www.britannica.com/place/Laos"]
+      ["UNESCO: Khaen music of the Lao people", "https://ich.unesco.org/en/RL/khaen-music-of-the-lao-people-01296"],
+      ["Britannica: Laos", "https://www.britannica.com/place/Laos"],
+      ["Mines Advisory Group (MAG): Laos UXO Clearance", "https://www.maginternational.org/what-we-do/where-we-work/laos/"]
     ]
   },
   "main": {
     "title": "Confucius: Virtue, Ritual, and a Good Society",
-    "lede": "Born in an age of broken treaties and warring lords, an unassuming teacher from the state of Lu asked a practical question that still shapes East Asia 2,500 years later: how do ordinary people become genuinely good?",
+    "lede": "Born into a fractured age of broken treaties and warring lords, an unassuming teacher from the state of Lu asked a practical question that still shapes East Asia 2,500 years later: how do ordinary people become genuinely good?",
     "note": "Confucius claimed he was 'a transmitter, not a creator,' insisting he was merely recovering the humane wisdom of China's early Zhou dynasty—yet in doing so he transformed ethics, education, and government across China, Korea, Japan, and Vietnam.",
     "glossary": [
-      ["Ren (仁)", "Humaneness, benevolence, or empathetic kindness—the central virtue of Confucian ethics."],
+      ["Ren (仁)", "Humaneness, benevolence, or empathetic kindness—the central inner virtue of Confucian ethics."],
       ["Li (禮)", "Ritual propriety, etiquette, and everyday customs that turn goodwill into graceful shared habits."],
       ["Xiao (孝)", "Filial piety—deep respect, care, and responsibility toward parents and elders, viewed as the training ground for civic trust."],
-      ["Junzi (君子)", "Literally 'noble person' or exemplary individual—redefined by Confucius from inherited aristocracy to earned moral character."],
-      ["Analects (Lunyu)", "The classic collection of brief conversations, aphorisms, and observations recorded by Confucius's disciples after his death."],
-      ["Silver Rule", "Confucius's negative formulation of empathy: 'Do not impose on others what you yourself do not desire.'"]
+      ["Junzi (君子)", "Literally 'noble person' or exemplary individual—redefined by Confucius from aristocratic blood to earned moral character."],
+      ["Analects (Lunyu)", "Classic collection of brief conversations, aphorisms, and observations recorded by Confucius's disciples after his death."],
+      ["Silver Rule (Shu)", "Confucius's phrasing of reciprocity: 'Do not impose on others what you yourself do not desire.'"],
+      ["Rectification of Names", "Ensuring words and social titles honestly match real behavior (a leader acting like a true steward)."],
+      ["Mandate of Heaven", "Ancient Chinese idea that rulers hold legitimate authority only while governing justly and caring for the people."]
     ],
     "sections": [
       {
-        "h": "A Teacher in a Fractured World",
+        "h": "A Disappointed Clerk in a Fractured World",
         "p": [
-          "Imagine living in China during the late Spring and Autumn period, around 551–479 BCE. On paper, the Zhou dynasty king still held the Mandate of Heaven. In reality, local dukes ignored him, ambitious ministers usurped their lords, and rival states waged constant, exhausting wars. Into that turbulence was born Kong Qiu—known to history as Kongzi ('Master Kong'), Latinized by Jesuit scholars in the 17th century as Confucius—in the modest state of Lu (modern Shandong province).",
-          "Confucius was not born rich; his father died when he was young, and he worked practical clerk jobs managing granaries and livestock before becoming a teacher and brief political adviser. Frustrated when rulers refused to govern ethically, he spent over a decade wandering from state to state with a loyal circle of students, searching in vain for a duke willing to put virtue before quick conquest. He died thinking his mission had failed. Instead, his students preserved his conversations in the Analects (Lunyu), which became one of the most influential books in human history."
+          "Forget marble statues looking stern in museum hallways. Picture China during the late Spring and Autumn period (551–479 BCE): rival dukes scheme behind silk screens, sworn treaties shred overnight, taxes crush peasant farmers, and ambitious ministers usurp their own lords. Into that messy world was born Kong Qiu—known respectfully as Kongzi ('Master Kong'), Latinized by 17th-century Jesuit missionaries as Confucius—in the modest eastern state of Lu (modern Shandong province).",
+          "Confucius was never a pampered aristocrat. His father died while he was young, leaving him raised in relative poverty by a fiercely devoted mother. Before turning teacher, he worked humble practical jobs keeping granary books and tending sheep and cattle—once joking that his practical skills simply grew out of needing to survive! Frustrated when rulers refused to put ethics ahead of quick military conquest, he resigned in his fifties and spent roughly fourteen years wandering from state to state with a loyal band of students—surviving threats, hunger, and polite rejection from duke after duke. At 68, he trudged home to Lu convinced his political mission had failed. Instead, his students scribbled down his conversations in the Analects (Lunyu)—giving birth to one of humanity's most enduring ethical libraries."
         ]
       },
       {
-        "h": "Ren and Li: The Heart and the Form",
+        "h": "Ren and Li: The Heart and the Choreography",
         "p": [
-          "Western introductions sometimes stereotype Confucius as a rigid rule-follower obsessed with hierarchy. Reading the Analects carefully tells a much warmer story. Two linked virtues anchor his teaching: ren (humaneness or benevolence) and li (ritual propriety). Ren is the inner capacity to care about other people—to feel their joy and suffering and act for their good. Li is the outer pattern of respectful customs: greeting a neighbor properly, honoring promises, showing up calmly to a funeral, listening without interrupting, and keeping civic agreements.",
-          "To Confucius, neither works alone. Ritual without ren becomes cold theater—empty bowing by someone who harbors contempt. Yet goodwill without li turns clumsy or fragile. Just as a musician practices scales daily so that feeling can flow freely through a song, ordinary people practice small daily courtesies so that empathy becomes second nature under pressure."
+          "Modern stereotypes paint Confucius as a stiff hall-monitor obsessed with rules and bowing. Opening the Analects itself reveals someone far warmer, wryer, and deeply human! When a favorite disciple, Yan Hui, died young, Confucius wept openly until worried students asked if he was grieving 'too much.' He snapped back gently: 'If I am not to mourn extravagantly for THIS man, then for whom?'",
+          "Two inseparable ideas anchor his whole philosophy: ren (humaneness / benevolence) and li (ritual propriety). Ren is the inner heart—genuinely noticing other people's vulnerability and wishing them well. Li is the outer choreography—greeting someone respectfully, arriving on time, keeping promises, listening without checking your phone, honoring a neighbor's grief properly. Neither survives alone! Ritual without ren turns hollow and theatrical—like smiling warmly while plotting behind someone's back. Yet raw goodwill without li turns clumsy, inconsistent, or exhausting. Just as a khene player practices breath and reed fingerings daily so music can pour out effortlessly, humans practice tiny daily courtesies until empathy becomes muscle memory."
         ]
       },
       {
-        "h": "The Exemplary Person and the Power of Learning",
+        "h": "The Quiet Revolution of the Junzi",
         "p": [
-          "Before Confucius, the Chinese term junzi meant someone born into a noble bloodline. Confucius staged a quiet revolution: he insisted that true nobility belongs to character, not birth. Anyone—rich or poor—could become a junzi through lifelong study, honest self-examination, and steady practice. Crucially, he pioneered private education for students of varied backgrounds, reportedly saying: 'In teaching, there should be no distinction of classes.'",
-          "When asked to boil down his lifelong guideline into a single phrase, Confucius offered the concept of shu (reciprocity), often called the Silver Rule: 'Do not impose on others what you yourself do not desire.' Notice how humble and demanding that standard is. Before criticizing a colleague, raising taxes, or speaking carelessly to a parent, stop and imagine receiving the same treatment."
+          "Before Confucius, calling someone a junzi ('gentleman / noble person') strictly described aristocratic bloodlines—if your grandfather owned chariots, you counted as noble. Confucius staged an astonishing moral revolution: he divorced nobility from birth completely! A farmer's son who studied honestly, checked his ego, and treated elders kindly WAS a junzi; a spoiled duke who bullied his staff was merely a 'petty person' (xiaoren). Crucially, Confucius opened private schooling to anyone eager to learn—accepting even a modest bundle of dried meat as tuition—declaring: 'In teaching, there should be no distinction of classes.'",
+          "Pressed once by a student to summarize his entire lifelong principle in a single word, Confucius chose shu (reciprocity)—often called the Silver Rule: 'Do not impose on others what you yourself do not desire.' Notice how refreshingly humble it is compared with lecturing strangers: before raising your voice, skipping a promise, or firing off an angry comment online, imagine sitting quietly in the recipient's chair."
         ]
       },
       {
-        "h": "Leading by Moral Gravity, Not Fear",
+        "h": "The North Star Leader and the Rectification of Names",
         "p": [
-          "Confucius argued that laws and harsh punishments alone cannot build a healthy society, because people simply scheme to avoid getting caught. Instead, he urged leaders to govern through moral example and trust—likening virtuous leadership to the North Star, which 'stays in its place while all the other stars pay homage around it.' When rulers are corrupt or break promises, cynicism spreads downward; when leaders cultivate honesty, restraint, and fairness, ordinary citizens develop shame for wrongdoing and pride in decency.",
-          "He also emphasized the Rectification of Names (zhengming): letting words match reality. A parent should act like a caring parent; a judge should act justly; a leader should actually serve the public. Whenever powerful people bend language to disguise self-interest, society loses its moral compass."
+          "Confucius doubted that harsh laws and prison threats alone ever build a decent society. 'Guide the people with laws and keep them in line with punishments,' he warned, 'and they will simply dodge the rules and feel no shame.' Instead, he urged leaders to govern by moral gravity—likening an honest ruler to the North Star, 'which holds its place while all the other stars turn quietly around it.' When a duke complained about rampant thieves in his province, Confucius replied bluntly: 'If you yourself stopped desiring more than you need, they wouldn't steal even if you paid them!'",
+          "Just as timely today is his doctrine of the Rectification of Names (zhengming): insisting language stay tethered to truth. A 'friend' should act like a loyal friend; a 'public servant' should serve the public; a 'fact' should actually be checked! Whenever powerful voices twist labels to disguise greed or cruelty, shared trust dissolves."
         ]
       },
       {
-        "h": "Two Thousand Years of Influence and Critique",
+        "h": "Music, the Six Arts, and the Human Master",
         "p": [
-          "Two centuries after Confucius's death, the Han dynasty adopted Confucian classics as the backbone of state ideology and—eventually across imperial China—the civil service examinations. For over a millennium, ambitious scholars across China, Korea, and Vietnam memorized the Analects to prove they understood humane governance. At the same time, later critics—from ancient Daoists and Legalists to 20th-century reformers—rightly challenged ways rigid interpretations of Confucian hierarchy could stifle women's autonomy, suppress dissent, or trap young people in unquestioning obedience. Engaging Confucius fairly means holding both truths together: his enduring insight that communities thrive on daily trust, education, and mutual care, alongside the modern insistence that respect must flow mutually across every gender and generation."
+          "Confucius was not merely a dusty moralist reading scrolls indoors; he championed the traditional Zhou curriculum called the Six Arts (liuyi): rites, music, archery, charioteering, calligraphy, and mathematics. In his view, a complete person trained both hand and mind—moving smoothly between diplomatic grace, physical poise, clear writing, and practical arithmetic. Of all six, music held a special spell over him. The Analects (Book 7.14) recounts that when he visited the rival state of Qi and heard the ancient ceremonial Shao music, he was so stunned that 'for three months he did not know the taste of meat'—saying he had never imagined music could reach such heights!",
+          "He was also remarkably honest about how slowly wisdom matures. Rather than claiming instant enlightenment, he traced his own growth across decades (Analects 2.4): 'At fifteen, I set my heart on learning; at thirty, I stood firm; at forty, I had no doubts; at fifty, I understood the decree of Heaven; at sixty, my ear was attuned; at seventy, I could follow my heart's desire without overstepping the boundary.' Notice how reassuring that is for modern readers: even China's most famous teacher admitted self-mastery is a lifelong craft, not a weekend upgrade."
         ]
+      },
+      {
+        "h": "Legacy, Misuse, and Holding Both Truths",
+        "p": [
+          "Two centuries after Confucius's death, China's first unifying emperor, Qin Shi Huang (221–206 BCE), embraced ruthless Legalism and ordered non-Legalist classics outlawed and burned—risking the permanent loss of the 20 books of the Analects. Scholars kept them alive only by memorizing passages or hiding bamboo-strip bundles at great personal peril. When the Han dynasty replaced the Qin, it elevated the Confucian classics as state scholarship—eventually anchoring rigorous civil service exams across China, Korea, and Vietnam for more than a thousand years. Yet honest history refuses pure idolization. Over later centuries, rigid imperial interpretations sometimes weaponized filial obedience to silence younger thinkers, justify authoritarian rulers, or limit women's freedom—sparking sharp pushback from ancient Daoists, Legalists, and modern 20th-century reformers alike. Reading Confucius critically lets us discard rigid hierarchy while keeping his luminous core: communities flourish when ordinary people cultivate honesty, lifelong learning, daily kindness, and words that mean what they say."
+        ]
+      }
+    ],
+    "myths": [
+      {
+        "myth": "Confucius invented a religion worshiping himself as a god.",
+        "reality": "He avoided speculating about spirits or the afterlife, famously saying: 'You cannot yet serve living people—how could you serve ghosts?' Confucianism is primarily an ethical and social philosophy."
+      },
+      {
+        "myth": "Confucius wrote the Analects and only cared about blind obedience to kings.",
+        "reality": "His students compiled the Analects after his death—and he explicitly told ministers to remonstrate (speak back honestly!) when a ruler behaved unjustly."
       }
     ],
     "timeline": {
       "mode": "ce",
       "log": false,
-      "caption": "Fig. 2 — Confucius and his intellectual tradition across East Asian history.",
+      "caption": "Fig. 2 — Confucius and the Confucian tradition across East Asian history.",
       "items": [
         ["Confucius born in the state of Lu", -551, "551 BCE"],
         ["Confucius dies; disciples compile Analects", -479, "479 BCE"],
@@ -126,7 +237,7 @@
       "title": "Western Han Tomb Fresco Depicting Confucius",
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Confucius%2C_fresco_from_a_Western_Han_tomb_of_Dongping_County%2C_Shandong_province%2C_China_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "page": "https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China_(cropped).jpg",
-      "caption": "One of the earliest surviving portraits of Confucius, painted on the wall of a Western Han dynasty tomb in Dongping County, Shandong—Confucius's home province.",
+      "caption": "One of the earliest surviving portraits of Confucius, painted inside a Western Han dynasty tomb in Shandong—Confucius's home province.",
       "author": "Anonymous Western Han painter",
       "license": "Public domain"
     },
@@ -134,7 +245,7 @@
       "title": "Luang Prabang from Phou Si, Laos",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Phou_si_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6777.jpg/960px-Phou_si_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6777.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Phou_si_Luang_Prabang_Laos_%E3%83%97%E3%83%BC%E3%82%B7%E3%83%BC%E3%81%AE%E4%B8%98_%E3%83%A9%E3%82%AA%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%A2%E3%83%B3%E3%83%97%E3%83%A9%E3%83%90%E3%83%BC%E3%83%B3_DSCF6777.jpg",
-      "caption": "View across Luang Prabang, the former royal capital of the Lan Xang kingdom nestled beside the Mekong River and misty mountains of northern Laos.",
+      "caption": "Former royal capital of Lan Xang beside the Mekong River—famed for serene monasteries and dawn alms processions.",
       "author": "松岡明芳 (Matsuoka Akihiko)",
       "license": "CC BY-SA 3.0"
     }
@@ -150,72 +261,84 @@
   },
   "media": [
     {
+      "kind": "Country",
+      "title": "Geography Now! LAOS",
+      "creator": "Geography Now",
+      "youtubeId": "dbmZQDySpzY",
+      "url": "https://www.youtube.com/watch?v=dbmZQDySpzY",
+      "watchFor": "Spot the Mekong River corridor, Plain of Jars mystery, and how Laos balances five neighboring cultures."
+    },
+    {
+      "kind": "Country",
+      "title": "Laos Explained in 14 Minutes | History, Geography, Culture",
+      "creator": "Opentiera",
+      "youtubeId": "dLthmbMNXKk",
+      "url": "https://www.youtube.com/watch?v=dLthmbMNXKk",
+      "watchFor": "Pay attention to how unexploded ordnance and geography still shape daily village life."
+    },
+    {
       "kind": "Video",
       "title": "Who was Confucius? — Bryan W. Van Norden",
       "creator": "TED-Ed",
       "youtubeId": "wFt_VGG0kJU",
       "url": "https://www.youtube.com/watch?v=wFt_VGG0kJU",
-      "watchFor": "Notice how Confucius drew moral wisdom from everyday family relationships and stressed lifelong self-improvement over inherited status."
-    },
-    {
-      "kind": "Video",
-      "title": "Famous Brain: Confucius",
-      "creator": "Red T Kids' Media",
-      "youtubeId": "HWb_gut0COo",
-      "url": "https://www.youtube.com/watch?v=HWb_gut0COo",
-      "watchFor": "Look for the connection between Confucius's 'Silver Rule' and practical daily behavior when rulers behave selfishly."
+      "watchFor": "Listen for how Confucius turned everyday family relationships into a blueprint for a fair society."
     }
   ],
   "flashcards": [
-    {"tag": "Core Virtue", "front": "Ren (仁)", "back": "Humaneness, empathy, and benevolence—the inner ethical compass of Confucianism."},
-    {"tag": "Core Virtue", "front": "Li (禮)", "back": "Ritual propriety and everyday respectful customs that give ren graceful, repeatable form."},
-    {"tag": "Ideal", "front": "Junzi (君子)", "back": "An exemplary, noble person—redefined by Confucius from aristocratic birth to cultivated moral character."},
-    {"tag": "Rule", "front": "Shu (Reciprocity / Silver Rule)", "back": "'Do not impose on others what you yourself do not desire.'"},
-    {"tag": "Text", "front": "The Analects (Lunyu)", "back": "Collection of Confucius's sayings and conversations compiled by his disciples after his death in 479 BCE."},
-    {"tag": "Idea", "front": "Rectification of Names", "back": "Ensuring titles and words match honest conduct (a ruler acting like a true steward, a parent like a caring parent)."},
-    {"tag": "Country Fact", "front": "Lan Xang", "back": "The historic Lao kingdom founded in 1353, meaning 'Kingdom of a Million Elephants.'"},
-    {"tag": "Country Fact", "front": "Plain of Jars", "back": "UNESCO site in Xiengkhouang, Laos, holding thousands of Iron Age carved sandstone jars."},
-    {"tag": "On This Day", "front": "2 January 1959", "back": "Soviet probe Luna 1 launched and became the first spacecraft to escape Earth's gravity and enter solar orbit."}
+    {"tag": "Core Virtue", "front": "Ren (仁)", "back": "Humaneness, empathy, and benevolence—the inner ethical compass."},
+    {"tag": "Core Virtue", "front": "Li (禮)", "back": "Ritual propriety and everyday courteous habits giving ren graceful form."},
+    {"tag": "Ideal", "front": "Junzi (君子)", "back": "Exemplary person—redefined from noble birth to earned moral character."},
+    {"tag": "Rule", "front": "Shu (Silver Rule)", "back": "'Do not impose on others what you yourself do not desire.'"},
+    {"tag": "Niche Laos", "front": "Patuxai ('Vertical Runway')", "back": "Vientiane monument built in the 1960s using cement originally donated by the U.S. for an airport runway!"},
+    {"tag": "Niche Music", "front": "Lao khene", "back": "Free-reed bamboo mouth organ played inhaling & exhaling—inspired Europe's harmonica and accordion."},
+    {"tag": "Niche Flag", "front": "Laos's flag anomaly", "back": "Only current communist-governed state whose flag has NO five-pointed star—showing a full moon over the Mekong."},
+    {"tag": "Niche Tradition", "front": "Baci ceremony (32 khwan)", "back": "Tying white cotton strings around wrists to call back a person's 32 wandering guardian spirits."},
+    {"tag": "On This Day", "front": "2 January 1959", "back": "Luna 1 escaped Earth's gravity and became the first human-made object to orbit the Sun."}
   ],
   "timelineQuiz": {
     "prompt": "Order these historical moments from earliest (top) to latest (bottom):",
     "events": [
-      {"label": "Confucius born in the state of Lu", "date": "551 BCE", "note": "During China's turbulent Spring and Autumn period."},
-      {"label": "Megalithic stone jars placed across Laos's Plain of Jars", "date": "≈500 BCE–500 CE", "note": "Iron Age funerary landscapes in Xiengkhouang."},
-      {"label": "Han dynasty adopts Confucian classics as state learning", "date": "136 BCE", "note": "Turned Confucius's teachings into a lasting educational pillar."},
-      {"label": "Fa Ngum founds the Kingdom of Lan Xang", "date": "1353 CE", "note": "Unified Lao river states and spread Theravada Buddhism."},
-      {"label": "Laos completes full independence from France", "date": "1953 CE", "note": "Following French Indochina rule."},
-      {"label": "Luna 1 becomes first spacecraft to escape Earth's gravity", "date": "2 January 1959", "note": "Detected the solar wind en route past the Moon."}
+      {"label": "Iron Age stone jars placed across Laos's Plain of Jars", "date": "≈1240 BCE–500 CE", "note": "Over 2,100 megalithic vessels."},
+      {"label": "Confucius born in the state of Lu", "date": "551 BCE", "note": "Spring and Autumn period."},
+      {"label": "Han dynasty elevates Confucian classics", "date": "136 BCE", "note": "Anchored state learning for centuries."},
+      {"label": "Fa Ngum founds Kingdom of Lan Xang", "date": "1353 CE", "note": "'Land of a Million Elephants.'"},
+      {"label": "Laos wins full independence from France", "date": "1953 CE", "note": "End of French Indochina rule."},
+      {"label": "Luna 1 becomes first spacecraft to orbit the Sun", "date": "2 January 1959", "note": "Measured solar wind beyond the Moon."}
     ]
   },
   "mapQuiz": [
     {"code": "LA", "prompt": "Find today's country: Laos (Southeast Asia's only landlocked nation).", "note": "Wedged between Vietnam, Thailand, Cambodia, China, and Myanmar."},
-    {"code": "CN", "prompt": "Find China, where Confucius taught in the state of Lu (modern Shandong).", "note": "Lu stood in eastern China near the Yellow River valley."},
-    {"code": "VN", "prompt": "Find Vietnam, which shares Laos's long eastern mountain border and historic Confucian examination traditions.", "note": "Forms the eastern rim of the Indochinese Peninsula."},
-    {"code": "KZ", "prompt": "Find Kazakhstan, home to the Baikonur Cosmodrome where Luna 1 launched on 2 January 1959.", "note": "Soviet rockets launched from the steppe of southern Kazakhstan."}
+    {"code": "CN", "prompt": "Find China, where Confucius taught in Lu (modern Shandong).", "note": "Eastern China near the Yellow River valley."},
+    {"code": "VN", "prompt": "Find Vietnam, sharing Laos's long eastern border and Confucian exam legacy.", "note": "Eastern edge of Indochina."},
+    {"code": "KZ", "prompt": "Find Kazakhstan, home to Baikonur Cosmodrome where Luna 1 launched in 1959.", "note": "Central Asian steppe."}
   ],
   "quiz": [
-    {"q": "What is the relationship between 'ren' and 'li' in Confucius's teachings?", "options": ["They are opposites that cannot coexist", "Ren is inner humaneness/empathy; li is the outer pattern of respectful customs", "Ren means wealth; li means military force", "Both apply only to kings"], "answer": 1, "explanation": "Confucius taught that ritual without humaneness is hollow, while goodwill without graceful habits lacks stability."},
-    {"q": "How did Confucius redefine the word 'junzi' (noble person)?", "options": ["Someone with royal ancestry", "Someone who earned moral character through learning and conduct", "Someone who won battles", "Someone who owned ten horses"], "answer": 1, "explanation": "He shifted nobility away from bloodlines toward ethical integrity, self-examination, and lifelong study."},
-    {"q": "Which sentence expresses Confucius's 'Silver Rule' (shu)?", "options": ["Strike first before others strike you", "Do not impose on others what you yourself do not desire", "Avoid all society and live alone", "Obey every law without question"], "answer": 1, "explanation": "Shu asks us to test every action by imagining how it feels to be on the receiving end."},
-    {"q": "What is the Analects (Lunyu)?", "options": ["A poem by Confucius's mother", "A collection of Confucius's conversations recorded by his disciples", "A tax ledger from the Zhou dynasty", "A military manual"], "answer": 1, "explanation": "Confucius himself wrote little; his students compiled the Analects after his death in 479 BCE."},
-    {"q": "What did Confucius mean by 'Rectification of Names'?", "options": ["Changing citizens' surnames", "Ensuring words and titles match honest behavior in reality", "Translating books into Latin", "Listing kings alphabetically"], "answer": 1, "explanation": "When leaders, judges, or parents act contrary to what their roles require, social trust breaks down."},
-    {"q": "Why did Confucius criticize relying purely on harsh punishments to govern?", "options": ["Punishments cost too much ink", "People simply try to avoid getting caught instead of developing inner moral conscience", "Laws were banned in Lu", "He preferred anarchy"], "answer": 1, "explanation": "He argued moral example and trust inspire genuine integrity far deeper than fear alone."},
-    {"q": "What makes Laos unique geographically among Southeast Asian nations?", "options": ["It is the largest island chain", "It is the only landlocked country in Southeast Asia", "It sits entirely in the Southern Hemisphere", "It has no rivers"], "answer": 1, "explanation": "Laos shares borders with five neighbors and uses the Mekong River as its lifeline instead of a coastline."},
-    {"q": "What is the population of Laos according to 2025 World Bank data?", "options": ["About 787,000", "About 7.87 million", "About 28 million", "About 78 million"], "answer": 1, "explanation": "World Bank 2025 data reports 7,873,046 residents."},
-    {"q": "What are the thousands of giant carved sandstone vessels in Xiengkhouang, Laos, called?", "options": ["The Terracotta Pots", "The Plain of Jars", "Nan Madol", "The Valley of Bowls"], "answer": 1, "explanation": "Inscribed on the UNESCO World Heritage List in 2019, these Iron Age jars remain linked to ancient burial practices."},
-    {"q": "What milestone did the Soviet spacecraft Luna 1 achieve after launching on 2 January 1959?", "options": ["First crewed Moon landing", "First spacecraft to escape Earth's gravity and enter solar orbit", "First rover on Mars", "First space telescope"], "answer": 1, "explanation": "Missing a lunar impact by ~6,000 km, Luna 1 became the first human-made object to orbit the Sun and measured the solar wind."}
+    {"q": "How do 'ren' and 'li' work together in Confucius's philosophy?", "options": ["They oppose each other", "Ren is inner humaneness; li is the outer respectful habit that trains and expresses it", "Ren means wealth; li means force", "Only kings practice them"], "answer": 1, "explanation": "Ritual without warmth is hollow; goodwill without steady habits is fragile."},
+    {"q": "How did Confucius redefine 'junzi' (noble person)?", "options": ["Royal bloodline", "Earned moral character through study and self-examination", "Winning wars", "Owning land"], "answer": 1, "explanation": "He taught without class distinctions and judged nobility strictly by ethics."},
+    {"q": "Which sentence matches Confucius's 'Silver Rule' (shu)?", "options": ["Strike first", "Do not impose on others what you yourself do not desire", "Live in isolation", "Obey blindly"], "answer": 1, "explanation": "Test every action by imagining receiving the same treatment."},
+    {"q": "What is the 'Rectification of Names'?", "options": ["Renaming towns", "Keeping words and titles honestly matched to real behavior", "Translating poetry", "Sorting books"], "answer": 1, "explanation": "Misusing words erodes shared public trust."},
+    {"q": "Why do locals jokingly nickname Vientiane's Patuxai monument 'the Vertical Runway'?", "options": ["Planes land on its roof", "It was built with cement originally donated by the U.S. for an airport runway", "It's shaped like an airplane", "It points north"], "answer": 1, "explanation": "A witty piece of real 1960s architectural irony."},
+    {"q": "What modern Western instruments trace free-reed ancestry to Asian mouth organs like the Lao khene?", "options": ["Violins & cellos", "Harmonicas, accordions & reed organs", "Drums", "Trumpets"], "answer": 1, "explanation": "Metal free-reeds sounding on both inhale and exhale astonished 18th-century Europeans."},
+    {"q": "What makes Laos's national flag unique among modern communist-governed states?", "options": ["It's triangular", "It has NO five-pointed star—showing a white full moon over the Mekong", "It uses neon green", "It changes colors"], "answer": 1, "explanation": "The white circle symbolizes unity and moonlight over the Mekong River."},
+    {"q": "What food staple do Laotians eat more of per capita than any other country on Earth?", "options": ["Wheat bread", "Glutinous (sticky) rice (~150–170 kg/year)", "Potatoes", "Corn tortillas"], "answer": 1, "explanation": "Pinched by hand from woven tip khao bamboo baskets."},
+    {"q": "What is the population of Laos (World Bank, 2025)?", "options": ["787,000", "7,873,046", "28 million", "78 million"], "answer": 1, "explanation": "World Bank 2025 data lists 7,873,046."},
+    {"q": "What milestone did Luna 1 achieve on 2 January 1959?", "options": ["Landed humans on the Moon", "First spacecraft to escape Earth's gravity and orbit the Sun", "Orbited Mars", "Photographed Pluto"], "answer": 1, "explanation": "Missed lunar impact by ~6,000 km and detected the solar wind."}
   ],
   "tryIt": {
-    "title": "Spot One 'Li' Habit & One 'Silver Rule' Pause",
-    "time": "10 minutes (plus observation during your day)",
-    "materials": "Notebook & pen",
-    "prompt": "Confucius viewed ethics as a daily craft, not an abstract theory. Test his distinction between ren and li on an ordinary day.",
+    "title": "Practice 'Bo Pen Nyang' & Make Crispy Toasted Rice (Khao Khua)",
+    "time": "10 minutes",
+    "materials": "2 tbsp uncooked white rice + small skillet (plus notebook)",
+    "prompt": "Connect Confucius's daily rituals (li) with Lao food chemistry and calm.",
     "steps": [
-      "List three tiny everyday rituals (li) you already practice—such as saying 'excuse me,' putting away dishes, or holding a door.",
-      "Pick one ritual you sometimes do purely on autopilot, and notice how adding genuine attentiveness (ren) changes how it feels.",
-      "Write down one phrase you recently used carelessly and apply the 'Rectification of Names': does the word accurately match reality?"
+      "Heat 2 tbsp dry uncooked white rice in a clean skillet over medium-low heat, stirring constantly until it smells like warm popcorn and turns golden-brown—that aroma is khao khua, the signature secret of Lao larb!",
+      "In your notebook, spot one small daily habit (li) you usually rush through, and practice doing it slowly with full attention (ren)."
     ]
   },
-  "reflect": "Do you agree with Confucius that a healthy society depends more on shared everyday habits and moral example than on laws and punishments? Where do we still need strong laws?"
+  "crossLinks": [
+    {"date": "2027-01-09", "title": "What Is Philosophy? (Day 10)", "why": "See Confucius inside the global Axial Age alongside the Buddha, Upanishads, and Socrates."},
+    {"date": "2027-01-13", "title": "China & How Stars Die (Day 14)", "why": "Visit the country whose Han dynasty turned Confucius's sayings into 2,000 years of exams."},
+    {"date": "2027-01-01", "title": "The Oldest Musical Instruments (Day 2)", "why": "Compare the ancient bamboo khene's breath-controlled free-reeds with 40,000-year-old flutes."}
+  ],
+  "reflect": "Confucius insisted you can judge a leader's integrity—and a society's health—by checking whether words honestly match reality. Where in modern social media do you see 'Rectification of Names' most urgently needed?"
 }

@@ -3,116 +3,218 @@
   "day": 2,
   "country": {
     "cca2": "FM",
-    "lede": "Scattered across 2.9 million square kilometers of western Pacific ocean, the 607 islands of Micronesia preserve some of Oceania's most remarkable stone architecture and living navigation traditions.",
+    "capitalTz": "Pacific/Pohnpei",
+    "areaKm2": 702,
+    "popNum": 113683,
+    "lede": "Six hundred and seven islands scattered across an ocean territory nearly as large as India—home to a sunken basalt city, limestone discs too heavy to move used as money, and one of humanity's rarest colorblindness phenomena.",
     "facts": [
       ["Capital", "Palikir", "on Pohnpei"],
       ["Population", "113,683", "2025 · World Bank"],
-      ["Area", "702 km²", "land area across 607 islands"],
-      ["Languages", "English (official); Chuukese, Pohnpeian, Yapese, Kosraean"],
+      ["Area", "702 km²", "607 islands (2.9M km² ocean EEZ)"],
+      ["Languages", "English (official); Chuukese, Pohnpeian, Yapese, Kosraean +"],
       ["Currency", "United States dollar (USD)"],
-      ["Independence", "3 November 1986", "Compact of Free Association with USA"],
-      ["States", "Yap, Chuuk, Pohnpei, Kosrae", "federal republic"]
+      ["Independence", "3 November 1986", "Compact of Free Association w/ US"],
+      ["States", "Yap, Chuuk, Pohnpei, Kosrae", "federal republic"],
+      ["Time zones", "UTC+10 & UTC+11", "two time zones!"]
     ],
-    "note": "Although the Federated States of Micronesia has less land area than New York City, its Exclusive Economic Zone spans more than 2.9 million square kilometers of ocean—nearly the size of India.",
-    "photo": {
-      "title": "Nan Madol, Pohnpei",
-      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nan_madol.jpg/960px-Nan_madol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "page": "https://commons.wikimedia.org/wiki/File:Nan_madol.jpg",
-      "caption": "Basalt stone walls and canals of Nan Madol, a ceremonial city built on artificial islets off the coast of Pohnpei between roughly 1200 and 1500 CE—often called the 'Venice of the Pacific.'",
-      "author": "NOAA",
-      "license": "Public domain",
-      "alt": "Aerial view of rectangular stone ruins surrounded by turquoise lagoon canals and dense tropical forest"
-    },
+    "flagMeaning": [
+      "Light blue field: the peaceful Pacific Ocean surrounding every island.",
+      "Four white five-pointed stars arranged in a diamond: the four federated states — Yap (west), Chuuk (north), Pohnpei (south), and Kosrae (east).",
+      "Their compact symmetry echoes the United Nations flag, reflecting Micronesia's transition from UN Trust Territory to independence in 1986."
+    ],
+    "surprises": [
+      "Though dry land totals less than New York City (702 km²), Micronesia's Exclusive Economic Zone spans more than 2.9 million km² of ocean—nearly the land size of India.",
+      "The tiny island of Pingelap in Pohnpei holds the highest rate of total colorblindness (achromatopsia) on Earth—roughly 5–10% of islanders see the world entirely in shades of gray, yet develop razor-sharp night vision!",
+      "On Yap, a giant carved stone money disc (rai) that slipped off a raft and sank to the ocean floor remained legally owned and traded for generations—because ownership lived in public memory, not physical possession.",
+      "The world's longest continuous multi-stop commercial island-hopping flight (United's 'Island Hopper' from Guam to Honolulu) lands in Chuuk, Pohnpei, and Kosrae on a single milk-run route delivering mail, spare parts, and fresh groceries.",
+      "Two outlying atolls inside Pohnpei—Kapingamarangi and Nukuoro—are actually culturally and linguistically POLYNESIAN, not Micronesian!"
+    ],
+    "note": "Micronesia is BOTH the name of a wide Pacific region (including Palau, Guam, Kiribati, Marshall Islands, and Nauru) AND the short name of this sovereign country—the Federated States of Micronesia (FSM). Don't confuse the two!",
+    "photos": [
+      {
+        "title": "Nan Madol, Pohnpei",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Nan_madol.jpg/960px-Nan_madol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Nan_madol.jpg",
+        "caption": "Roughly 99 artificial islets built from stacked prismatic basalt logs off southeastern Pohnpei (c. 1200–1500 CE)—the only ancient stone city built atop a living coral reef.",
+        "author": "NOAA",
+        "license": "Public domain",
+        "alt": "Aerial view of rectangular stone ruins surrounded by turquoise lagoon canals and dense tropical forest"
+      },
+      {
+        "title": "Rai Stone Money, Yap",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Yap_Stone_Money.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Yap_Stone_Money.jpg",
+        "caption": "Massive carved limestone discs quarried over 400 km away in Palau and lashed to outrigger canoes across open Pacific swells. Value depended on size, craftsmanship, and the peril of the voyage.",
+        "author": "Eric Guinther",
+        "license": "CC BY-SA 3.0",
+        "alt": "Circular carved limestone stone money disc with central hole leaning against tropical foliage in Yap"
+      },
+      {
+        "title": "Chuuk Lagoon Municipalities Map",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Chuuk_Lagoon_Municipalities_map.jpg/960px-Chuuk_Lagoon_Municipalities_map.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "page": "https://commons.wikimedia.org/wiki/File:Chuuk_Lagoon_Municipalities_map.jpg",
+        "caption": "One of the world's largest natural lagoons (over 2,100 km² enclosed by coral reef). Beneath these calm waters rest more than 60 WWII shipwrecks from Operation Hailstone (February 1944).",
+        "author": "US Bureau of the Census",
+        "license": "Public domain",
+        "alt": "Detailed map of Chuuk Lagoon barrier reef enclosing dozens of volcanic islands"
+      },
+      {
+        "title": "Pohnpei Island, Micronesia",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pohnpei_Island.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "page": "https://commons.wikimedia.org/wiki/File:Pohnpei_Island.png",
+        "caption": "Pohnpei is one of the wettest inhabited places on Earth: interior mountain ridges receive upwards of 7,600 mm (300 inches!) of rain every year.",
+        "author": "Aotearoa (Wikimedia Commons)",
+        "license": "CC BY-SA 2.5",
+        "alt": "Map of volcanic Pohnpei Island surrounded by barrier reef"
+      }
+    ],
     "glossary": [
-      ["Atoll", "A ring-shaped coral reef, island, or chain of islets surrounding a shallow central lagoon."],
-      ["Basalt columns", "Natural hexagonal or polygonal pillars of cooled volcanic rock used to stack monumental walls at Nan Madol."],
-      ["Compact of Free Association", "An international agreement under which Micronesia is fully sovereign while partnering with the United States for defense and economic support."],
-      ["Rai stones", "Large carved limestone discs of Yap used historically as a public ledger of wealth, gifts, and community agreements."]
+      ["Atoll", "A ring-shaped coral reef or chain of low islets encircling a shallow turquoise lagoon."],
+      ["Basalt columns", "Natural hexagonal or polygonal pillars of cooled volcanic rock stacked like Lincoln Logs to construct Nan Madol."],
+      ["Compact of Free Association", "International treaty under which the FSM is fully sovereign while partnering with the United States for defense and economic support—allowing visa-free travel and residence."],
+      ["Rai stones", "Carved limestone discs of Yap serving as a public oral ledger of wealth, dowries, apologies, and alliances."],
+      ["Achromatopsia", "Rare genetic total colorblindness found in exceptionally high rates on Pingelap Atoll following a 1775 typhoon bottleneck."],
+      ["Wayfinding", "Traditional open-ocean navigation using star paths, wave-swell reflections, cloud colors, and seabird flight—without compass or GPS."]
     ],
     "sections": [
       {
-        "h": "A Nation Made Mostly of Ocean",
+        "h": "Four Worlds Across an Endless Blue Highway",
         "p": [
-          "To understand the Federated States of Micronesia (FSM), flip the usual way you read a map. Instead of seeing tiny specks stranded in empty blue, picture a vast network of sea highways connecting 607 islands across four distinct states—Yap, Chuuk, Pohnpei, and Kosrae—scattered over nearly 2,700 kilometers of the western Pacific. The islands range from lush volcanic peaks draped in rainclouds to low coral atolls barely rising above high tide. Together they hold just 702 square kilometers of dry land, yet their stewardship extends over nearly three million square kilometers of ocean rich in tuna and coral reefs."
+          "To read Micronesia properly, turn standard land-obsessed maps inside out. The Federated States of Micronesia (FSM) stretches roughly 2,700 kilometers west to east across the western Pacific—nearly the span from New York to Denver! Inside that expanse sit 607 islands divided into four remarkably distinct states: Yap (westernmost, guardian of ancient stone money and fiercely preserved traditional dress), Chuuk (most populous, centered on an immense reef-ringed lagoon), Pohnpei (lush volcanic home of capital Palikir and Nan Madol), and Kosrae (easternmost, a quiet emerald island of cloud peaks and prehistoric coral walls).",
+          "People on Yap and Kosrae cannot even understand each other's native languages! Eight major indigenous languages—plus several smaller atoll tongues and even two Polynesian outliers (Kapingamarangi and Nukuoro)—flourish across fewer than 114,000 citizens. That linguistic mosaic turns out to be a living museum of human voyaging across thousands of miles of open sea."
         ]
       },
       {
-        "h": "Nan Madol and the Stone Money of Yap",
+        "h": "Nan Madol: Engineering Impossible Walls on Coral",
         "p": [
-          "Micronesian societies built extraordinary engineering wonders without steel tools or wheeled carts. On the southeastern reef edge of Pohnpei stand the ruins of Nan Madol, a ceremonial complex of roughly 99 artificial islets linked by tidal canals, constructed largely between 1200 and 1500 CE as the political seat of the Saudeleur dynasty. Builders stacked prismatic basalt logs weighing several tons apiece into massive walls rising above the surf, earning the UNESCO World Heritage Site the nickname 'Venice of the Pacific.'",
-          "Meanwhile, on the western islands of Yap, communities developed one of the world's most famous monetary systems: rai stones. These carved circular limestone discs—some taller than a person and weighing several tons—were quarried hundreds of kilometers away on Palau and hauled home across open sea by outrigger canoe. Crucially, the stones rarely needed to move when traded; ownership shifted through shared oral history. Even a giant disc that sank underwater during transport could remain recognized as belonging to a family, proving that money is ultimately a system of collective trust."
+          "Off the southeastern coast of Pohnpei rises one of Oceania's greatest archaeological enigmas: Nan Madol. Between roughly 1200 and 1500 CE, the ruling Saudeleur dynasty constructed nearly 100 artificial islets directly on top of a submerged coral reef, crisscrossing them with tidal canals. Builders stacked natural hexagonal columns of dense black basalt rock—some weighing 5 to 50 metric tons!—in alternating crib-work layers rising up to 15 meters high. How did laborers move an estimated 250,000 tons of heavy stone from volcanic cliffs on the opposite side of Pohnpei without iron pulleys or beasts of burden? Oral traditions speak of magic; engineers point to sturdy bamboo rafts gliding along shallow reef lagoons at high tide.",
+          "In Pohnpeian legend, the twin sorcerers Olisihpa and Olosohpa raised Nan Madol to honor the god of agriculture; later, a legendary warrior named Isokelekel overthrew the harsh Saudeleur kings and established the decentralized Nahnmwarki chiefly system that still commands deep respect on Pohnpei today. Nan Madol was named a UNESCO World Heritage Site in 2016—and placed immediately on the 'In Danger' list due to mangrove overgrowth and surging Pacific tides."
         ]
       },
       {
-        "h": "Modern Sovereignty and Navigation",
+        "h": "Yap's Stone Money: The Original Blockchain",
         "p": [
-          "Starting in the 19th century, foreign powers claimed the islands in succession: Spain, then Germany, then Japan after World War I, and finally the United States as a United Nations Trust Territory following World War II. On 3 November 1986, the FSM gained formal independence under the Compact of Free Association with the United States. Today, Micronesian communities face urgent challenges from rising sea levels, coastal erosion, and stronger Pacific storms—while also reviving centuries-old arts of wayfinding without instruments, reading ocean swells, star paths, and seabird flight patterns to sail across open horizons."
+          "Economists and computer scientists alike adore Yap's rai stones—because they anticipated the logic of modern digital ledgers by centuries! Yap has no limestone quarries, so fearless Yapese sailors paddled over 400 kilometers southwest to Palau to carve giant donut-shaped discs from aragonite/calcite stone, piercing central holes so crews could slip wooden poles through them and haul them home on fragile outrigger canoes.",
+          "Once safely set along a village stone path, a massive rai disc rarely moved again. Whenever a family traded it—for land, a canoe, a marriage gift, or peace after a feud—village elders simply updated the shared oral ledger announcing who owned it now. When a German colonial administrator in 1903 tried fining Yapese villages for unpaid roadwork, locals ignored him until he cleverly walked down the path painting black crosses on the stones to 'confiscate' them—at which point everyone immediately repaired the roads so he'd wash the crosses off! Even more famously, a storm once sank a gorgeous giant stone en route from Palau; the village simply agreed the stone still sat safely at the bottom of the sea and kept counting it in the owner's wealth."
+        ]
+      },
+      {
+        "h": "From Foreign Flags to Sovereign Ocean Stewards",
+        "p": [
+          "Colonial borders redrew Micronesia repeatedly over 130 years: Spain claimed it in the late 1800s, sold it to Germany in 1899 after the Spanish-American War, Japan seized it in 1914 and fortified Chuuk Lagoon as its main South Pacific naval base (leaving over 60 ghostly shipwrecks on the lagoon floor after U.S. airstrikes in February 1944), and the United States administered it as a UN Trust Territory after World War II. On 3 November 1986, the FSM emerged independent under the Compact of Free Association—preserving full sovereignty and a UN vote while letting FSM citizens live, study, and work visa-free in the U.S. Today, rising seas threaten low coral atolls whose highest point is barely two meters above high tide, turning Micronesia into an urgent frontline voice in climate diplomacy."
         ]
       }
     ],
+    "niche": [
+      "The Island of the Colorblind (Pingelap): Around 1775, a devastating typhoon swept Pingelap Atoll leaving roughly 20 survivors—including a ruler (Nanmwarki) carrying the rare recessive gene for total colorblindness (achromatopsia). Generations later, ~5–10% of Pingelapese see strictly in monochrome, documented famously in Oliver Sacks's book 'The Island of the Colorblind.' Because their rod cells aren't dazzled by daylight cone balance, many excel at night torch-fishing!",
+      "Wreck Diving Time Capsule: Chuuk Lagoon holds one of the largest underwater WWII graveyards on Earth—complete with sunken freighters still cradling intact zero fighter wings, trucks, porcelain teacups, gas masks, and saki bottles encased in vivid brain coral.",
+      "Island-Hopping Breadcrumb Trail: On Pohnpei, hikers occasionally stumble across rusting Japanese WWII anti-aircraft guns completely swallowed inside massive banyan tree roots.",
+      "No Uniform Language, One Tiny Post Office System: FSM actually shares U.S. ZIP codes! You can mail a letter to Palikir, Pohnpei using a standard U.S. domestic stamp (FM 96941).",
+      "Sakau Nightly Ritual: On Pohnpei, evenings center around sakau (their potent cousin of Polynesian kava)—pounded fresh from Hibiscus-bark-wrapped pepper roots on giant resonant flat basalt slabs ('peitehl') that ring across the village valley like stone bells!"
+    ],
+    "languageBite": {
+      "phrases": [
+        {"phrase": "Kaselehlie (Pohnpeian)", "pronounce": "kah-seh-LEH-lee-eh", "meaning": "Hello / warm greetings across Pohnpei."},
+        {"phrase": "Ran annim (Chuukese)", "pronounce": "rahn ahn-NEEM", "meaning": "Good morning / good day."},
+        {"phrase": "Mogethin (Yapese)", "pronounce": "moh-GEH-theen", "meaning": "Hello / how are you?"},
+        {"phrase": "Kalahngan (Pohnpeian)", "pronounce": "kah-LAHNG-ahn", "meaning": "Thank you."},
+        {"phrase": "Kulo (Kosraean)", "pronounce": "KOO-loh", "meaning": "Thank you on Kosrae."}
+      ],
+      "proverb": {
+        "text": "If you know the wave, you know the land long before you see it.",
+        "meaning": "Traditional Micronesian wayfinding insight: unseen islands bounce and bend ocean swells dozens of miles away—reading subtle clues beats rushing blind."
+      }
+    },
+    "food": {
+      "national": "Fresh reef fish, pounded taro & breadfruit — coastal tables pair charcoal-grilled tuna or mahi-mahi with creamy coconut-milk taro leaf dishes, ripe breadfruit roasted directly over coconut-husk embers, and Pohnpei's famous fragrant black peppercorns (prized by gourmet chefs worldwide!).",
+      "daily": "Meals lean on starch staples grown in family gardens—breadfruit (seasonally huge!), yam (especially prestigious on Pohnpei, where giant competitive feast yams take four men to carry!), cassava, banana, and imported rice paired with sashimi dipped in soy sauce and tiny calamansi lime.",
+      "cookAtHome": "Easy Micronesian-inspired Coconut Fish Bowl: gently cube fresh firm white fish (or salmon), toss with fresh lime juice, a splash of soy sauce, diced red onion, cucumber, and a drizzle of rich coconut milk. Chill 15 minutes and serve over warm jasmine rice with toasted coconut!"
+    },
     "sources": [
       ["World Bank Open Data: Micronesia Population (2025)", "https://data.worldbank.org/country/FM"],
       ["UNESCO: Nan Madol — Ceremonial Centre of Eastern Micronesia", "https://whc.unesco.org/en/list/1503/"],
-      ["Britannica: Federated States of Micronesia", "https://www.britannica.com/place/Micronesia-republic-Pacific-Ocean"]
+      ["Britannica: Federated States of Micronesia", "https://www.britannica.com/place/Micronesia-republic-Pacific-Ocean"],
+      ["NIH / MedlinePlus Genetics: Pingelapese Achromatopsia", "https://medlineplus.gov/genetics/condition/achromatopsia/"],
+      ["NPR Planet Money: The Island of Stone Money (Rai)", "https://www.npr.org/sections/money/2011/02/15/131934618/the-island-of-stone-money"]
     ]
   },
   "main": {
     "title": "The Oldest Musical Instruments",
-    "lede": "Voice, clapping, and wooden drums vanish with the people who played them. The only window into humanity's earliest instrumental music opens when someone carves a song into bone or mammoth ivory.",
+    "lede": "Voice, clapping, and wooden drums vanish with the people who played them. Our only window into humanity's earliest instrumental music opens when someone carves a song into hollow bird bone or solid mammoth ivory.",
     "note": "The Swabian Jura caves of southern Germany—Hohle Fels, Geissenklösterle, and Vogelherd—were inscribed as a UNESCO World Heritage Site in 2017 for holding both the oldest accepted musical instruments and some of the earliest carved figurines on Earth.",
     "glossary": [
       ["Swabian Jura", "A limestone plateau in southwestern Germany dotted with Ice Age caves preserving remarkable bone art and flutes."],
       ["Radius", "One of the two long bones in the forearm—or, in a bird, the wing—whose natural hollow core makes it suited to flute-making."],
-      ["Mammoth ivory", "Curved tusks from extinct woolly mammoths; carving a flute from ivory required splitting, hollowing, and sealing two halves airtight."],
-      ["Radiocarbon dating", "Determining the age of organic materials (like bone or charcoal) by measuring the decay of the radioactive isotope carbon-14."],
+      ["Mammoth ivory", "Curved tusks from extinct woolly mammoths; carving a flute required splitting, hollowing, and sealing two halves airtight."],
+      ["Radiocarbon dating", "Determining the age of organic materials (bone, charcoal) by measuring decay of the radioactive isotope carbon-14."],
       ["Experimental archaeology", "Reconstructing ancient tools or instruments using period-accurate techniques to test how they actually worked or sounded."],
-      ["Bioarchaeology / taphonomy", "Studying how bones change after death—crucial for telling human tool marks apart from carnivore bite marks."]
+      ["Taphonomy", "Studying how bones decay and change after death—crucial for telling human flint cuts apart from carnivore tooth marks."],
+      ["Pentatonic scale", "A five-note musical scale found naturally across folk traditions on nearly every continent—playable on Ice Age flute spacing!"]
     ],
     "sections": [
       {
-        "h": "What Survives—and What Does Not",
+        "h": "What Survives—and What Turns to Dust",
         "p": [
-          "Every known human culture makes music. Long before flutes existed, our ancestors almost certainly sang, hummed, stamped their feet, tapped hollow logs, and rattled dried seeds. Yet sound disappears the instant air stops vibrating, and organic materials like skin, gourd, reed, and wood rot quickly in damp soil. That means archaeologists cannot pinpoint when music began; they can only report the oldest durable instruments that survived burial for tens of thousands of years. So far, the clearest, most widely accepted cluster comes from a handful of cold limestone caves in the Swabian Jura of southern Germany."
+          "Every known human society makes music. Long before flutes existed, early humans almost certainly sang lullabies, hummed around campfires, stamped rhythmic patterns on packed earth, tapped hollow logs, and shook dried seed pods. Yet sound dies the instant air stops vibrating, and perishable instruments made of reed, gourd, sinew, hide, and wood rot quickly in damp soil. That means archaeologists cannot pinpoint when music truly began—they can only show us the oldest durable instruments that survived burial for tens of thousands of years. So far, the clearest, most celebrated cluster comes from a handful of chilly limestone caves in the Swabian Jura plateau of southwestern Germany."
         ]
       },
       {
-        "h": "Twelve Fragments at Hohle Fels",
+        "h": "Twelve Fragments Beneath a Mammoth-Ivory Figurine",
         "p": [
-          "In 2008, a team led by archaeologist Nicholas Conard of the University of Tübingen sifted carefully through Ice Age sediments inside Hohle Fels cave, west of Ulm. They uncovered twelve slender pieces of bird bone lying within a tiny patch of soil just centimeters above a famous carved mammoth-ivory female figurine. Reassembled, the fragments formed a nearly complete flute carved from the wing bone (radius) of a griffon vulture—one of the largest birds to glide over Ice Age Europe.",
-          "Published in the journal Nature in 2009, the Hohle Fels flute measures about 22 centimeters in surviving length and researchers estimate it was originally close to 34 centimeters long. One end carries a delicately notched V-shaped blowing edge, and along the shaft sit five crisp, carefully beveled finger holes—not random punctures, but deliberate cuts spaced for melodic play. Fine engraved lines near the finger holes may even have helped the maker measure exact placement before drilling."
+          "In 2008, a team led by archaeologist Nicholas Conard of the University of Tübingen carefully excavated Ice Age layers inside Hohle Fels cave, tucked west of Ulm. Just 70 centimeters away from the famous carved mammoth-ivory 'Venus of Hohle Fels' figurine, they recovered twelve slender, delicate slivers of hollow bird bone lying inside a palm-sized pocket of sediment. When conservators painstakingly glued those twelve fragments together, an astonishing instrument emerged: a nearly complete flute carved from the wing bone (radius) of a griffon vulture—a massive scavenger with a wingspan approaching three meters that soared over Ice Age Europe.",
+          "Published in the journal Nature in June 2009, the Hohle Fels flute preserves roughly 21.8 centimeters of length (originally estimated near 34 centimeters). One end features two deep V-shaped notches carved as a blowing edge; along the narrow shaft sit five crisp, carefully beveled finger holes—far too smooth and evenly spaced to be accidents. Look closely under magnification and you spot delicate incised guide lines etched beside the holes: the ancient maker literally measured where to cut before drilling!"
         ]
       },
       {
-        "h": "Swan Bone, Mammoth Ivory, and Deep Time",
+        "h": "The Astonishing Craft of Mammoth-Ivory Flutes",
         "p": [
-          "The vulture-bone flute was not alone. Excavations at the neighboring caves of Geissenklösterle and Vogelherd uncovered fragments of additional flutes carved from mute swan wing bones and—remarkably—woolly mammoth ivory. Initial 2009 reports placed the Swabian Jura flutes around 35,000 to 40,000 years ago. In 2012, refined ultrafiltration radiocarbon dating led by Tom Higham and colleagues pushed the Geissenklösterle layer even earlier, to roughly 42,000 to 43,000 years ago—right around the era when modern humans first settled central Europe during the Upper Paleolithic.",
-          "Pause and imagine the engineering behind a mammoth-ivory flute. Unlike a hollow bird bone, ivory is completely solid and gently curved. To turn it into a playable pipe, an Ice Age craftsperson had to split a rod of tusk lengthwise into two halves, carve a smooth central channel down each interior surface, pierce precise finger holes, and then bind and seal the two halves back together with natural resin or birch-bark pitch so not a breath of air escaped. No beginner invents that by accident on a rainy afternoon. As Conard noted, these instruments reveal an established musical culture with skilled makers passing down specialized knowledge across generations."
+          "The vulture-bone flute was no lone miracle. Excavations at the neighboring caves of Geissenklösterle and Vogelherd uncovered fragments of additional pipes crafted from mute swan wing bones AND—far more impressively—woolly mammoth ivory. While 2009 publications placed the Swabian Jura flutes around 35,000–40,000 years ago, refined ultrafiltration radiocarbon dating led by Tom Higham in 2012 pushed the Geissenklösterle layers back to roughly 42,000–43,000 years ago—right around the era when modern humans first settled central Europe.",
+          "Stop and picture the patience needed to carve a flute from solid curved ivory. Unlike a naturally hollow bird bone, a mammoth tusk is rock-solid dentin. An Ice Age luthier had to split a section lengthwise into two precise halves, scrape out a smooth half-pipe channel down the center of each piece without cracking the wall, pierce tapered finger holes, and then bind and seal both halves seamlessly back together using birch-bark pitch or resin so zero air leaked out! As Conard emphasized, nobody improvises that on a bored afternoon. These pipes prove Europe's early Homo sapiens already enjoyed an established, sophisticated musical culture—passing specialized instrument-making craft from master to apprentice across generations."
         ]
       },
       {
-        "h": "Hearing Ice Age Notes Again",
+        "h": "What Ice Age Music Actually Sounded Like",
         "p": [
-          "What did a 40,000-year-old melody sound like? Because museums cannot risk blowing breath and moisture through irreplaceable prehistoric originals, experimental archaeologists such as Wulf Hein carved exact replicas from modern griffon vulture wing bones using flint tools. When played—even tentatively—the replicas produce clear, haunting, breathy tones spanning more than an octave, including familiar pentatonic-like intervals that sound unmistakably musical to modern ears.",
-          "Just as fascinating is where the flutes were found. Studies of Paleolithic cave acoustics show that limestone chambers often echo dramatically at specific pitches, amplifying simple flute melodies and singing voices until the entire cavern feels resonant. Music may have helped small, dispersed Ice Age bands bond socially, share stories through long winters, coordinate rituals, and reinforce alliances across neighboring valleys—giving them a subtle advantage during harsh glacial swings."
+          "Because museums rightly forbid blowing warm, humid human breath into priceless 40,000-year-old bone, experimental archaeologists such as Wulf Hein carved exact modern replicas from real griffon vulture radii using flint scrapers. When played live in museum recordings—even by modern flutists discovering the embouchure from scratch—the flutes produce haunting, smoky, woody tones spanning over an octave, naturally hitting resonant pentatonic-like intervals that immediately feel recognizable and deeply human.",
+          "Equally revealing is where those notes echoed. Acoustic tests inside Hohle Fels and nearby caves show limestone walls amplify specific mid-high flute pitches cleanly into shimmering resonance—turning a tiny 20-gram bone into a room-filling instrument. Evolutionary scholars propose music acted as a quiet social superpower: binding dispersed Ice Age bands together through long brutal winters, helping strangers trust neighboring groups during seasonal trade, easing grief, and synchronizing group work and stories long before writing existed."
         ]
       },
       {
-        "h": "The Slovenian Controversy: Testing Evidence Honestly",
+        "h": "The Slovenian Mystery: Testing Evidence Honestly",
         "p": [
-          "Science moves forward not by declaring certainty, but by arguing rigorously over ambiguous clues. In 1995, archaeologists at Divje Babe cave in Slovenia uncovered a fragment of a juvenile cave-bear femur pierced by two circular holes along one side. Dated to roughly 43,000–60,000 years ago, it was quickly nicknamed the 'Neanderthal flute,' igniting fierce debate. Could Neanderthals have carved a wind instrument even earlier than modern humans at Geissenklösterle?",
-          "Many taphonomists—scientists who study tooth marks and bone preservation—remain skeptical. By comparing the holes against modern bones chewed by cave hyenas and wolves, researchers such as Cajus Diedrich and Francesco d'Errico demonstrated that large carnivore canines match the spacing and beveling of the Divje Babe punctures remarkably well, and the bone lacks the fine flint scraping marks seen on the Swabian Jura flutes. Others still contend the alignment is musically suggestive. The honest textbook conclusion is the one Nicholas Conard often emphasizes: keep questioning, trust reproducible evidence, and mark contested claims clearly rather than pretending a mystery is closed."
+          "Good science never pretends ambiguous clues are settled. In 1995, excavations at Divje Babe cave in Slovenia uncovered a fragment of a juvenile cave-bear femur pierced by two neatly aligned circular holes—dated roughly 43,000–60,000 years ago, squarely in Neanderthal territory! Newspapers instantly crowned it the 'Neanderthal flute,' imagining Ice Age cousins gathering for evening concerts.",
+          "Yet taphonomists—experts who study bite marks, cracking, and bone decay—pumped the brakes. Comparing Divje Babe against modern animal bones gnawed by spotted hyenas and wolves, researchers like Francesco d'Errico and Cajus Diedrich showed large carnivore canine teeth leave remarkably similar spacing and beveled round punctures—and unlike Germany's flutes, the bear bone displays ZERO fine flint carving or polishing marks around its edges. Defenders still point to intriguing musical alignment. The honest verdict? It remains hotly contested—a living lesson in how real historians and scientists separate exciting possibilities from verified proof."
         ]
+      },
+      {
+        "h": "Across Eurasia: China's Playable 9,000-Year-Old Crane-Bone Flutes",
+        "p": [
+          "Tens of thousands of years after the Ice Age caves of Germany, early Neolithic villagers at Jiahu in Henan Province, China (occupied roughly 7000–5700 BCE) left behind the single richest trove of playable ancient wind instruments ever excavated. Starting in the late 1980s and reported to the world in Nature in 1999, archaeologists unearthed more than twenty flutes carved from the hollow wing bones (ulnas) of red-crowned cranes, each measuring 18–25 centimeters long with five to eight carefully aligned finger holes. One cracked flute had even been lovingly repaired—its ancient owner drilled fourteen tiny holes along the break lines and lashed it tight with string so it could keep playing!",
+          "Astonishingly, several Jiahu flutes remain playable nine millennia later, sounding crisp tones across a pentatonic-like range; nearby burials held pebble-filled tortoise shells likely shaken as rattles, alongside pottery shards containing chemical traces of a fermented beverage brewed from rice, honey, and wild hawthorn or grape. Fast-forward to 433 BCE and China's musical engineering exploded in scale: the tomb of Marquis Yi of Zeng preserved 125 instruments, headlined by 65 bronze bianzhong bells hung on a three-tier frame—each bell cast with an almond-shaped cross-section clever enough to ring TWO distinct musical notes depending on whether you strike its center or its edge!"
+        ]
+      }
+    ],
+    "myths": [
+      {
+        "myth": "The Hohle Fels vulture flute is the very first musical instrument humans ever invented.",
+        "reality": "It is only the oldest WIDELY ACCEPTED surviving durable instrument. Drums, rattles, singing, and wooden flutes likely existed tens of thousands of years earlier—they simply decayed."
+      },
+      {
+        "myth": "Prehistoric flutes could only toot a single random whistle note.",
+        "reality": "Replicas of the five-hole Hohle Fels flute play clear, controlled melodies across more than an octave—including expressive intervals familiar to modern ears."
       }
     ],
     "timeline": {
       "mode": "bp",
       "log": false,
-      "caption": "Fig. 2 — Timeline of humanity's oldest known musical artifacts and disputed bone finds.",
+      "caption": "Fig. 2 — Humanity's oldest known musical artifacts and disputed finds.",
       "items": [
         ["Hohle Fels vulture-bone flute excavated", 18, "Discovered 2008 CE"],
+        ["Tomb of Marquis Yi of Zeng (65 bronze bells)", 2460, "≈433 BCE"],
         ["Ancient Mesopotamian Lyres of Ur", 4500, "≈2500 BCE"],
-        ["Hohle Fels vulture-bone flute (Upper Paleolithic)", 37500, "≈35,000–40,000 yrs ago"],
-        ["Geissenklösterle bone & ivory flutes (re-dated 2012)", 42500, "≈42,000–43,000 yrs ago"],
+        ["Jiahu crane-bone flutes (China)", 8800, "≈7000–5700 BCE"],
+        ["Hohle Fels vulture-bone flute", 37500, "≈35,000–40,000 yrs ago"],
+        ["Geissenklösterle bone & ivory flutes", 42500, "≈42,000–43,000 yrs ago"],
         ["Divje Babe cave-bear femur (contested)", 50000, "≈43,000–60,000 yrs ago"]
       ]
     },
@@ -120,7 +222,8 @@
       ["Nature (2009): New flutes document the earliest musical tradition in southwestern Germany", "https://www.nature.com/articles/nature08169"],
       ["Nature Q&A with Nicholas Conard (2009)", "https://www.nature.com/articles/7256666b"],
       ["UNESCO: Caves and Ice Age Art in the Swabian Jura", "https://whc.unesco.org/en/list/1527/"],
-      ["Journal of Human Evolution (2012): Testing models for the Swabian Jura Aurignacian dates", "https://www.sciencedirect.com/science/article/abs/pii/S0047248412000437"]
+      ["Journal of Human Evolution (2012): Swabian Jura radiocarbon dating", "https://www.sciencedirect.com/science/article/abs/pii/S0047248412000437"],
+      ["Acoustics Today: Musical Origins and the Stone Age Evolution of Flutes", "https://acousticstoday.org/wp-content/uploads/2015/05/Musical-Origins-and-the-Stone-Age-Evolution-of-Flutes.pdf"]
     ]
   },
   "gallery": [
@@ -128,17 +231,9 @@
       "title": "Hohle Fels Vulture-Bone Flute",
       "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Fl%C3%B6te_aus_G%C3%A4nsegeierknochen_vom_Hohle_Fels_im_urmu.jpg/1280px-Fl%C3%B6te_aus_G%C3%A4nsegeierknochen_vom_Hohle_Fels_im_urmu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "page": "https://commons.wikimedia.org/wiki/File:Fl%C3%B6te_aus_G%C3%A4nsegeierknochen_vom_Hohle_Fels_im_urmu.jpg",
-      "caption": "Reassembled griffon vulture wing-bone flute excavated at Hohle Fels cave in 2008, displayed at the Urgeschichtliches Museum (urmu) in Blaubeuren, Germany. Notice the beveled finger holes and V-shaped notch.",
+      "caption": "Reassembled griffon vulture wing-bone flute excavated in 2008, displayed at urmu museum in Blaubeuren, Germany.",
       "author": "Tomatenpflanze",
       "license": "CC BY-SA 4.0"
-    },
-    {
-      "title": "Pohnpei Island, Micronesia",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Pohnpei_Island.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "page": "https://commons.wikimedia.org/wiki/File:Pohnpei_Island.png",
-      "caption": "Satellite/map view of Pohnpei, the mountainous volcanic island hosting both Micronesia's capital (Palikir) and the coastal basalt ruins of Nan Madol.",
-      "author": "Aotearoa (Wikimedia Commons)",
-      "license": "CC BY-SA 2.5"
     }
   ],
   "onthisday": {
@@ -152,12 +247,28 @@
   },
   "media": [
     {
+      "kind": "Country",
+      "title": "Geography Now! MICRONESIA (Federated States)",
+      "creator": "Geography Now",
+      "youtubeId": "_gSBvcYOuu4",
+      "url": "https://www.youtube.com/watch?v=_gSBvcYOuu4",
+      "watchFor": "Keep track of how Yap, Chuuk, Pohnpei, and Kosrae feel like four distinct cousins stitched into one ocean nation."
+    },
+    {
+      "kind": "Country",
+      "title": "Pohnpei, Micronesia (America's Compact Countries 2/4)",
+      "creator": "La Mancha Media",
+      "youtubeId": "2ZjE4cfxH8o",
+      "url": "https://www.youtube.com/watch?v=2ZjE4cfxH8o",
+      "watchFor": "Notice how local conservation rules and the United Island Hopper flight shape everyday island life."
+    },
+    {
       "kind": "Video",
       "title": "Hohle Fels Cave flute — Music History Crash Course",
       "creator": "Odd Quartet",
       "youtubeId": "dqjxtstlHA0",
       "url": "https://www.youtube.com/watch?v=dqjxtstlHA0",
-      "watchFor": "Listen closely to the spacing of the five finger holes and why scholars view both bone and ivory flutes as evidence of a mature musical tradition."
+      "watchFor": "Notice the etched guide lines beside the five beveled finger holes—proof of careful planning."
     },
     {
       "kind": "Video",
@@ -165,67 +276,65 @@
       "creator": "Flute Origins",
       "youtubeId": "DC8Iv2AamrE",
       "url": "https://www.youtube.com/watch?v=DC8Iv2AamrE",
-      "watchFor": "Close your eyes for 30 seconds and notice how the limestone acoustics inside Hohle Fels cave stretch and blend each breathy note."
-    },
-    {
-      "kind": "Video",
-      "title": "Paleolithic flutes",
-      "creator": "WikiAudio",
-      "youtubeId": "Bk8NVRpAQ0k",
-      "url": "https://www.youtube.com/watch?v=Bk8NVRpAQ0k",
-      "watchFor": "Compare the arguments for and against the Divje Babe cave-bear femur being a Neanderthal instrument versus carnivore chew marks."
+      "watchFor": "Listen with eyes closed to how the cave walls stretch each breathy note into echoing warmth."
     }
   ],
   "flashcards": [
-    {"tag": "Artifact", "front": "Hohle Fels flute", "back": "Nearly complete five-hole flute carved from a griffon vulture wing bone (radius), excavated in 2008 in southwestern Germany."},
-    {"tag": "Technique", "front": "Why mammoth-ivory flutes impress archaeologists", "back": "Ivory is solid and curved, so makers had to split it in two, hollow both halves, drill holes, and glue/seal them airtight."},
-    {"tag": "Site", "front": "Geissenklösterle", "back": "Neighboring Swabian Jura cave whose bone and ivory flute layers were re-dated in 2012 to roughly 42,000–43,000 years ago."},
-    {"tag": "Debate", "front": "Divje Babe femur", "back": "A pierced cave-bear bone from Slovenia; hotly debated as either a Neanderthal flute or the result of carnivore teeth."},
-    {"tag": "Method", "front": "Experimental archaeology", "back": "Building accurate replicas using Ice Age tools to learn how ancient instruments actually sounded without harming originals."},
-    {"tag": "Country Fact", "front": "Nan Madol", "back": "UNESCO-listed ceremonial city of ~99 artificial basalt islets and tidal canals off Pohnpei, Micronesia (c. 1200–1500 CE)."},
-    {"tag": "Country Fact", "front": "Rai stones of Yap", "back": "Giant carved limestone discs tracked as wealth through shared oral history—even when too heavy to move or lying underwater."},
-    {"tag": "On This Day", "front": "1 January 1863", "back": "Abraham Lincoln issued the final Emancipation Proclamation during the American Civil War, authorizing Black Union military service."}
+    {"tag": "Artifact", "front": "Hohle Fels flute", "back": "Five-hole griffon vulture wing-bone flute excavated in 2008 in southwestern Germany (c. 35,000–40,000 yrs ago)."},
+    {"tag": "Craft", "front": "Why mammoth-ivory flutes are remarkable", "back": "Solid curved tusk had to be split, hollowed lengthwise, pierced, and sealed airtight with pitch/resin."},
+    {"tag": "Site", "front": "Geissenklösterle", "back": "Swabian Jura cave whose bone and ivory flute layers re-dated in 2012 to ~42,000–43,000 yrs ago."},
+    {"tag": "Debate", "front": "Divje Babe femur", "back": "Contested Slovenian cave-bear bone: possible Neanderthal flute vs. hyena/wolf canine punctures."},
+    {"tag": "Niche Biology", "front": "Pingelap Atoll (Micronesia)", "back": "Highest rate of total colorblindness (achromatopsia) on Earth—~5–10% see in grayscale with sharp night vision."},
+    {"tag": "Niche Finance", "front": "Yap's rai stones", "back": "Carved limestone discs tracked by oral ledger—even a stone sunk on the seafloor stays valid wealth!"},
+    {"tag": "Niche History", "front": "1903 Yap black-cross trick", "back": "German officials got unpaid roads fixed by painting black crosses on rai stones to 'confiscate' them."},
+    {"tag": "Flag", "front": "Four stars on Micronesia's flag", "back": "Yap, Chuuk, Pohnpei, and Kosrae arranged like compass points on peaceful Pacific blue."},
+    {"tag": "On This Day", "front": "1 January 1863", "back": "Emancipation Proclamation took effect, opening Union ranks to Black soldiers and sailors."}
   ],
   "timelineQuiz": {
-    "prompt": "Arrange these events from earliest (top) to most recent (bottom):",
+    "prompt": "Order these events from earliest (top) to latest (bottom):",
     "events": [
-      {"label": "Bone and ivory flutes buried in Geissenklösterle cave", "date": "≈42,000–43,000 yrs ago", "note": "Ultrafiltration radiocarbon dates published in 2012."},
-      {"label": "Hohle Fels vulture-bone flute left in limestone cave soil", "date": "≈35,000–40,000 yrs ago", "note": "Excavated in 12 fragments in 2008."},
-      {"label": "Nan Madol basalt islets built on Pohnpei's reef", "date": "≈1200–1500 CE", "note": "Ceremonial seat of the Saudeleur dynasty."},
-      {"label": "Emancipation Proclamation takes effect in the United States", "date": "1 January 1863", "note": "Reshaped the Civil War around freedom and opened Union ranks to Black troops."},
-      {"label": "Micronesia gains independence under the Compact of Free Association", "date": "3 November 1986", "note": "Four federated states: Yap, Chuuk, Pohnpei, Kosrae."},
-      {"label": "Swabian Jura Ice Age caves named a UNESCO World Heritage Site", "date": "2017 CE", "note": "Recognized for oldest art and musical instruments."}
+      {"label": "Bone and ivory flutes buried in Geissenklösterle cave", "date": "≈42,000–43,000 yrs ago", "note": "Ultrafiltration radiocarbon dating (2012)."},
+      {"label": "Hohle Fels vulture-bone flute left in cave sediment", "date": "≈35,000–40,000 yrs ago", "note": "Excavated in 12 pieces in 2008."},
+      {"label": "Nan Madol basalt islets built on Pohnpei's reef", "date": "≈1200–1500 CE", "note": "Seat of the Saudeleur dynasty."},
+      {"label": "Pingelap typhoon creates rare genetic bottleneck", "date": "≈1775 CE", "note": "Explains high rate of achromatopsia today."},
+      {"label": "Emancipation Proclamation takes effect", "date": "1 January 1863", "note": "Reshaped the U.S. Civil War."},
+      {"label": "Operation Hailstone sinks dozens of ships in Chuuk Lagoon", "date": "February 1944", "note": "Now a world-famous wreck-diving graveyard."},
+      {"label": "Micronesia independent under Compact of Free Association", "date": "3 November 1986", "note": "Four federated states."}
     ]
   },
   "mapQuiz": [
-    {"code": "FM", "prompt": "Click the glowing marker for the Federated States of Micronesia in the western Pacific.", "pins": ["FM", "NR", "PW", "MH", "KI"], "note": "607 islands spanning Yap, Chuuk, Pohnpei, and Kosrae."},
-    {"code": "DE", "prompt": "Find Germany, home to the Swabian Jura caves (Hohle Fels & Geissenklösterle).", "note": "Located in Baden-Württemberg in southwestern Germany."},
-    {"code": "SI", "prompt": "Find Slovenia, where the disputed Divje Babe cave-bear femur was discovered.", "note": "Small Alpine-Adriatic nation east of Italy and south of Austria."},
-    {"code": "US", "prompt": "Find the United States, where the Emancipation Proclamation took effect on 1 January 1863.", "note": "Issued by President Abraham Lincoln."}
+    {"code": "FM", "prompt": "Click the glowing marker for the Federated States of Micronesia.", "pins": ["FM", "NR", "PW", "MH", "KI"], "note": "607 islands spanning 2,700 km."},
+    {"code": "PW", "prompt": "Find Palau, where Yapese sailors quarried giant limestone rai stones 400 km away!", "note": "Just southwest of Yap."},
+    {"code": "DE", "prompt": "Find Germany, home to Hohle Fels and Geissenklösterle caves.", "note": "Swabian Jura plateau."},
+    {"code": "SI", "prompt": "Find Slovenia, where the contested Divje Babe bear bone was found.", "note": "Alpine-Adriatic nation east of Italy."}
   ],
   "quiz": [
-    {"q": "Which bird's wing bone was used to carve the Hohle Fels flute?", "options": ["Golden eagle", "Griffon vulture", "Mute swan", "Pelican"], "answer": 1, "explanation": "The Hohle Fels flute was crafted from the radius (wing bone) of a griffon vulture; swan bones were found at Geissenklösterle."},
-    {"q": "How many finger holes are carved into the Hohle Fels flute?", "options": ["Two", "Three", "Five", "Eight"], "answer": 2, "explanation": "It features five carefully beveled finger holes and a V-shaped blowing notch."},
-    {"q": "Why is making a flute out of mammoth ivory much harder than using a bird bone?", "options": ["Ivory breaks immediately when wet", "Ivory is solid and curved, requiring splitting, hollowing, and airtight sealing", "Ivory only existed in Antarctica", "Ivory cannot produce pitched notes"], "answer": 1, "explanation": "Bird bones are naturally hollow, whereas mammoth ivory must be painstakingly split, hollowed out, and resealed airtight."},
-    {"q": "Roughly how old are the Geissenklösterle cave flute layers according to 2012 radiocarbon re-dating?", "options": ["5,000–6,000 years", "12,000–14,000 years", "42,000–43,000 years", "200,000 years"], "answer": 2, "explanation": "Tom Higham's team used ultrafiltration radiocarbon dating to place those layers around 42,000–43,000 years ago."},
-    {"q": "Why do many scientists doubt the Divje Babe bone from Slovenia is a Neanderthal flute?", "options": ["It is made of plastic", "Carnivore canine teeth can produce similar punctures, and it lacks clear flint carving marks", "It was found in a modern sewer", "Bears did not live in Slovenia"], "answer": 1, "explanation": "Taphonomic studies show hyenas and wolves routinely leave comparable round punctures when chewing bones."},
-    {"q": "Why can't archaeologists know the exact date humans FIRST made music?", "options": ["Singing, clapping, and wooden instruments leave no fossil trace", "Flutes melt in soil", "Nobody made music before 1800", "Music was outlawed in prehistory"], "answer": 0, "explanation": "Voice, rhythm, and perishable plant/wood instruments decay completely; only stone, bone, or ivory usually survive."},
-    {"q": "What is Nan Madol in Micronesia?", "options": ["A modern solar farm", "A ceremonial city of artificial basalt islets and canals off Pohnpei", "An underwater volcano near Hawaii", "A Spanish fort in Yap"], "answer": 1, "explanation": "Built c. 1200–1500 CE by the Saudeleur dynasty, Nan Madol is a UNESCO World Heritage Site nicknamed the 'Venice of the Pacific.'"},
-    {"q": "What made Yap's giant rai stones work as money even when they didn't move?", "options": ["Magnetic GPS chips", "Shared community oral history tracking ownership", "Government stamps on paper", "Carved gold coins inside"], "answer": 1, "explanation": "Ownership lived in public trust and oral memory—even if a stone rested on the ocean floor."},
-    {"q": "What is the population of the Federated States of Micronesia (World Bank, 2025)?", "options": ["About 11,000", "About 113,683", "About 1.1 million", "About 11 million"], "answer": 1, "explanation": "World Bank 2025 data reports 113,683 residents across the four island states."},
-    {"q": "What major change did the Emancipation Proclamation (1 January 1863) bring to the Union Army?", "options": ["It ended the draft in Europe", "It formally opened Union ranks to Black soldiers and sailors", "It dissolved Congress", "It abolished the Navy"], "answer": 1, "explanation": "Nearly 200,000 Black soldiers and sailors went on to serve in the Union forces by the end of the Civil War."}
+    {"q": "Which bird's wing bone was used to carve the Hohle Fels flute?", "options": ["Golden eagle", "Griffon vulture", "Mute swan", "Pelican"], "answer": 1, "explanation": "Carved from a griffon vulture radius; swan bones appear at Geissenklösterle."},
+    {"q": "Why is crafting a mammoth-ivory flute vastly harder than using a bird bone?", "options": ["Ivory dissolves in air", "Ivory is solid and curved, needing splitting, hollowing, and airtight sealing", "Ivory has no sound", "It had to be baked"], "answer": 1, "explanation": "Bird bones are naturally hollow; ivory required precision two-half engineering."},
+    {"q": "Roughly how old are the Geissenklösterle flute layers (2012 re-dating)?", "options": ["5,000 yrs", "12,000 yrs", "42,000–43,000 yrs", "200,000 yrs"], "answer": 2, "explanation": "Ultrafiltration radiocarbon dating placed them at 42,000–43,000 years ago."},
+    {"q": "Why do many scientists doubt Slovenia's Divje Babe bone is a Neanderthal flute?", "options": ["It's plastic", "Hyena/wolf teeth can make matching punctures, and it lacks flint carving marks", "It was made in 1995", "No bears lived there"], "answer": 1, "explanation": "Taphonomy shows carnivore damage mimics holes without intentional beveling."},
+    {"q": "What rare genetic condition affects roughly 5–10% of residents on Pingelap Atoll in Micronesia?", "options": ["Albinism", "Total colorblindness (achromatopsia)", "Six fingers", "No sense of smell"], "answer": 1, "explanation": "Resulting from a ~1775 typhoon population bottleneck; many excel at night fishing."},
+    {"q": "Where did Yapese sailors travel by outrigger canoe to quarry their giant rai stone money?", "options": ["Hawaii", "Palau (over 400 km southwest)", "Japan", "Australia"], "answer": 1, "explanation": "Palau supplied the limestone discs hauled back across open Pacific swells."},
+    {"q": "How did a German official in 1903 cleverly persuade Yapese villagers to repair roads?", "options": ["He threw stones in the sea", "He painted black crosses on rai stones to 'confiscate' them on the ledger", "He brought gold bars", "He closed schools"], "answer": 1, "explanation": "Without hauling a single ton, marking the stones lowered their recognized value until work finished!"},
+    {"q": "What do the four white stars on Micronesia's flag represent?", "options": ["Four seasons", "The four federated states: Yap, Chuuk, Pohnpei, Kosrae", "Four navigation stars only", "Four presidents"], "answer": 1, "explanation": "Arranged like compass points on Pacific blue."},
+    {"q": "What is the population of the Federated States of Micronesia (World Bank, 2025)?", "options": ["11,300", "113,683", "1.13 million", "11 million"], "answer": 1, "explanation": "World Bank 2025 lists 113,683 citizens across 607 islands."},
+    {"q": "What major change took effect with the Emancipation Proclamation on 1 January 1863?", "options": ["Ended the draft", "Formally opened Union military ranks to Black soldiers and sailors", "Dissolved the Senate", "Abolished taxes"], "answer": 1, "explanation": "Nearly 200,000 Black Americans served in the Union Army and Navy."}
   ],
   "tryIt": {
-    "title": "Test Cave Acoustics & Build a 3-Note Straw Pipe",
-    "time": "10 minutes",
-    "materials": "2 drinking straws (or rolled paper tubes), scissors, and a bathroom/hallway with hard walls",
-    "prompt": "Explore both early instrument physics and why Ice Age flutes were played inside echoing stone chambers.",
+    "title": "Test Cave Echoes & Design a 'Rai Ledger'",
+    "time": "10–15 minutes",
+    "materials": "2 drinking straws, scissors, tiled room/bathroom, notebook",
+    "prompt": "Explore flute physics and Yap's oral-trust money system.",
     "steps": [
-      "Hum a single steady note quietly in a carpeted room with curtains, then hum the exact same note inside a tiled bathroom or stairwell. Notice which pitch suddenly rings louder.",
-      "Cut one straw about 2 cm shorter than the other and blow gently across the open top of each (or flatten one end into a simple reed).",
-      "Notice how a shorter air column creates a higher pitch—the exact principle behind covering or uncovering the five finger holes of the Hohle Fels flute.",
-      "Try improvising a slow 3-note melody and hold a pause between phrases, listening to how silence shapes the tune."
+      "Hum one note in a soft carpeted room, then hum the exact same pitch inside a tiled bathroom or stairwell—notice the acoustic boost.",
+      "Cut one straw 2 cm shorter than the other and blow gently across each top to hear shorter column = higher pitch.",
+      "In your notebook, invent one funny 'rai stone' trade among friends where the object stays put and only ownership in shared memory changes!"
     ]
   },
-  "reflect": "Think about Yap's giant rai stones that never needed to move to hold value, and a 40,000-year-old vulture bone that turns breath into shared feeling. What invisible agreements—in money or in music—hold human communities together today?"
+  "crossLinks": [
+    {"date": "2026-12-31", "title": "Costa Rica & Cave Art (Day 1)", "why": "Step back inside the echoing painted caves where Ice Age flutes may have sounded."},
+    {"date": "2027-01-06", "title": "Nauru (Day 7)", "why": "Compare Micronesia's ocean stewardship with its tiny Pacific neighbor Nauru."},
+    {"date": "2027-01-08", "title": "Ancient Mesopotamia & Egypt Music (Day 9)", "why": "Fast-forward 38,000 years from bone flutes to golden bull-headed lyres."}
+  ],
+  "reflect": "Yapese villagers trusted a giant stone resting invisibly on the ocean floor, and Ice Age craftspeople split solid mammoth tusk just to share music. What invisible things hold real value in your daily life without ever fitting inside a pocket?"
 }

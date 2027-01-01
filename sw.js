@@ -1,5 +1,5 @@
-/* The Daily Class — Service Worker (Offline-first textbook PWA, v3) */
-const CACHE_NAME = 'daily-class-v3';
+/* The Daily Class — Service Worker (Offline-first textbook PWA, v4) */
+const CACHE_NAME = 'daily-class-v4';
 const CORE_ASSETS = [
   './',
   './styles.css',
