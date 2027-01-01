@@ -2,7 +2,7 @@
   "name": "The Daily Class",
   "short_name": "Daily Class",
   "description": "One 45–60 minute class a day for a full year: countries, history, literature, science, art, music, and philosophy.",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",

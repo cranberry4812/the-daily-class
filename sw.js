@@ -1,8 +1,7 @@
-/* The Daily Class — Service Worker (Offline-first textbook PWA) */
-const CACHE_NAME = 'daily-class-v2';
+/* The Daily Class — Service Worker (Offline-first textbook PWA, v3) */
+const CACHE_NAME = 'daily-class-v3';
 const CORE_ASSETS = [
   './',
-  './index.html',
   './styles.css',
   './app.js',
   './manifest.json',
@@ -52,12 +51,11 @@ self.addEventListener('fetch', event => {
 
   const url = new URL(req.url);
   if (url.origin !== location.origin) {
-    // Let external images/videos/fonts bypass SW cache (or cache fonts opportunistically)
     if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
       event.respondWith(
         caches.open(CACHE_NAME).then(cache =>
           cache.match(req).then(hit => hit || fetch(req).then(res => {
-            if (res.ok) cache.put(req, res.clone());
+            if (res.ok && !res.redirected) cache.put(req, res.clone());
             return res;
           }).catch(() => hit))
         )
@@ -66,11 +64,25 @@ self.addEventListener('fetch', event => {
     return;
   }
 
+  // Handle all page navigations (including legacy /index.html icons) safely without returning redirected responses
+  if (req.mode === 'navigate' || url.pathname === '/index.html') {
+    event.respondWith(
+      fetch('./').then(res => {
+        if (res.ok && !res.redirected) {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then(c => c.put('./', clone));
+        }
+        return res;
+      }).catch(() => caches.match('./'))
+    );
+    return;
+  }
+
   // Network-first for manifest-lessons.json and individual lessons so weekly updates appear immediately
   if (url.pathname.endsWith('manifest-lessons.json') || url.pathname.includes('/lessons/')) {
     event.respondWith(
       fetch(req).then(res => {
-        if (res.ok) {
+        if (res.ok && !res.redirected) {
           const clone = res.clone();
           caches.open(CACHE_NAME).then(c => c.put(req, clone));
         }
@@ -83,9 +95,9 @@ self.addEventListener('fetch', event => {
   // Cache-first for static shell, vendor libs, flags, icons, world.json
   event.respondWith(
     caches.match(req).then(hit => {
-      if (hit) return hit;
+      if (hit && !hit.redirected) return hit;
       return fetch(req).then(res => {
-        if (res.ok && (url.pathname.includes('/flags/') || url.pathname.includes('/vendor/') || url.pathname.includes('/data/'))) {
+        if (res.ok && !res.redirected && (url.pathname.includes('/flags/') || url.pathname.includes('/vendor/') || url.pathname.includes('/data/'))) {
           const clone = res.clone();
           caches.open(CACHE_NAME).then(c => c.put(req, clone));
         }
@@ -110,13 +122,12 @@ self.addEventListener('message', event => {
           for (const d of dates) {
             try {
               const lr = await fetch(`./lessons/${d}.json`);
-              if (lr.ok) {
+              if (lr.ok && !lr.redirected) {
                 await cache.put(`./lessons/${d}.json`, lr.clone());
                 count++;
               }
             } catch (e) {}
           }
-          // Cache all flags in background
           const schedRes = await cache.match('./data/schedule.json');
           if (schedRes) {
             const sched = await schedRes.json();
@@ -124,7 +135,7 @@ self.addEventListener('message', event => {
             for (const c of codes) {
               const fp = `./flags/${c}.svg`;
               if (!(await cache.match(fp))) {
-                fetch(fp).then(r => { if (r.ok) cache.put(fp, r); }).catch(() => {});
+                fetch(fp).then(r => { if (r.ok && !r.redirected) cache.put(fp, r); }).catch(() => {});
               }
             }
           }
