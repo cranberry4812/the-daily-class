@@ -43,9 +43,15 @@
   let calSubj = 'all';
 
   // Speech state
-  const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
+  const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
   let activeSpeechBtn = null;
   let speechPaused = false;
+  let speechChunks = [];
+  let speechIdx = 0;
+  let speechToken = 0;
+  let speechTimer = null;
+  let speechLabelBase = 'Reading aloud';
+  let speechResetTimer = null;
 
   // Focus timer state
   let timerSec = 45 * 60;
@@ -202,45 +208,222 @@
     } catch {}
   }
 
-  /* ---------- Floating Read-Aloud Speech ---------- */
-  function stopSpeech() {
+  /* ---------- Floating Read-Aloud Speech (Chunked & Mobile-Safe) ---------- */
+  function splitSpeechChunks(text, maxLen = 210) {
+    const clean = (text || '').replace(/\s+/g, ' ').trim();
+    if (!clean) return [];
+    const chunks = [];
+    const pushWrapped = str => {
+      if (str.length <= maxLen) { chunks.push(str); return; }
+      let wb = '';
+      for (const w of str.split(' ')) {
+        if (!wb) wb = w;
+        else if ((wb + ' ' + w).length <= maxLen) wb += ' ' + w;
+        else { chunks.push(wb); wb = w; }
+      }
+      if (wb) chunks.push(wb);
+    };
+    for (const s of clean.split(/(?<=[.!?])\s+(?=[A-Z0-9"“‘'])/)) {
+      if (s.length <= maxLen) { chunks.push(s); continue; }
+      let buf = '';
+      for (const p of s.split(/(?<=[,;:])\s+/)) {
+        if (!buf) {
+          if (p.length <= maxLen) buf = p;
+          else pushWrapped(p);
+        } else if ((buf + ' ' + p).length <= maxLen) {
+          buf += ' ' + p;
+        } else {
+          pushWrapped(buf);
+          if (p.length <= maxLen) buf = p;
+          else { pushWrapped(p); buf = ''; }
+        }
+      }
+      if (buf) pushWrapped(buf);
+    }
+    return chunks.filter(Boolean);
+  }
+  function pickEnglishVoice() {
+    try {
+      const voices = speechSynthesis.getVoices() || [];
+      return voices.find(v => /^en[-_]?US$/i.test(v.lang) && /google|natural|samantha|aria|jenny|microsoft/i.test(v.name))
+        || voices.find(v => /^en[-_]?US$/i.test(v.lang))
+        || voices.find(v => /^en/i.test(v.lang))
+        || null;
+    } catch { return null; }
+  }
+  function sectionBlocksText(blocks) {
+    const out = [];
+    for (const b of blocks || []) {
+      if (typeof b === 'string') out.push(b);
+      else if (b && typeof b === 'object') {
+        if (b.h) out.push(b.h + '.');
+        for (const p of b.p || []) out.push(p);
+      }
+    }
+    return out;
+  }
+  function extractSectionSpeechText(id) {
+    const L = cur ? lessonCache[cur] : null;
+    if (L && id === 'countryTxt' && L.country) {
+      const K = L.country;
+      const parts = [];
+      const cName = (byDate[cur] && COUNTRIES[byDate[cur].c]) ? (COUNTRIES[byDate[cur].c].official || COUNTRIES[byDate[cur].c].name) : '';
+      if (cName) parts.push(cName + '.');
+      if (K.lede) parts.push(K.lede);
+      if (K.surprises && K.surprises.length) {
+        parts.push('Did you know?');
+        K.surprises.forEach(s => parts.push(s));
+      }
+      parts.push(...sectionBlocksText(K.sections || K.body));
+      if (K.niche && K.niche.length) {
+        parts.push('Niche Corner: Oddities and Deep Cuts.');
+        K.niche.forEach(n => parts.push(n));
+      }
+      if (K.languageBite) {
+        parts.push('Language Bite.');
+        (K.languageBite.phrases || []).forEach(p => {
+          parts.push(`${p.phrase}. ${p.meaning || ''}`);
+        });
+        if (K.languageBite.proverb && K.languageBite.proverb.text) {
+          parts.push(`Proverb: ${K.languageBite.proverb.text}. ${K.languageBite.proverb.meaning || ''}`);
+        }
+      }
+      if (K.food) {
+        parts.push('Food and Daily Table.');
+        if (K.food.national) parts.push(`National dish: ${K.food.national}`);
+        if (K.food.daily) parts.push(`Everyday eating: ${K.food.daily}`);
+        if (K.food.cookAtHome) parts.push(`Try it at home: ${K.food.cookAtHome}`);
+      }
+      return parts.join(' ');
+    }
+    if (L && id === 'mainTxt' && L.main) {
+      const M = L.main;
+      const parts = [];
+      if (M.title) parts.push(M.title + '.');
+      if (M.lede) parts.push(M.lede);
+      parts.push(...sectionBlocksText(M.sections || M.body));
+      if (M.myths && M.myths.length) {
+        parts.push('Myth versus Reality.');
+        M.myths.forEach(m => {
+          parts.push(`Common myth: ${m.myth} What evidence shows: ${m.reality}`);
+        });
+      }
+      return parts.join(' ');
+    }
+    if (L && id === 'otdTxt' && L.onthisday) {
+      const O = L.onthisday;
+      return `On this day in ${O.year}: ${O.title}. ${O.text || ''}`;
+    }
+    const el = document.getElementById(id);
+    return el ? el.innerText.replace(/\s+/g, ' ').trim() : '';
+  }
+  function updateTtsLabel(suffix) {
+    const lbl = $('#ttsLabel');
+    if (!lbl) return;
+    if (suffix) lbl.textContent = suffix;
+    else if (speechChunks.length) lbl.textContent = `${speechLabelBase} · ${Math.min(speechIdx + 1, speechChunks.length)}/${speechChunks.length}`;
+    else lbl.textContent = speechLabelBase;
+  }
+  function stopSpeech(keepErrorMsg = false) {
     if (!canSpeak) return;
+    speechToken++;
+    clearTimeout(speechTimer); speechTimer = null;
+    clearTimeout(speechResetTimer); speechResetTimer = null;
     try { speechSynthesis.cancel(); } catch {}
     speechPaused = false;
+    speechChunks = [];
+    speechIdx = 0;
     if (activeSpeechBtn) {
       activeSpeechBtn.classList.remove('speaking');
       activeSpeechBtn.textContent = '▶ Listen';
       activeSpeechBtn = null;
     }
-    const bar = $('#ttsBar');
-    if (bar) bar.hidden = true;
     const pb = $('#ttsPauseBtn');
     if (pb) pb.textContent = '❚❚ Pause';
+    const bar = $('#ttsBar');
+    if (bar && !keepErrorMsg) bar.hidden = true;
+  }
+  function showSpeechError(msg) {
+    stopSpeech(true);
+    const lbl = $('#ttsLabel');
+    if (lbl) lbl.textContent = msg;
+    const bar = $('#ttsBar');
+    if (bar) bar.hidden = false;
+    speechResetTimer = setTimeout(() => { if (!activeSpeechBtn && bar) bar.hidden = true; }, 4000);
+  }
+  function speakChunk(token) {
+    if (!canSpeak || token !== speechToken || speechPaused || !activeSpeechBtn) return;
+    if (speechIdx >= speechChunks.length) { stopSpeech(); return; }
+    updateTtsLabel();
+    const u = new SpeechSynthesisUtterance(speechChunks[speechIdx]);
+    u.rate = rate;
+    u.lang = 'en-US';
+    const v = pickEnglishVoice();
+    if (v) u.voice = v;
+    u.onend = () => {
+      if (token !== speechToken || speechPaused) return;
+      speechIdx++;
+      if (speechIdx >= speechChunks.length) { stopSpeech(); return; }
+      speakChunk(token);
+    };
+    u.onerror = ev => {
+      if (token !== speechToken || speechPaused) return;
+      const err = ev && ev.error ? ev.error : '';
+      if (err === 'interrupted' || err === 'canceled') return;
+      showSpeechError(err === 'not-allowed' ? 'Tap Listen again to enable audio' : 'Read-aloud unavailable in this browser');
+    };
+    try {
+      speechSynthesis.speak(u);
+    } catch {
+      showSpeechError('Read-aloud unavailable in this browser');
+    }
+  }
+  function toggleSpeechPause() {
+    if (!canSpeak || !activeSpeechBtn) return;
+    const pb = $('#ttsPauseBtn');
+    if (!speechPaused) {
+      speechPaused = true;
+      speechToken++;
+      clearTimeout(speechTimer);
+      try { speechSynthesis.cancel(); } catch {}
+      if (pb) pb.textContent = '▶ Resume';
+      activeSpeechBtn.textContent = '▶ Resume';
+      updateTtsLabel(`${speechLabelBase} (Paused ${Math.min(speechIdx + 1, speechChunks.length)}/${speechChunks.length})`);
+    } else {
+      speechPaused = false;
+      const token = ++speechToken;
+      if (pb) pb.textContent = '❚❚ Pause';
+      activeSpeechBtn.textContent = '❚❚ Playing…';
+      speechTimer = setTimeout(() => speakChunk(token), 60);
+    }
   }
   function speakEl(id, btn) {
     if (!canSpeak) return;
-    if (activeSpeechBtn === btn) { stopSpeech(); return; }
+    if (activeSpeechBtn === btn) {
+      if (speechPaused) toggleSpeechPause();
+      else stopSpeech();
+      return;
+    }
     stopSpeech();
-    const el = document.getElementById(id);
-    if (!el) return;
-    const text = el.innerText.replace(/\s+/g, ' ').trim();
-    if (!text) return;
-    const u = new SpeechSynthesisUtterance(text);
-    u.rate = rate;
-    u.lang = 'en-US';
-    u.onend = u.onerror = () => { if (activeSpeechBtn === btn) stopSpeech(); };
-    activeSpeechBtn = btn;
+    const text = extractSectionSpeechText(id);
+    const chunks = splitSpeechChunks(text);
+    if (!chunks.length) { showSpeechError('Nothing to read in this section'); return; }
+    const labelMap = { countryTxt: 'Reading Country', mainTxt: 'Reading Lesson', otdTxt: 'On This Day' };
+    speechLabelBase = labelMap[id] || 'Reading aloud';
+    speechChunks = chunks;
+    speechIdx = 0;
     speechPaused = false;
+    activeSpeechBtn = btn;
     btn.classList.add('speaking');
     btn.textContent = '❚❚ Playing…';
-    const labelMap = { countryTxt: 'Reading Country', mainTxt: 'Reading Lesson', otdTxt: 'On This Day' };
-    const lbl = $('#ttsLabel');
-    if (lbl) lbl.textContent = labelMap[id] || 'Reading aloud';
     const bar = $('#ttsBar');
     if (bar) bar.hidden = false;
     const pb = $('#ttsPauseBtn');
     if (pb) pb.textContent = '❚❚ Pause';
-    try { speechSynthesis.speak(u); } catch { stopSpeech(); }
+    updateTtsLabel();
+    const token = ++speechToken;
+    // Brief delay after cancel() prevents Chrome/Safari silently dropping playback when switching sections.
+    speechTimer = setTimeout(() => speakChunk(token), 60);
   }
   const speechBar = id => canSpeak
     ? `<div class="tools" role="group" aria-label="Read aloud controls">
@@ -1530,11 +1713,7 @@
 
     if (btn.dataset.say) { speakEl(btn.dataset.say, btn); return; }
     if (btn.hasAttribute('data-stop') || btn.id === 'ttsStopBtn') { stopSpeech(); return; }
-    if (btn.id === 'ttsPauseBtn' && canSpeak) {
-      if (speechPaused) { try { speechSynthesis.resume(); } catch {} speechPaused = false; btn.textContent = '❚❚ Pause'; }
-      else { try { speechSynthesis.pause(); } catch {} speechPaused = true; btn.textContent = '▶ Resume'; }
-      return;
-    }
+    if (btn.id === 'ttsPauseBtn' && canSpeak) { toggleSpeechPause(); return; }
     if (btn.dataset.go) { $('#calDlg').close(); go(btn.dataset.go); return; }
 
     if (btn.dataset.tab) {
@@ -1651,6 +1830,12 @@
       store.set('dc-rate', rate);
       $$('[data-rate]').forEach(s => { s.value = String(rate); });
       const tss = $('#ttsSpeedSel'); if (tss) tss.value = String(rate);
+      if (canSpeak && activeSpeechBtn && !speechPaused) {
+        const token = ++speechToken;
+        clearTimeout(speechTimer);
+        try { speechSynthesis.cancel(); } catch {}
+        speechTimer = setTimeout(() => speakChunk(token), 60);
+      }
     }
     if (e.target.id === 'themeSel') { themePref = e.target.value; store.set('dc-theme', themePref); applyPrefs(); }
     if (e.target.id === 'sizeSel') { sizePref = e.target.value; store.set('dc-size', sizePref); applyPrefs(); }
@@ -1762,6 +1947,7 @@
     rz = setTimeout(() => { syncBarHeight(); if (cur && byDate[cur]) drawGlobe(byDate[cur].c); }, 150);
   });
   window.addEventListener('scroll', updateScrollBar, { passive: true });
+  window.addEventListener('pagehide', () => stopSpeech());
 
   /* ---------- Bootstrap ---------- */
   async function init() {
